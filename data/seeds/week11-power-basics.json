@@ -1,0 +1,206 @@
+[
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what voltage level do you need",
+    "phonetic": "",
+    "meaning_cn": "您需要什么电压等级",
+    "example_en": "Our proposal explains how \"what voltage level do you need\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「您需要什么电压等级（what voltage level do you need）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "how many bays are required",
+    "phonetic": "",
+    "meaning_cn": "需要几个间隔",
+    "example_en": "\"how many bays are required\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「需要几个间隔（how many bays are required）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "indoor or outdoor installation",
+    "phonetic": "",
+    "meaning_cn": "户内还是户外安装",
+    "example_en": "The grid study referenced \"indoor or outdoor installation\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「户内还是户外安装（indoor or outdoor installation）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what is the ambient temperature range",
+    "phonetic": "",
+    "meaning_cn": "环境温度范围是多少",
+    "example_en": "Operators must understand \"what is the ambient temperature range\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「环境温度范围是多少（what is the ambient temperature range）」以评估输电网短路水平。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what is the altitude at site",
+    "phonetic": "",
+    "meaning_cn": "现场海拔多少",
+    "example_en": "Our proposal explains how \"what is the altitude at site\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「现场海拔多少（what is the altitude at site）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what pollution level applies",
+    "phonetic": "",
+    "meaning_cn": "适用什么污秽等级",
+    "example_en": "\"what pollution level applies\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「适用什么污秽等级（what pollution level applies）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what is the fault level",
+    "phonetic": "",
+    "meaning_cn": "短路水平是多少",
+    "example_en": "The grid study referenced \"what is the fault level\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「短路水平是多少（what is the fault level）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "do you have a single-line diagram",
+    "phonetic": "",
+    "meaning_cn": "有单线图吗",
+    "example_en": "Operators must understand \"do you have a single-line diagram\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「有单线图吗（do you have a single-line diagram）」以评估输电网短路水平。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "can you share the technical specification",
+    "phonetic": "",
+    "meaning_cn": "能否分享技术规范",
+    "example_en": "Our proposal explains how \"can you share the technical specification\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「能否分享技术规范（can you share the technical specification）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what standard do you follow",
+    "phonetic": "",
+    "meaning_cn": "你们遵循什么标准",
+    "example_en": "\"what standard do you follow\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「你们遵循什么标准（what standard do you follow）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "IEC or IEEE",
+    "phonetic": "",
+    "meaning_cn": "IEC 还是 IEEE",
+    "example_en": "The grid study referenced \"IEC or IEEE\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「IEC 还是 IEEE（IEC or IEEE）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "what is the project schedule",
+    "phonetic": "",
+    "meaning_cn": "项目进度如何",
+    "example_en": "Operators must understand \"what is the project schedule\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「项目进度如何（what is the project schedule）」以评估输电网短路水平。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "when do you need delivery",
+    "phonetic": "",
+    "meaning_cn": "何时需要交货",
+    "example_en": "Our proposal explains how \"when do you need delivery\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「何时需要交货（when do you need delivery）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "is this a new substation or extension",
+    "phonetic": "",
+    "meaning_cn": "新建站还是扩建",
+    "example_en": "\"is this a new substation or extension\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「新建站还是扩建（is this a new substation or extension）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "who is the EPC contractor",
+    "phonetic": "",
+    "meaning_cn": "EPC 承包商是谁",
+    "example_en": "The grid study referenced \"who is the EPC contractor\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「EPC 承包商是谁（who is the EPC contractor）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "who is the end user utility",
+    "phonetic": "",
+    "meaning_cn": "最终用户电力公司是谁",
+    "example_en": "Operators must understand \"who is the end user utility\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「最终用户电力公司是谁（who is the end user utility）」以评估输电网短路水平。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "is financing required",
+    "phonetic": "",
+    "meaning_cn": "需要融资吗",
+    "example_en": "Our proposal explains how \"is financing required\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「需要融资吗（is financing required）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "dialogue"
+    ]
+  }
+]

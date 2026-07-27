@@ -1,0 +1,1370 @@
+[
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "operational efficiency",
+    "phonetic": "",
+    "meaning_cn": "运行效率",
+    "example_en": "\"operational efficiency\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「运行效率（operational efficiency）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "space saving",
+    "phonetic": "",
+    "meaning_cn": "节省空间",
+    "example_en": "The datasheet lists \"space saving\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「节省空间（space saving）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "footprint reduction",
+    "phonetic": "",
+    "meaning_cn": "占地面积减少",
+    "example_en": "Site engineers asked us to clarify \"footprint reduction\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「占地面积减少（footprint reduction）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "installation time saving",
+    "phonetic": "",
+    "meaning_cn": "缩短安装时间",
+    "example_en": "Our breaker design meets the tender requirement for \"installation time saving\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「缩短安装时间（installation time saving）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "maintenance interval",
+    "phonetic": "",
+    "meaning_cn": "维护周期",
+    "example_en": "\"maintenance interval\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「维护周期（maintenance interval）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "maintenance-free",
+    "phonetic": "",
+    "meaning_cn": "免维护",
+    "example_en": "The datasheet lists \"maintenance-free\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「免维护（maintenance-free）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "extended service life",
+    "phonetic": "",
+    "meaning_cn": "延长使用寿命",
+    "example_en": "Site engineers asked us to clarify \"extended service life\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「延长使用寿命（extended service life）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "high availability",
+    "phonetic": "",
+    "meaning_cn": "高可用性",
+    "example_en": "Our breaker design meets the tender requirement for \"high availability\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「高可用性（high availability）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "uptime",
+    "phonetic": "",
+    "meaning_cn": "正常运行时间",
+    "example_en": "\"uptime\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「正常运行时间（uptime）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "MTBF",
+    "phonetic": "",
+    "meaning_cn": "平均无故障时间",
+    "example_en": "The datasheet lists \"MTBF\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「平均无故障时间（MTBF）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "MTTR",
+    "phonetic": "",
+    "meaning_cn": "平均修复时间",
+    "example_en": "Site engineers asked us to clarify \"MTTR\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「平均修复时间（MTTR）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "failure rate",
+    "phonetic": "",
+    "meaning_cn": "故障率",
+    "example_en": "Our breaker design meets the tender requirement for \"failure rate\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「故障率（failure rate）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "reliability improvement",
+    "phonetic": "",
+    "meaning_cn": "可靠性提升",
+    "example_en": "\"reliability improvement\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「可靠性提升（reliability improvement）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "grid stability",
+    "phonetic": "",
+    "meaning_cn": "电网稳定",
+    "example_en": "The datasheet lists \"grid stability\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「电网稳定（grid stability）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "power continuity",
+    "phonetic": "",
+    "meaning_cn": "供电连续性",
+    "example_en": "Site engineers asked us to clarify \"power continuity\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「供电连续性（power continuity）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "blackout prevention",
+    "phonetic": "",
+    "meaning_cn": "防大面积停电",
+    "example_en": "Our breaker design meets the tender requirement for \"blackout prevention\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「防大面积停电（blackout prevention）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "environmental benefit",
+    "phonetic": "",
+    "meaning_cn": "环保效益",
+    "example_en": "\"environmental benefit\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「环保效益（environmental benefit）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "carbon footprint reduction",
+    "phonetic": "",
+    "meaning_cn": "碳足迹降低",
+    "example_en": "The datasheet lists \"carbon footprint reduction\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「碳足迹降低（carbon footprint reduction）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "SF6 reduction",
+    "phonetic": "",
+    "meaning_cn": "SF6 减排",
+    "example_en": "Site engineers asked us to clarify \"SF6 reduction\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「SF6 减排（SF6 reduction）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "green switchgear",
+    "phonetic": "",
+    "meaning_cn": "绿色开关设备",
+    "example_en": "Our breaker design meets the tender requirement for \"green switchgear\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「绿色开关设备（green switchgear）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "eco-design",
+    "phonetic": "",
+    "meaning_cn": "生态设计",
+    "example_en": "\"eco-design\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「生态设计（eco-design）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "recyclability",
+    "phonetic": "",
+    "meaning_cn": "可回收性",
+    "example_en": "The datasheet lists \"recyclability\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「可回收性（recyclability）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "safety enhancement",
+    "phonetic": "",
+    "meaning_cn": "安全提升",
+    "example_en": "Site engineers asked us to clarify \"safety enhancement\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「安全提升（safety enhancement）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "arc fault protection",
+    "phonetic": "",
+    "meaning_cn": "弧光保护",
+    "example_en": "Our breaker design meets the tender requirement for \"arc fault protection\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「弧光保护（arc fault protection）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "remote operation",
+    "phonetic": "",
+    "meaning_cn": "远程操作",
+    "example_en": "\"remote operation\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「远程操作（remote operation）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "unmanned substation",
+    "phonetic": "",
+    "meaning_cn": "无人值守变电站",
+    "example_en": "The datasheet lists \"unmanned substation\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「无人值守变电站（unmanned substation）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "digitalization",
+    "phonetic": "",
+    "meaning_cn": "数字化",
+    "example_en": "Site engineers asked us to clarify \"digitalization\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「数字化（digitalization）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "smart substation",
+    "phonetic": "",
+    "meaning_cn": "智能变电站",
+    "example_en": "Our breaker design meets the tender requirement for \"smart substation\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「智能变电站（smart substation）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "IoT connectivity",
+    "phonetic": "",
+    "meaning_cn": "物联网连接",
+    "example_en": "\"IoT connectivity\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「物联网连接（IoT connectivity）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "predictive maintenance",
+    "phonetic": "",
+    "meaning_cn": "预测性维护",
+    "example_en": "The datasheet lists \"predictive maintenance\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「预测性维护（predictive maintenance）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "asset management",
+    "phonetic": "",
+    "meaning_cn": "资产管理",
+    "example_en": "Site engineers asked us to clarify \"asset management\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「资产管理（asset management）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "lifecycle management",
+    "phonetic": "",
+    "meaning_cn": "全生命周期管理",
+    "example_en": "Our breaker design meets the tender requirement for \"lifecycle management\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「全生命周期管理（lifecycle management）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "TCO reduction",
+    "phonetic": "",
+    "meaning_cn": "降低总拥有成本",
+    "example_en": "\"TCO reduction\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「降低总拥有成本（TCO reduction）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "energy loss reduction",
+    "phonetic": "",
+    "meaning_cn": "降低能量损耗",
+    "example_en": "The datasheet lists \"energy loss reduction\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「降低能量损耗（energy loss reduction）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "contact loss",
+    "phonetic": "",
+    "meaning_cn": "触头损耗",
+    "example_en": "Site engineers asked us to clarify \"contact loss\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「触头损耗（contact loss）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "low resistance path",
+    "phonetic": "",
+    "meaning_cn": "低电阻通路",
+    "example_en": "Our breaker design meets the tender requirement for \"low resistance path\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「低电阻通路（low resistance path）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "compact design benefit",
+    "phonetic": "",
+    "meaning_cn": "紧凑设计优势",
+    "example_en": "\"compact design benefit\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「紧凑设计优势（compact design benefit）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "modular expansion",
+    "phonetic": "",
+    "meaning_cn": "模块化扩展",
+    "example_en": "The datasheet lists \"modular expansion\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「模块化扩展（modular expansion）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "future-proof",
+    "phonetic": "",
+    "meaning_cn": "面向未来",
+    "example_en": "Site engineers asked us to clarify \"future-proof\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「面向未来（future-proof）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "scalability",
+    "phonetic": "",
+    "meaning_cn": "可扩展性",
+    "example_en": "Our breaker design meets the tender requirement for \"scalability\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「可扩展性（scalability）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "standardization benefit",
+    "phonetic": "",
+    "meaning_cn": "标准化优势",
+    "example_en": "\"standardization benefit\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「标准化优势（standardization benefit）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "interoperability",
+    "phonetic": "",
+    "meaning_cn": "互操作性",
+    "example_en": "The datasheet lists \"interoperability\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「互操作性（interoperability）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "plug compatibility",
+    "phonetic": "",
+    "meaning_cn": "接口兼容",
+    "example_en": "Site engineers asked us to clarify \"plug compatibility\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「接口兼容（plug compatibility）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "local content",
+    "phonetic": "",
+    "meaning_cn": "本地化含量",
+    "example_en": "Our breaker design meets the tender requirement for \"local content\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「本地化含量（local content）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "local manufacturing",
+    "phonetic": "",
+    "meaning_cn": "本地制造",
+    "example_en": "\"local manufacturing\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「本地制造（local manufacturing）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "technology transfer",
+    "phonetic": "",
+    "meaning_cn": "技术转让",
+    "example_en": "The datasheet lists \"technology transfer\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「技术转让（technology transfer）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "training benefit",
+    "phonetic": "",
+    "meaning_cn": "培训价值",
+    "example_en": "Site engineers asked us to clarify \"training benefit\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「培训价值（training benefit）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "spare parts availability",
+    "phonetic": "",
+    "meaning_cn": "备件可得性",
+    "example_en": "Our breaker design meets the tender requirement for \"spare parts availability\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「备件可得性（spare parts availability）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "global service network",
+    "phonetic": "",
+    "meaning_cn": "全球服务网络",
+    "example_en": "\"global service network\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「全球服务网络（global service network）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "local service team",
+    "phonetic": "",
+    "meaning_cn": "本地服务团队",
+    "example_en": "The datasheet lists \"local service team\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「本地服务团队（local service team）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "response time",
+    "phonetic": "",
+    "meaning_cn": "响应时间",
+    "example_en": "Site engineers asked us to clarify \"response time\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「响应时间（response time）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "24/7 support",
+    "phonetic": "",
+    "meaning_cn": "全天候支持",
+    "example_en": "Our breaker design meets the tender requirement for \"24/7 support\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「全天候支持（24/7 support）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "SLA commitment",
+    "phonetic": "",
+    "meaning_cn": "SLA 承诺",
+    "example_en": "\"SLA commitment\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「SLA 承诺（SLA commitment）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "performance guarantee",
+    "phonetic": "",
+    "meaning_cn": "性能保证",
+    "example_en": "The datasheet lists \"performance guarantee\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「性能保证（performance guarantee）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "availability guarantee",
+    "phonetic": "",
+    "meaning_cn": "可用率保证",
+    "example_en": "Site engineers asked us to clarify \"availability guarantee\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「可用率保证（availability guarantee）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "efficiency guarantee",
+    "phonetic": "",
+    "meaning_cn": "效率保证",
+    "example_en": "Our breaker design meets the tender requirement for \"efficiency guarantee\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「效率保证（efficiency guarantee）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "proven track record",
+    "phonetic": "",
+    "meaning_cn": "成熟业绩",
+    "example_en": "\"proven track record\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「成熟业绩（proven track record）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "global reference",
+    "phonetic": "",
+    "meaning_cn": "全球参考项目",
+    "example_en": "The datasheet lists \"global reference\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「全球参考项目（global reference）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "regional reference",
+    "phonetic": "",
+    "meaning_cn": "区域参考项目",
+    "example_en": "Site engineers asked us to clarify \"regional reference\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「区域参考项目（regional reference）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "similar project experience",
+    "phonetic": "",
+    "meaning_cn": "同类项目经验",
+    "example_en": "Our breaker design meets the tender requirement for \"similar project experience\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「同类项目经验（similar project experience）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "lessons learned",
+    "phonetic": "",
+    "meaning_cn": "经验教训",
+    "example_en": "\"lessons learned\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「经验教训（lessons learned）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "best practice",
+    "phonetic": "",
+    "meaning_cn": "最佳实践",
+    "example_en": "The datasheet lists \"best practice\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「最佳实践（best practice）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "benchmark",
+    "phonetic": "",
+    "meaning_cn": "标杆/基准",
+    "example_en": "Site engineers asked us to clarify \"benchmark\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「标杆/基准（benchmark）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "competitive benchmark",
+    "phonetic": "",
+    "meaning_cn": "竞品对标",
+    "example_en": "Our breaker design meets the tender requirement for \"competitive benchmark\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「竞品对标（competitive benchmark）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "head-to-head comparison",
+    "phonetic": "",
+    "meaning_cn": "正面对比",
+    "example_en": "\"head-to-head comparison\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「正面对比（head-to-head comparison）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "side-by-side comparison",
+    "phonetic": "",
+    "meaning_cn": "并列对比",
+    "example_en": "The datasheet lists \"side-by-side comparison\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「并列对比（side-by-side comparison）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "comparison table",
+    "phonetic": "",
+    "meaning_cn": "对比表",
+    "example_en": "Site engineers asked us to clarify \"comparison table\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「对比表（comparison table）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "scorecard",
+    "phonetic": "",
+    "meaning_cn": "评分卡",
+    "example_en": "Our breaker design meets the tender requirement for \"scorecard\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「评分卡（scorecard）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "weighted scoring",
+    "phonetic": "",
+    "meaning_cn": "加权评分",
+    "example_en": "\"weighted scoring\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「加权评分（weighted scoring）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "technical score",
+    "phonetic": "",
+    "meaning_cn": "技术得分",
+    "example_en": "The datasheet lists \"technical score\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「技术得分（technical score）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "commercial score",
+    "phonetic": "",
+    "meaning_cn": "商务得分",
+    "example_en": "Site engineers asked us to clarify \"commercial score\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「商务得分（commercial score）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "qualification criteria",
+    "phonetic": "",
+    "meaning_cn": "资格标准",
+    "example_en": "Our breaker design meets the tender requirement for \"qualification criteria\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「资格标准（qualification criteria）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "prequalification",
+    "phonetic": "",
+    "meaning_cn": "资格预审",
+    "example_en": "\"prequalification\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「资格预审（prequalification）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "vendor list",
+    "phonetic": "",
+    "meaning_cn": "合格供应商名单",
+    "example_en": "The datasheet lists \"vendor list\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「合格供应商名单（vendor list）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "approved vendor",
+    "phonetic": "",
+    "meaning_cn": "批准供应商",
+    "example_en": "Site engineers asked us to clarify \"approved vendor\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「批准供应商（approved vendor）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "preferred supplier",
+    "phonetic": "",
+    "meaning_cn": "优选供应商",
+    "example_en": "Our breaker design meets the tender requirement for \"preferred supplier\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「优选供应商（preferred supplier）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "sole source",
+    "phonetic": "",
+    "meaning_cn": "单一来源",
+    "example_en": "\"sole source\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「单一来源（sole source）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "dual source",
+    "phonetic": "",
+    "meaning_cn": "双来源",
+    "example_en": "The datasheet lists \"dual source\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「双来源（dual source）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "multi-source",
+    "phonetic": "",
+    "meaning_cn": "多来源",
+    "example_en": "Site engineers asked us to clarify \"multi-source\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「多来源（multi-source）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "incumbent supplier",
+    "phonetic": "",
+    "meaning_cn": "现有供应商",
+    "example_en": "Our breaker design meets the tender requirement for \"incumbent supplier\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「现有供应商（incumbent supplier）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "new entrant",
+    "phonetic": "",
+    "meaning_cn": "新进入者",
+    "example_en": "\"new entrant\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「新进入者（new entrant）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "market share",
+    "phonetic": "",
+    "meaning_cn": "市场份额",
+    "example_en": "The datasheet lists \"market share\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「市场份额（market share）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "brand recognition",
+    "phonetic": "",
+    "meaning_cn": "品牌认知",
+    "example_en": "Site engineers asked us to clarify \"brand recognition\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「品牌认知（brand recognition）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "reputation",
+    "phonetic": "",
+    "meaning_cn": "声誉",
+    "example_en": "Our breaker design meets the tender requirement for \"reputation\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「声誉（reputation）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "trust building",
+    "phonetic": "",
+    "meaning_cn": "建立信任",
+    "example_en": "\"trust building\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「建立信任（trust building）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "long-term partnership",
+    "phonetic": "",
+    "meaning_cn": "长期合作",
+    "example_en": "The datasheet lists \"long-term partnership\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「长期合作（long-term partnership）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "strategic alliance",
+    "phonetic": "",
+    "meaning_cn": "战略联盟",
+    "example_en": "Site engineers asked us to clarify \"strategic alliance\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「战略联盟（strategic alliance）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "framework agreement",
+    "phonetic": "",
+    "meaning_cn": "框架协议",
+    "example_en": "Our breaker design meets the tender requirement for \"framework agreement\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「框架协议（framework agreement）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "master supply agreement",
+    "phonetic": "",
+    "meaning_cn": "主供应协议",
+    "example_en": "\"master supply agreement\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「主供应协议（master supply agreement）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "call-off order",
+    "phonetic": "",
+    "meaning_cn": "按需订单",
+    "example_en": "The datasheet lists \"call-off order\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「按需订单（call-off order）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "blanket order",
+    "phonetic": "",
+    "meaning_cn": "总括订单",
+    "example_en": "Site engineers asked us to clarify \"blanket order\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「总括订单（blanket order）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "annual contract",
+    "phonetic": "",
+    "meaning_cn": "年度合同",
+    "example_en": "Our breaker design meets the tender requirement for \"annual contract\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「年度合同（annual contract）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "volume discount",
+    "phonetic": "",
+    "meaning_cn": "批量折扣",
+    "example_en": "\"volume discount\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「批量折扣（volume discount）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "tiered pricing",
+    "phonetic": "",
+    "meaning_cn": "阶梯定价",
+    "example_en": "The datasheet lists \"tiered pricing\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「阶梯定价（tiered pricing）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "loyalty program",
+    "phonetic": "",
+    "meaning_cn": "忠诚计划",
+    "example_en": "Site engineers asked us to clarify \"loyalty program\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「忠诚计划（loyalty program）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "early adopter",
+    "phonetic": "",
+    "meaning_cn": "早期采用者",
+    "example_en": "Our breaker design meets the tender requirement for \"early adopter\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「早期采用者（early adopter）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "innovation leader",
+    "phonetic": "",
+    "meaning_cn": "创新引领者",
+    "example_en": "\"innovation leader\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「创新引领者（innovation leader）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "first mover advantage",
+    "phonetic": "",
+    "meaning_cn": "先发优势",
+    "example_en": "The datasheet lists \"first mover advantage\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「先发优势（first mover advantage）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "patent portfolio",
+    "phonetic": "",
+    "meaning_cn": "专利组合",
+    "example_en": "Site engineers asked us to clarify \"patent portfolio\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「专利组合（patent portfolio）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "intellectual property",
+    "phonetic": "",
+    "meaning_cn": "知识产权",
+    "example_en": "Our breaker design meets the tender requirement for \"intellectual property\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「知识产权（intellectual property）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "R&D capability",
+    "phonetic": "",
+    "meaning_cn": "研发能力",
+    "example_en": "\"R&D capability\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「研发能力（R&D capability）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "in-house testing",
+    "phonetic": "",
+    "meaning_cn": "内部试验",
+    "example_en": "The datasheet lists \"in-house testing\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「内部试验（in-house testing）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "test laboratory",
+    "phonetic": "",
+    "meaning_cn": "试验室",
+    "example_en": "Site engineers asked us to clarify \"test laboratory\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「试验室（test laboratory）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "accredited lab",
+    "phonetic": "",
+    "meaning_cn": "认可实验室",
+    "example_en": "Our breaker design meets the tender requirement for \"accredited lab\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「认可实验室（accredited lab）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "third-party verification",
+    "phonetic": "",
+    "meaning_cn": "第三方验证",
+    "example_en": "\"third-party verification\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「第三方验证（third-party verification）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "independent witness",
+    "phonetic": "",
+    "meaning_cn": "独立见证",
+    "example_en": "The datasheet lists \"independent witness\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「独立见证（independent witness）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "customer witness test",
+    "phonetic": "",
+    "meaning_cn": "客户见证试验",
+    "example_en": "Site engineers asked us to clarify \"customer witness test\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「客户见证试验（customer witness test）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "virtual factory tour",
+    "phonetic": "",
+    "meaning_cn": "虚拟工厂参观",
+    "example_en": "Our breaker design meets the tender requirement for \"virtual factory tour\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「虚拟工厂参观（virtual factory tour）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "factory acceptance visit",
+    "phonetic": "",
+    "meaning_cn": "出厂验收参观",
+    "example_en": "\"factory acceptance visit\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「出厂验收参观（factory acceptance visit）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "quality assurance system",
+    "phonetic": "",
+    "meaning_cn": "质量保证体系",
+    "example_en": "The datasheet lists \"quality assurance system\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「质量保证体系（quality assurance system）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "ISO 9001 certified",
+    "phonetic": "",
+    "meaning_cn": "ISO 9001 认证",
+    "example_en": "Site engineers asked us to clarify \"ISO 9001 certified\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「ISO 9001 认证（ISO 9001 certified）」。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "ISO 14001 certified",
+    "phonetic": "",
+    "meaning_cn": "ISO 14001 认证",
+    "example_en": "Our breaker design meets the tender requirement for \"ISO 14001 certified\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「ISO 14001 认证（ISO 14001 certified）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "ISO 45001 certified",
+    "phonetic": "",
+    "meaning_cn": "ISO 45001 认证",
+    "example_en": "\"ISO 45001 certified\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「ISO 45001 认证（ISO 45001 certified）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "zero defect",
+    "phonetic": "",
+    "meaning_cn": "零缺陷",
+    "example_en": "The datasheet lists \"zero defect\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「零缺陷（zero defect）」。",
+    "tags": [
+      "value"
+    ]
+  }
+]

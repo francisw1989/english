@@ -1,0 +1,302 @@
+[
+  {
+    "pack": "power_products",
+    "term": "GIS",
+    "phonetic": "",
+    "meaning_cn": "气体绝缘开关设备（Gas-Insulated Switchgear）",
+    "example_en": "GIS is ideal when the substation footprint is limited.",
+    "example_cn": "当地受限时，GIS 是理想选择。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "AIS",
+    "phonetic": "",
+    "meaning_cn": "空气绝缘开关设备（Air-Insulated Switchgear）",
+    "example_en": "AIS may be more economical when land cost is not a constraint.",
+    "example_cn": "当地价不是约束时，AIS 可能更经济。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "circuit breaker",
+    "phonetic": "",
+    "meaning_cn": "断路器",
+    "example_en": "The circuit breaker rating must match the system short-circuit level.",
+    "example_cn": "断路器额定值必须匹配系统短路水平。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "disconnector",
+    "phonetic": "/ˌdɪskəˈnektə/",
+    "meaning_cn": "隔离开关",
+    "example_en": "A disconnector provides a visible isolation point for maintenance.",
+    "example_cn": "隔离开关为检修提供可见隔离点。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "earthing switch",
+    "phonetic": "",
+    "meaning_cn": "接地开关",
+    "example_en": "The earthing switch ensures the circuit is safely grounded before work.",
+    "example_cn": "接地开关确保作业前回路被安全接地。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "switchgear",
+    "phonetic": "/ˈswɪtʃɡɪə/",
+    "meaning_cn": "开关设备；开关柜",
+    "example_en": "Our switchgear portfolio covers HV GIS and MV metal-clad panels.",
+    "example_cn": "我方开关设备产品覆盖高压 GIS 与中压金属铠装柜。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "transformer",
+    "phonetic": "/trænsˈfɔːmə/",
+    "meaning_cn": "变压器",
+    "example_en": "The power transformer steps voltage down for distribution feeders.",
+    "example_cn": "电力变压器将电压降至配电馈线水平。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "instrument transformer",
+    "phonetic": "",
+    "meaning_cn": "互感器",
+    "example_en": "Instrument transformers include current transformers and voltage transformers.",
+    "example_cn": "互感器包括电流互感器与电压互感器。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "CT",
+    "phonetic": "",
+    "meaning_cn": "电流互感器（Current Transformer）",
+    "example_en": "Please confirm the CT ratio required for protection and metering.",
+    "example_cn": "请确认保护与计量所需的 CT 变比。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "VT",
+    "phonetic": "",
+    "meaning_cn": "电压互感器（Voltage Transformer）",
+    "example_en": "The VT accuracy class must meet the metering requirement.",
+    "example_cn": "电压互感器准确级须满足计量要求。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "surge arrester",
+    "phonetic": "",
+    "meaning_cn": "避雷器",
+    "example_en": "Surge arresters protect equipment from lightning and switching overvoltages.",
+    "example_cn": "避雷器保护设备免受雷电与操作过电压损害。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "reactor",
+    "phonetic": "/riˈæktə/",
+    "meaning_cn": "电抗器",
+    "example_en": "A shunt reactor can help control voltage on long transmission lines.",
+    "example_cn": "并联电抗器有助于控制长距离输电线路电压。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "capacitor bank",
+    "phonetic": "",
+    "meaning_cn": "电容器组",
+    "example_en": "The capacitor bank improves power factor at the industrial load center.",
+    "example_cn": "电容器组改善工业负荷中心的功率因数。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "SF6",
+    "phonetic": "",
+    "meaning_cn": "六氟化硫气体",
+    "example_en": "Conventional GIS uses SF6 as the insulating and arc-quenching medium.",
+    "example_cn": "传统 GIS 使用 SF6 作为绝缘与灭弧介质。",
+    "tags": [
+      "tech"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "SF6-free",
+    "phonetic": "",
+    "meaning_cn": "无 SF6 / 环保气体绝缘",
+    "example_en": "More utilities now request SF6-free alternatives for new substations.",
+    "example_cn": "越来越多电力公司要求新建变电站采用无 SF6 方案。",
+    "tags": [
+      "tech"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "compact footprint",
+    "phonetic": "",
+    "meaning_cn": "紧凑占地；占地小",
+    "example_en": "A key benefit of GIS is its compact footprint compared with AIS.",
+    "example_cn": "与 AIS 相比，GIS 的关键优势是占地紧凑。",
+    "tags": [
+      "value"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "modular design",
+    "phonetic": "",
+    "meaning_cn": "模块化设计",
+    "example_en": "Modular design allows future bay extension with less downtime.",
+    "example_cn": "模块化设计便于未来扩建间隔并减少停运时间。",
+    "tags": [
+      "value"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "breaking capacity",
+    "phonetic": "",
+    "meaning_cn": "开断能力",
+    "example_en": "Verify that the breaking capacity covers the calculated fault current.",
+    "example_cn": "请核实开断能力覆盖计算故障电流。",
+    "tags": [
+      "param"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "partial discharge",
+    "phonetic": "",
+    "meaning_cn": "局部放电",
+    "example_en": "Factory tests include partial discharge measurement for GIS.",
+    "example_cn": "工厂试验包括 GIS 局部放电测量。",
+    "tags": [
+      "test"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "maintenance",
+    "phonetic": "/ˈmeɪntənəns/",
+    "meaning_cn": "维护；检修",
+    "example_en": "GIS typically requires less routine maintenance than open-air switchyards.",
+    "example_cn": "相比户外敞开式开关站，GIS 通常需要更少的日常维护。",
+    "tags": [
+      "value"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "service life",
+    "phonetic": "",
+    "meaning_cn": "使用寿命",
+    "example_en": "The expected service life of the equipment exceeds 30 years.",
+    "example_cn": "设备预期使用寿命超过 30 年。",
+    "tags": [
+      "value"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "datasheet",
+    "phonetic": "",
+    "meaning_cn": "数据表；技术规格表",
+    "example_en": "The product datasheet lists all key ratings and dimensions.",
+    "example_cn": "产品数据表列出所有关键额定值与尺寸。",
+    "tags": [
+      "doc"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "prefabricated substation",
+    "phonetic": "",
+    "meaning_cn": "预装式变电站",
+    "example_en": "A prefabricated substation can shorten civil work and installation time.",
+    "example_cn": "预装式变电站可缩短土建与安装时间。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "metal-clad",
+    "phonetic": "",
+    "meaning_cn": "金属铠装的",
+    "example_en": "Metal-clad MV switchgear improves safety through compartmentalization.",
+    "example_cn": "金属铠装中压开关柜通过隔室化提升安全性。",
+    "tags": [
+      "product"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_products",
+    "term": "arc-quenching",
+    "phonetic": "",
+    "meaning_cn": "灭弧",
+    "example_en": "Vacuum and SF6 are common arc-quenching technologies in breakers.",
+    "example_cn": "真空与 SF6 是断路器常见的灭弧技术。",
+    "tags": [
+      "tech"
+    ],
+    "week": 1
+  }
+]

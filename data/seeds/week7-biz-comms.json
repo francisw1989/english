@@ -1,0 +1,758 @@
+[
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "objection",
+    "phonetic": "",
+    "meaning_cn": "异议",
+    "example_en": "Our regional manager highlighted \"objection\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「异议（objection）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "handle an objection",
+    "phonetic": "",
+    "meaning_cn": "处理异议",
+    "example_en": "In the meeting minutes, \"handle an objection\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「处理异议（handle an objection）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "price objection",
+    "phonetic": "",
+    "meaning_cn": "价格异议",
+    "example_en": "During our call with the utility, we used \"price objection\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「价格异议（price objection）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "too expensive",
+    "phonetic": "",
+    "meaning_cn": "太贵了",
+    "example_en": "Please note \"too expensive\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「太贵了（too expensive）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "budget constraint",
+    "phonetic": "",
+    "meaning_cn": "预算限制",
+    "example_en": "Our regional manager highlighted \"budget constraint\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「预算限制（budget constraint）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "cost concern",
+    "phonetic": "",
+    "meaning_cn": "成本顾虑",
+    "example_en": "In the meeting minutes, \"cost concern\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「成本顾虑（cost concern）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "delivery objection",
+    "phonetic": "",
+    "meaning_cn": "交期异议",
+    "example_en": "During our call with the utility, we used \"delivery objection\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「交期异议（delivery objection）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "lead time concern",
+    "phonetic": "",
+    "meaning_cn": "交期顾虑",
+    "example_en": "Please note \"lead time concern\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「交期顾虑（lead time concern）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "technical objection",
+    "phonetic": "",
+    "meaning_cn": "技术异议",
+    "example_en": "Our regional manager highlighted \"technical objection\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「技术异议（technical objection）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "specification mismatch",
+    "phonetic": "",
+    "meaning_cn": "规格不匹配",
+    "example_en": "In the meeting minutes, \"specification mismatch\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「规格不匹配（specification mismatch）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "competitor comparison",
+    "phonetic": "",
+    "meaning_cn": "竞品对比",
+    "example_en": "During our call with the utility, we used \"competitor comparison\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「竞品对比（competitor comparison）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "incumbent advantage",
+    "phonetic": "",
+    "meaning_cn": "现有供应商优势",
+    "example_en": "Please note \"incumbent advantage\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「现有供应商优势（incumbent advantage）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "trust issue",
+    "phonetic": "",
+    "meaning_cn": "信任问题",
+    "example_en": "Our regional manager highlighted \"trust issue\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「信任问题（trust issue）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "risk concern",
+    "phonetic": "",
+    "meaning_cn": "风险顾虑",
+    "example_en": "In the meeting minutes, \"risk concern\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「风险顾虑（risk concern）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "reframe",
+    "phonetic": "",
+    "meaning_cn": "重新框架",
+    "example_en": "During our call with the utility, we used \"reframe\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「重新框架（reframe）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "acknowledge and respond",
+    "phonetic": "",
+    "meaning_cn": "认可并回应",
+    "example_en": "Please note \"acknowledge and respond\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「认可并回应（acknowledge and respond）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "feel-felt-found",
+    "phonetic": "",
+    "meaning_cn": "感受-他人-发现法",
+    "example_en": "Our regional manager highlighted \"feel-felt-found\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「感受-他人-发现法（feel-felt-found）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "isolate the objection",
+    "phonetic": "",
+    "meaning_cn": "隔离异议",
+    "example_en": "In the meeting minutes, \"isolate the objection\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「隔离异议（isolate the objection）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "trial close",
+    "phonetic": "",
+    "meaning_cn": "试探性成交",
+    "example_en": "During our call with the utility, we used \"trial close\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「试探性成交（trial close）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "closing technique",
+    "phonetic": "",
+    "meaning_cn": "成交技巧",
+    "example_en": "Please note \"closing technique\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「成交技巧（closing technique）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "assume the close",
+    "phonetic": "",
+    "meaning_cn": "假设成交",
+    "example_en": "Our regional manager highlighted \"assume the close\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「假设成交（assume the close）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "alternative close",
+    "phonetic": "",
+    "meaning_cn": "选择成交",
+    "example_en": "In the meeting minutes, \"alternative close\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「选择成交（alternative close）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "summary close",
+    "phonetic": "",
+    "meaning_cn": "总结成交",
+    "example_en": "During our call with the utility, we used \"summary close\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「总结成交（summary close）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "urgency close",
+    "phonetic": "",
+    "meaning_cn": "紧迫成交",
+    "example_en": "Please note \"urgency close\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「紧迫成交（urgency close）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "negotiation table",
+    "phonetic": "",
+    "meaning_cn": "谈判桌",
+    "example_en": "Our regional manager highlighted \"negotiation table\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「谈判桌（negotiation table）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "opening position",
+    "phonetic": "",
+    "meaning_cn": "开局立场",
+    "example_en": "In the meeting minutes, \"opening position\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「开局立场（opening position）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "target price",
+    "phonetic": "",
+    "meaning_cn": "目标价",
+    "example_en": "During our call with the utility, we used \"target price\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「目标价（target price）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "walk-away price",
+    "phonetic": "",
+    "meaning_cn": "底线价",
+    "example_en": "Please note \"walk-away price\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「底线价（walk-away price）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "BATNA",
+    "phonetic": "",
+    "meaning_cn": "最佳替代方案",
+    "example_en": "Our regional manager highlighted \"BATNA\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「最佳替代方案（BATNA）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "ZOPA",
+    "phonetic": "",
+    "meaning_cn": "可达成协议区间",
+    "example_en": "In the meeting minutes, \"ZOPA\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「可达成协议区间（ZOPA）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "anchoring",
+    "phonetic": "",
+    "meaning_cn": "锚定",
+    "example_en": "During our call with the utility, we used \"anchoring\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「锚定（anchoring）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "concession trading",
+    "phonetic": "",
+    "meaning_cn": "让步交换",
+    "example_en": "Please note \"concession trading\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「让步交换（concession trading）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "give and take",
+    "phonetic": "",
+    "meaning_cn": "有舍有得",
+    "example_en": "Our regional manager highlighted \"give and take\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「有舍有得（give and take）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "conditional concession",
+    "phonetic": "",
+    "meaning_cn": "有条件让步",
+    "example_en": "In the meeting minutes, \"conditional concession\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「有条件让步（conditional concession）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "if you then we",
+    "phonetic": "",
+    "meaning_cn": "若您…则我们…",
+    "example_en": "During our call with the utility, we used \"if you then we\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「若您…则我们…（if you then we）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "package deal",
+    "phonetic": "",
+    "meaning_cn": "一揽子方案",
+    "example_en": "Please note \"package deal\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「一揽子方案（package deal）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "bundle pricing",
+    "phonetic": "",
+    "meaning_cn": "捆绑定价",
+    "example_en": "Our regional manager highlighted \"bundle pricing\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「捆绑定价（bundle pricing）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "unbundle",
+    "phonetic": "",
+    "meaning_cn": "拆分报价",
+    "example_en": "In the meeting minutes, \"unbundle\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「拆分报价（unbundle）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "scope reduction",
+    "phonetic": "",
+    "meaning_cn": "缩小范围",
+    "example_en": "During our call with the utility, we used \"scope reduction\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「缩小范围（scope reduction）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "value engineering",
+    "phonetic": "",
+    "meaning_cn": "价值工程",
+    "example_en": "Please note \"value engineering\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「价值工程（value engineering）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "VE study",
+    "phonetic": "",
+    "meaning_cn": "价值工程研究",
+    "example_en": "Our regional manager highlighted \"VE study\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「价值工程研究（VE study）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "cost down proposal",
+    "phonetic": "",
+    "meaning_cn": "降本方案",
+    "example_en": "In the meeting minutes, \"cost down proposal\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「降本方案（cost down proposal）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "alternative design",
+    "phonetic": "",
+    "meaning_cn": "替代设计",
+    "example_en": "During our call with the utility, we used \"alternative design\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「替代设计（alternative design）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "spec downgrade",
+    "phonetic": "",
+    "meaning_cn": "规格降级",
+    "example_en": "Please note \"spec downgrade\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「规格降级（spec downgrade）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "spec upgrade",
+    "phonetic": "",
+    "meaning_cn": "规格升级",
+    "example_en": "Our regional manager highlighted \"spec upgrade\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「规格升级（spec upgrade）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "meet in the middle",
+    "phonetic": "",
+    "meaning_cn": "各让一步",
+    "example_en": "In the meeting minutes, \"meet in the middle\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「各让一步（meet in the middle）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "split the difference",
+    "phonetic": "",
+    "meaning_cn": "折中",
+    "example_en": "During our call with the utility, we used \"split the difference\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「折中（split the difference）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "deadlock",
+    "phonetic": "",
+    "meaning_cn": "僵局",
+    "example_en": "Please note \"deadlock\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「僵局（deadlock）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "break the deadlock",
+    "phonetic": "",
+    "meaning_cn": "打破僵局",
+    "example_en": "Our regional manager highlighted \"break the deadlock\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「打破僵局（break the deadlock）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "cooling-off period",
+    "phonetic": "",
+    "meaning_cn": "冷静期",
+    "example_en": "In the meeting minutes, \"cooling-off period\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「冷静期（cooling-off period）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "escalation to management",
+    "phonetic": "",
+    "meaning_cn": "升级至管理层",
+    "example_en": "During our call with the utility, we used \"escalation to management\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「升级至管理层（escalation to management）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "senior executive meeting",
+    "phonetic": "",
+    "meaning_cn": "高层会晤",
+    "example_en": "Please note \"senior executive meeting\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「高层会晤（senior executive meeting）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "C-level negotiation",
+    "phonetic": "",
+    "meaning_cn": "高管层谈判",
+    "example_en": "Our regional manager highlighted \"C-level negotiation\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「高管层谈判（C-level negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "good cop bad cop",
+    "phonetic": "",
+    "meaning_cn": "红脸白脸策略",
+    "example_en": "In the meeting minutes, \"good cop bad cop\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「红脸白脸策略（good cop bad cop）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "hard bargaining",
+    "phonetic": "",
+    "meaning_cn": "强硬议价",
+    "example_en": "During our call with the utility, we used \"hard bargaining\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「强硬议价（hard bargaining）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "collaborative negotiation",
+    "phonetic": "",
+    "meaning_cn": "协作式谈判",
+    "example_en": "Please note \"collaborative negotiation\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「协作式谈判（collaborative negotiation）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "principled negotiation",
+    "phonetic": "",
+    "meaning_cn": "原则性谈判",
+    "example_en": "Our regional manager highlighted \"principled negotiation\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「原则性谈判（principled negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "interest-based negotiation",
+    "phonetic": "",
+    "meaning_cn": "利益导向谈判",
+    "example_en": "In the meeting minutes, \"interest-based negotiation\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「利益导向谈判（interest-based negotiation）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "win-win outcome",
+    "phonetic": "",
+    "meaning_cn": "双赢结果",
+    "example_en": "During our call with the utility, we used \"win-win outcome\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「双赢结果（win-win outcome）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "mutual gain",
+    "phonetic": "",
+    "meaning_cn": "共同获益",
+    "example_en": "Please note \"mutual gain\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「共同获益（mutual gain）」相关表达。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "relationship preservation",
+    "phonetic": "",
+    "meaning_cn": "维护关系",
+    "example_en": "Our regional manager highlighted \"relationship preservation\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「维护关系（relationship preservation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "long-term view",
+    "phonetic": "",
+    "meaning_cn": "长远眼光",
+    "example_en": "In the meeting minutes, \"long-term view\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「长远眼光（long-term view）」列为销售团队的关键行动项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_comms",
+    "term": "short-term sacrifice",
+    "phonetic": "",
+    "meaning_cn": "短期牺牲",
+    "example_en": "During our call with the utility, we used \"short-term sacrifice\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「短期牺牲（short-term sacrifice）」来对齐下一步安排。",
+    "tags": [
+      "negotiation"
+    ]
+  }
+]

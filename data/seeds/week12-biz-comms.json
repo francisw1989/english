@@ -1,0 +1,1514 @@
+[
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "strategic alignment",
+    "phonetic": "",
+    "meaning_cn": "战略对齐",
+    "example_en": "In the meeting minutes, \"strategic alignment\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「战略对齐（strategic alignment）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "go-to-market strategy",
+    "phonetic": "",
+    "meaning_cn": "上市/市场策略",
+    "example_en": "During our call with the utility, we used \"go-to-market strategy\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「上市/市场策略（go-to-market strategy）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "market penetration",
+    "phonetic": "",
+    "meaning_cn": "市场渗透",
+    "example_en": "Please note \"market penetration\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「市场渗透（market penetration）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "market development",
+    "phonetic": "",
+    "meaning_cn": "市场开发",
+    "example_en": "Our regional manager highlighted \"market development\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「市场开发（market development）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "product-market fit",
+    "phonetic": "",
+    "meaning_cn": "产品市场契合",
+    "example_en": "In the meeting minutes, \"product-market fit\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「产品市场契合（product-market fit）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "competitive positioning",
+    "phonetic": "",
+    "meaning_cn": "竞争定位",
+    "example_en": "During our call with the utility, we used \"competitive positioning\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「竞争定位（competitive positioning）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "blue ocean strategy",
+    "phonetic": "",
+    "meaning_cn": "蓝海战略",
+    "example_en": "Please note \"blue ocean strategy\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「蓝海战略（blue ocean strategy）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "red ocean competition",
+    "phonetic": "",
+    "meaning_cn": "红海竞争",
+    "example_en": "Our regional manager highlighted \"red ocean competition\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「红海竞争（red ocean competition）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "disruptive innovation",
+    "phonetic": "",
+    "meaning_cn": "颠覆式创新",
+    "example_en": "In the meeting minutes, \"disruptive innovation\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「颠覆式创新（disruptive innovation）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "first-mover advantage retention",
+    "phonetic": "",
+    "meaning_cn": "保持先发优势",
+    "example_en": "During our call with the utility, we used \"first-mover advantage retention\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「保持先发优势（first-mover advantage retention）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "platform strategy",
+    "phonetic": "",
+    "meaning_cn": "平台战略",
+    "example_en": "Please note \"platform strategy\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「平台战略（platform strategy）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "ecosystem play",
+    "phonetic": "",
+    "meaning_cn": "生态布局",
+    "example_en": "Our regional manager highlighted \"ecosystem play\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「生态布局（ecosystem play）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "channel strategy",
+    "phonetic": "",
+    "meaning_cn": "渠道策略",
+    "example_en": "In the meeting minutes, \"channel strategy\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「渠道策略（channel strategy）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "direct sales model",
+    "phonetic": "",
+    "meaning_cn": "直销模式",
+    "example_en": "During our call with the utility, we used \"direct sales model\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「直销模式（direct sales model）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "indirect sales model",
+    "phonetic": "",
+    "meaning_cn": "间接销售模式",
+    "example_en": "Please note \"indirect sales model\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「间接销售模式（indirect sales model）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "hybrid sales model",
+    "phonetic": "",
+    "meaning_cn": "混合销售模式",
+    "example_en": "Our regional manager highlighted \"hybrid sales model\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「混合销售模式（hybrid sales model）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "inside sales team",
+    "phonetic": "",
+    "meaning_cn": "内部销售团队",
+    "example_en": "In the meeting minutes, \"inside sales team\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「内部销售团队（inside sales team）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "field sales force",
+    "phonetic": "",
+    "meaning_cn": "外勤销售队伍",
+    "example_en": "During our call with the utility, we used \"field sales force\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「外勤销售队伍（field sales force）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "sales enablement",
+    "phonetic": "",
+    "meaning_cn": "销售赋能",
+    "example_en": "Please note \"sales enablement\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「销售赋能（sales enablement）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "sales playbook",
+    "phonetic": "",
+    "meaning_cn": "销售手册",
+    "example_en": "Our regional manager highlighted \"sales playbook\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「销售手册（sales playbook）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "battle card",
+    "phonetic": "",
+    "meaning_cn": "竞品作战卡",
+    "example_en": "In the meeting minutes, \"battle card\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「竞品作战卡（battle card）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "competitive teardown",
+    "phonetic": "",
+    "meaning_cn": "竞品拆解分析",
+    "example_en": "During our call with the utility, we used \"competitive teardown\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「竞品拆解分析（competitive teardown）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "win-loss analysis",
+    "phonetic": "",
+    "meaning_cn": "赢单/丢单分析",
+    "example_en": "Please note \"win-loss analysis\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「赢单/丢单分析（win-loss analysis）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "pipeline hygiene",
+    "phonetic": "",
+    "meaning_cn": "管线健康度",
+    "example_en": "Our regional manager highlighted \"pipeline hygiene\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「管线健康度（pipeline hygiene）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "forecast accuracy",
+    "phonetic": "",
+    "meaning_cn": "预测准确度",
+    "example_en": "In the meeting minutes, \"forecast accuracy\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「预测准确度（forecast accuracy）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "commit forecast",
+    "phonetic": "",
+    "meaning_cn": "承诺预测",
+    "example_en": "During our call with the utility, we used \"commit forecast\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「承诺预测（commit forecast）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "best case forecast",
+    "phonetic": "",
+    "meaning_cn": "最佳情况预测",
+    "example_en": "Please note \"best case forecast\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「最佳情况预测（best case forecast）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "worst case forecast",
+    "phonetic": "",
+    "meaning_cn": "最差情况预测",
+    "example_en": "Our regional manager highlighted \"worst case forecast\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「最差情况预测（worst case forecast）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "quota attainment",
+    "phonetic": "",
+    "meaning_cn": "指标完成率",
+    "example_en": "In the meeting minutes, \"quota attainment\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「指标完成率（quota attainment）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "ramp-up period",
+    "phonetic": "",
+    "meaning_cn": "爬坡期",
+    "example_en": "During our call with the utility, we used \"ramp-up period\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「爬坡期（ramp-up period）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "ramp-to-quota",
+    "phonetic": "",
+    "meaning_cn": "达到指标",
+    "example_en": "Please note \"ramp-to-quota\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「达到指标（ramp-to-quota）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "sales funnel optimization",
+    "phonetic": "",
+    "meaning_cn": "销售漏斗优化",
+    "example_en": "Our regional manager highlighted \"sales funnel optimization\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「销售漏斗优化（sales funnel optimization）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "conversion rate improvement",
+    "phonetic": "",
+    "meaning_cn": "转化率提升",
+    "example_en": "In the meeting minutes, \"conversion rate improvement\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「转化率提升（conversion rate improvement）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "deal velocity",
+    "phonetic": "",
+    "meaning_cn": "交易速度",
+    "example_en": "During our call with the utility, we used \"deal velocity\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「交易速度（deal velocity）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "sales cycle reduction",
+    "phonetic": "",
+    "meaning_cn": "缩短销售周期",
+    "example_en": "Please note \"sales cycle reduction\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「缩短销售周期（sales cycle reduction）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "average deal size",
+    "phonetic": "",
+    "meaning_cn": "平均订单金额",
+    "example_en": "Our regional manager highlighted \"average deal size\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「平均订单金额（average deal size）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "bookings vs billings",
+    "phonetic": "",
+    "meaning_cn": "订单 vs 开票",
+    "example_en": "In the meeting minutes, \"bookings vs billings\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「订单 vs 开票（bookings vs billings）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "backlog management",
+    "phonetic": "",
+    "meaning_cn": "在手订单管理",
+    "example_en": "During our call with the utility, we used \"backlog management\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「在手订单管理（backlog management）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "order intake",
+    "phonetic": "",
+    "meaning_cn": "订单 intake",
+    "example_en": "Please note \"order intake\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「订单 intake（order intake）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "revenue recognition timing",
+    "phonetic": "",
+    "meaning_cn": "收入确认时点",
+    "example_en": "Our regional manager highlighted \"revenue recognition timing\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「收入确认时点（revenue recognition timing）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "multi-year agreement",
+    "phonetic": "",
+    "meaning_cn": "多年期协议",
+    "example_en": "In the meeting minutes, \"multi-year agreement\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「多年期协议（multi-year agreement）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "subscription model",
+    "phonetic": "",
+    "meaning_cn": "订阅模式",
+    "example_en": "During our call with the utility, we used \"subscription model\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「订阅模式（subscription model）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "service revenue stream",
+    "phonetic": "",
+    "meaning_cn": "服务收入流",
+    "example_en": "Please note \"service revenue stream\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「服务收入流（service revenue stream）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "recurring revenue",
+    "phonetic": "",
+    "meaning_cn": "经常性收入",
+    "example_en": "Our regional manager highlighted \"recurring revenue\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「经常性收入（recurring revenue）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "ARR",
+    "phonetic": "",
+    "meaning_cn": "年度经常性收入",
+    "example_en": "In the meeting minutes, \"ARR\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「年度经常性收入（ARR）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer lifetime value",
+    "phonetic": "",
+    "meaning_cn": "客户终身价值",
+    "example_en": "During our call with the utility, we used \"customer lifetime value\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「客户终身价值（customer lifetime value）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CLV",
+    "phonetic": "",
+    "meaning_cn": "客户终身价值",
+    "example_en": "Please note \"CLV\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「客户终身价值（CLV）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer acquisition cost",
+    "phonetic": "",
+    "meaning_cn": "客户获取成本",
+    "example_en": "Our regional manager highlighted \"customer acquisition cost\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「客户获取成本（customer acquisition cost）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CAC",
+    "phonetic": "",
+    "meaning_cn": "客户获取成本",
+    "example_en": "In the meeting minutes, \"CAC\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户获取成本（CAC）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CLV to CAC ratio",
+    "phonetic": "",
+    "meaning_cn": "CLV/CAC 比率",
+    "example_en": "During our call with the utility, we used \"CLV to CAC ratio\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「CLV/CAC 比率（CLV to CAC ratio）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "churn rate",
+    "phonetic": "",
+    "meaning_cn": "流失率",
+    "example_en": "Please note \"churn rate\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「流失率（churn rate）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer retention rate",
+    "phonetic": "",
+    "meaning_cn": "客户保留率",
+    "example_en": "Our regional manager highlighted \"customer retention rate\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「客户保留率（customer retention rate）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "net revenue retention",
+    "phonetic": "",
+    "meaning_cn": "净收入留存",
+    "example_en": "In the meeting minutes, \"net revenue retention\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「净收入留存（net revenue retention）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "NRR",
+    "phonetic": "",
+    "meaning_cn": "净收入留存",
+    "example_en": "During our call with the utility, we used \"NRR\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「净收入留存（NRR）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "land-and-expand motion",
+    "phonetic": "",
+    "meaning_cn": "先落地再扩展策略",
+    "example_en": "Please note \"land-and-expand motion\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「先落地再扩展策略（land-and-expand motion）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "expansion revenue",
+    "phonetic": "",
+    "meaning_cn": "扩展收入",
+    "example_en": "Our regional manager highlighted \"expansion revenue\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「扩展收入（expansion revenue）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "whitespace analysis",
+    "phonetic": "",
+    "meaning_cn": "空白机会分析",
+    "example_en": "In the meeting minutes, \"whitespace analysis\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「空白机会分析（whitespace analysis）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "account penetration strategy",
+    "phonetic": "",
+    "meaning_cn": "客户渗透策略",
+    "example_en": "During our call with the utility, we used \"account penetration strategy\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「客户渗透策略（account penetration strategy）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "executive sponsorship program",
+    "phonetic": "",
+    "meaning_cn": "高管赞助计划",
+    "example_en": "Please note \"executive sponsorship program\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「高管赞助计划（executive sponsorship program）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer advisory board",
+    "phonetic": "",
+    "meaning_cn": "客户顾问委员会",
+    "example_en": "Our regional manager highlighted \"customer advisory board\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「客户顾问委员会（customer advisory board）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CAB",
+    "phonetic": "",
+    "meaning_cn": "客户顾问委员会",
+    "example_en": "In the meeting minutes, \"CAB\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户顾问委员会（CAB）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "voice-of-customer program",
+    "phonetic": "",
+    "meaning_cn": "客户之声项目",
+    "example_en": "During our call with the utility, we used \"voice-of-customer program\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「客户之声项目（voice-of-customer program）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer success manager",
+    "phonetic": "",
+    "meaning_cn": "客户成功经理",
+    "example_en": "Please note \"customer success manager\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「客户成功经理（customer success manager）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CSM",
+    "phonetic": "",
+    "meaning_cn": "客户成功经理",
+    "example_en": "Our regional manager highlighted \"CSM\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「客户成功经理（CSM）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer health score",
+    "phonetic": "",
+    "meaning_cn": "客户健康度评分",
+    "example_en": "In the meeting minutes, \"customer health score\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户健康度评分（customer health score）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "at-risk account",
+    "phonetic": "",
+    "meaning_cn": "风险客户",
+    "example_en": "During our call with the utility, we used \"at-risk account\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「风险客户（at-risk account）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "save plan",
+    "phonetic": "",
+    "meaning_cn": "挽留计划",
+    "example_en": "Please note \"save plan\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「挽留计划（save plan）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "renewal strategy",
+    "phonetic": "",
+    "meaning_cn": "续约策略",
+    "example_en": "Our regional manager highlighted \"renewal strategy\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「续约策略（renewal strategy）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "multi-threaded relationship",
+    "phonetic": "",
+    "meaning_cn": "多线关系",
+    "example_en": "In the meeting minutes, \"multi-threaded relationship\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「多线关系（multi-threaded relationship）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "executive alignment meeting",
+    "phonetic": "",
+    "meaning_cn": "高管对齐会议",
+    "example_en": "During our call with the utility, we used \"executive alignment meeting\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「高管对齐会议（executive alignment meeting）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "QBR presentation",
+    "phonetic": "",
+    "meaning_cn": "QBR 汇报",
+    "example_en": "Please note \"QBR presentation\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「QBR 汇报（QBR presentation）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "business review deck",
+    "phonetic": "",
+    "meaning_cn": "业务回顾材料",
+    "example_en": "Our regional manager highlighted \"business review deck\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「业务回顾材料（business review deck）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "strategic account plan",
+    "phonetic": "",
+    "meaning_cn": "战略客户计划",
+    "example_en": "In the meeting minutes, \"strategic account plan\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「战略客户计划（strategic account plan）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "joint business plan",
+    "phonetic": "",
+    "meaning_cn": "联合商业计划",
+    "example_en": "During our call with the utility, we used \"joint business plan\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「联合商业计划（joint business plan）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "JBP",
+    "phonetic": "",
+    "meaning_cn": "联合商业计划",
+    "example_en": "Please note \"JBP\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「联合商业计划（JBP）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "co-innovation roadmap",
+    "phonetic": "",
+    "meaning_cn": "联合创新路线图",
+    "example_en": "Our regional manager highlighted \"co-innovation roadmap\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「联合创新路线图（co-innovation roadmap）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "technology roadmap alignment",
+    "phonetic": "",
+    "meaning_cn": "技术路线图对齐",
+    "example_en": "In the meeting minutes, \"technology roadmap alignment\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「技术路线图对齐（technology roadmap alignment）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "R&D collaboration framework",
+    "phonetic": "",
+    "meaning_cn": "研发合作框架",
+    "example_en": "During our call with the utility, we used \"R&D collaboration framework\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「研发合作框架（R&D collaboration framework）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "intellectual property sharing",
+    "phonetic": "",
+    "meaning_cn": "知识产权共享",
+    "example_en": "Please note \"intellectual property sharing\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「知识产权共享（intellectual property sharing）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "licensing revenue model",
+    "phonetic": "",
+    "meaning_cn": "许可收入模式",
+    "example_en": "Our regional manager highlighted \"licensing revenue model\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「许可收入模式（licensing revenue model）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "OEM partnership model",
+    "phonetic": "",
+    "meaning_cn": "OEM 合作模式",
+    "example_en": "In the meeting minutes, \"OEM partnership model\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「OEM 合作模式（OEM partnership model）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "strategic supplier status",
+    "phonetic": "",
+    "meaning_cn": "战略供应商地位",
+    "example_en": "During our call with the utility, we used \"strategic supplier status\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「战略供应商地位（strategic supplier status）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "preferred vendor program",
+    "phonetic": "",
+    "meaning_cn": "优选供应商计划",
+    "example_en": "Please note \"preferred vendor program\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「优选供应商计划（preferred vendor program）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "vendor scorecard program",
+    "phonetic": "",
+    "meaning_cn": "供应商评分计划",
+    "example_en": "Our regional manager highlighted \"vendor scorecard program\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「供应商评分计划（vendor scorecard program）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "supplier performance review",
+    "phonetic": "",
+    "meaning_cn": "供应商绩效回顾",
+    "example_en": "In the meeting minutes, \"supplier performance review\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「供应商绩效回顾（supplier performance review）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "SLA penalty mechanism",
+    "phonetic": "",
+    "meaning_cn": "SLA 罚则机制",
+    "example_en": "During our call with the utility, we used \"SLA penalty mechanism\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「SLA 罚则机制（SLA penalty mechanism）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "gain-sharing arrangement",
+    "phonetic": "",
+    "meaning_cn": "收益分享安排",
+    "example_en": "Please note \"gain-sharing arrangement\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「收益分享安排（gain-sharing arrangement）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "risk-reward sharing",
+    "phonetic": "",
+    "meaning_cn": "风险收益共担",
+    "example_en": "Our regional manager highlighted \"risk-reward sharing\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「风险收益共担（risk-reward sharing）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "alliance governance model",
+    "phonetic": "",
+    "meaning_cn": "联盟治理模式",
+    "example_en": "In the meeting minutes, \"alliance governance model\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「联盟治理模式（alliance governance model）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "steering committee",
+    "phonetic": "",
+    "meaning_cn": "指导委员会",
+    "example_en": "During our call with the utility, we used \"steering committee\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「指导委员会（steering committee）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "program management office",
+    "phonetic": "",
+    "meaning_cn": "项目管理办公室",
+    "example_en": "Please note \"program management office\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「项目管理办公室（program management office）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "PMO",
+    "phonetic": "",
+    "meaning_cn": "项目管理办公室",
+    "example_en": "Our regional manager highlighted \"PMO\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「项目管理办公室（PMO）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "stage-gate process",
+    "phonetic": "",
+    "meaning_cn": "阶段门流程",
+    "example_en": "In the meeting minutes, \"stage-gate process\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「阶段门流程（stage-gate process）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "gated review",
+    "phonetic": "",
+    "meaning_cn": "门控评审",
+    "example_en": "During our call with the utility, we used \"gated review\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「门控评审（gated review）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "go-live readiness review",
+    "phonetic": "",
+    "meaning_cn": "上线就绪评审",
+    "example_en": "Please note \"go-live readiness review\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「上线就绪评审（go-live readiness review）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "benefits realization",
+    "phonetic": "",
+    "meaning_cn": "收益实现",
+    "example_en": "Our regional manager highlighted \"benefits realization\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「收益实现（benefits realization）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "change management plan",
+    "phonetic": "",
+    "meaning_cn": "变革管理计划",
+    "example_en": "In the meeting minutes, \"change management plan\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「变革管理计划（change management plan）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "stakeholder engagement plan",
+    "phonetic": "",
+    "meaning_cn": "利益相关方参与计划",
+    "example_en": "During our call with the utility, we used \"stakeholder engagement plan\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「利益相关方参与计划（stakeholder engagement plan）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "communication cascade",
+    "phonetic": "",
+    "meaning_cn": "信息逐级传达",
+    "example_en": "Please note \"communication cascade\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「信息逐级传达（communication cascade）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "town hall meeting",
+    "phonetic": "",
+    "meaning_cn": "全员大会",
+    "example_en": "Our regional manager highlighted \"town hall meeting\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「全员大会（town hall meeting）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "all-hands meeting",
+    "phonetic": "",
+    "meaning_cn": "全员会议",
+    "example_en": "In the meeting minutes, \"all-hands meeting\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「全员会议（all-hands meeting）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "post-mortem review",
+    "phonetic": "",
+    "meaning_cn": "事后复盘",
+    "example_en": "During our call with the utility, we used \"post-mortem review\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「事后复盘（post-mortem review）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "retrospective session",
+    "phonetic": "",
+    "meaning_cn": "回顾会议",
+    "example_en": "Please note \"retrospective session\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「回顾会议（retrospective session）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "continuous learning culture",
+    "phonetic": "",
+    "meaning_cn": "持续学习文化",
+    "example_en": "Our regional manager highlighted \"continuous learning culture\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「持续学习文化（continuous learning culture）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "knowledge management system",
+    "phonetic": "",
+    "meaning_cn": "知识管理系统",
+    "example_en": "In the meeting minutes, \"knowledge management system\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「知识管理系统（knowledge management system）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "best practice sharing",
+    "phonetic": "",
+    "meaning_cn": "最佳实践分享",
+    "example_en": "During our call with the utility, we used \"best practice sharing\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「最佳实践分享（best practice sharing）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "center of excellence",
+    "phonetic": "",
+    "meaning_cn": "卓越中心",
+    "example_en": "Please note \"center of excellence\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「卓越中心（center of excellence）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CoE",
+    "phonetic": "",
+    "meaning_cn": "卓越中心",
+    "example_en": "Our regional manager highlighted \"CoE\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「卓越中心（CoE）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "digital sales tools",
+    "phonetic": "",
+    "meaning_cn": "数字化销售工具",
+    "example_en": "In the meeting minutes, \"digital sales tools\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「数字化销售工具（digital sales tools）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CRM adoption",
+    "phonetic": "",
+    "meaning_cn": "CRM 采用",
+    "example_en": "During our call with the utility, we used \"CRM adoption\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「CRM 采用（CRM adoption）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "Salesforce pipeline",
+    "phonetic": "",
+    "meaning_cn": "Salesforce 管线",
+    "example_en": "Please note \"Salesforce pipeline\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「Salesforce 管线（Salesforce pipeline）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "CPQ system",
+    "phonetic": "",
+    "meaning_cn": "配置报价系统",
+    "example_en": "Our regional manager highlighted \"CPQ system\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「配置报价系统（CPQ system）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "configure price quote",
+    "phonetic": "",
+    "meaning_cn": "配置定价报价",
+    "example_en": "In the meeting minutes, \"configure price quote\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「配置定价报价（configure price quote）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "product configurator",
+    "phonetic": "",
+    "meaning_cn": "产品配置器",
+    "example_en": "During our call with the utility, we used \"product configurator\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「产品配置器（product configurator）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "rules-based pricing",
+    "phonetic": "",
+    "meaning_cn": "规则定价",
+    "example_en": "Please note \"rules-based pricing\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「规则定价（rules-based pricing）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "dynamic pricing engine",
+    "phonetic": "",
+    "meaning_cn": "动态定价引擎",
+    "example_en": "Our regional manager highlighted \"dynamic pricing engine\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「动态定价引擎（dynamic pricing engine）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "deal desk review",
+    "phonetic": "",
+    "meaning_cn": "交易台审核",
+    "example_en": "In the meeting minutes, \"deal desk review\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「交易台审核（deal desk review）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "approval matrix",
+    "phonetic": "",
+    "meaning_cn": "审批矩阵",
+    "example_en": "During our call with the utility, we used \"approval matrix\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「审批矩阵（approval matrix）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "delegation of authority",
+    "phonetic": "",
+    "meaning_cn": "授权委托",
+    "example_en": "Please note \"delegation of authority\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「授权委托（delegation of authority）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "DoA",
+    "phonetic": "",
+    "meaning_cn": "授权委托",
+    "example_en": "Our regional manager highlighted \"DoA\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「授权委托（DoA）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "margin guardrail",
+    "phonetic": "",
+    "meaning_cn": "利润护栏",
+    "example_en": "In the meeting minutes, \"margin guardrail\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「利润护栏（margin guardrail）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "floor price policy",
+    "phonetic": "",
+    "meaning_cn": "底价政策",
+    "example_en": "During our call with the utility, we used \"floor price policy\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「底价政策（floor price policy）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "pricing governance",
+    "phonetic": "",
+    "meaning_cn": "定价治理",
+    "example_en": "Please note \"pricing governance\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「定价治理（pricing governance）」相关表达。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "global pricing harmonization",
+    "phonetic": "",
+    "meaning_cn": "全球定价协调",
+    "example_en": "Our regional manager highlighted \"global pricing harmonization\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「全球定价协调（global pricing harmonization）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "transfer pricing policy",
+    "phonetic": "",
+    "meaning_cn": "转让定价政策",
+    "example_en": "In the meeting minutes, \"transfer pricing policy\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「转让定价政策（transfer pricing policy）」列为销售团队的关键行动项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "intercompany billing",
+    "phonetic": "",
+    "meaning_cn": "公司间结算",
+    "example_en": "During our call with the utility, we used \"intercompany billing\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「公司间结算（intercompany billing）」来对齐下一步安排。",
+    "tags": [
+      "advanced"
+    ]
+  }
+]

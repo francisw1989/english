@@ -1,0 +1,1982 @@
+[
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "tender document",
+    "phonetic": "",
+    "meaning_cn": "招标文件",
+    "example_en": "\"tender document\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「招标文件（tender document）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "invitation to bid",
+    "phonetic": "",
+    "meaning_cn": "投标邀请",
+    "example_en": "The FAT protocol includes a checklist item for \"invitation to bid\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「投标邀请（invitation to bid）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "ITB",
+    "phonetic": "",
+    "meaning_cn": "投标邀请书",
+    "example_en": "After SAT, the utility requested documentation related to \"ITB\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「投标邀请书（ITB）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "RFP",
+    "phonetic": "",
+    "meaning_cn": "方案征求书",
+    "example_en": "The project manager updated the client on \"RFP\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「方案征求书（RFP）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "RFI",
+    "phonetic": "",
+    "meaning_cn": "信息请求",
+    "example_en": "\"RFI\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「信息请求（RFI）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "EOI",
+    "phonetic": "",
+    "meaning_cn": "表达兴趣",
+    "example_en": "The FAT protocol includes a checklist item for \"EOI\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「表达兴趣（EOI）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "pre-bid meeting",
+    "phonetic": "",
+    "meaning_cn": "标前会议",
+    "example_en": "After SAT, the utility requested documentation related to \"pre-bid meeting\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「标前会议（pre-bid meeting）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "pre-bid clarification",
+    "phonetic": "",
+    "meaning_cn": "标前澄清",
+    "example_en": "The project manager updated the client on \"pre-bid clarification\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「标前澄清（pre-bid clarification）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "site inspection",
+    "phonetic": "",
+    "meaning_cn": "现场踏勘",
+    "example_en": "\"site inspection\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「现场踏勘（site inspection）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid submission deadline",
+    "phonetic": "",
+    "meaning_cn": "投标截止",
+    "example_en": "The FAT protocol includes a checklist item for \"bid submission deadline\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「投标截止（bid submission deadline）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid opening",
+    "phonetic": "",
+    "meaning_cn": "开标",
+    "example_en": "After SAT, the utility requested documentation related to \"bid opening\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「开标（bid opening）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical bid",
+    "phonetic": "",
+    "meaning_cn": "技术标",
+    "example_en": "The project manager updated the client on \"technical bid\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「技术标（technical bid）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "commercial bid",
+    "phonetic": "",
+    "meaning_cn": "商务标",
+    "example_en": "\"commercial bid\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「商务标（commercial bid）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "price bid",
+    "phonetic": "",
+    "meaning_cn": "价格标",
+    "example_en": "The FAT protocol includes a checklist item for \"price bid\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「价格标（price bid）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "two-envelope system",
+    "phonetic": "",
+    "meaning_cn": "双信封制",
+    "example_en": "After SAT, the utility requested documentation related to \"two-envelope system\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「双信封制（two-envelope system）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "single envelope",
+    "phonetic": "",
+    "meaning_cn": "单信封",
+    "example_en": "The project manager updated the client on \"single envelope\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「单信封（single envelope）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid validity period",
+    "phonetic": "",
+    "meaning_cn": "投标有效期",
+    "example_en": "\"bid validity period\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「投标有效期（bid validity period）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid security",
+    "phonetic": "",
+    "meaning_cn": "投标保证金",
+    "example_en": "The FAT protocol includes a checklist item for \"bid security\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「投标保证金（bid security）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid bond validity",
+    "phonetic": "",
+    "meaning_cn": "投标保函有效期",
+    "example_en": "After SAT, the utility requested documentation related to \"bid bond validity\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「投标保函有效期（bid bond validity）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "performance bond",
+    "phonetic": "",
+    "meaning_cn": "履约保函",
+    "example_en": "The project manager updated the client on \"performance bond\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「履约保函（performance bond）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "advance payment guarantee",
+    "phonetic": "",
+    "meaning_cn": "预付款保函",
+    "example_en": "\"advance payment guarantee\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「预付款保函（advance payment guarantee）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "retention guarantee",
+    "phonetic": "",
+    "meaning_cn": "保留金保函",
+    "example_en": "The FAT protocol includes a checklist item for \"retention guarantee\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「保留金保函（retention guarantee）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "warranty bond",
+    "phonetic": "",
+    "meaning_cn": "质保保函",
+    "example_en": "After SAT, the utility requested documentation related to \"warranty bond\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「质保保函（warranty bond）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bank guarantee format",
+    "phonetic": "",
+    "meaning_cn": "银行保函格式",
+    "example_en": "The project manager updated the client on \"bank guarantee format\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「银行保函格式（bank guarantee format）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "unconditional guarantee",
+    "phonetic": "",
+    "meaning_cn": "无条件保函",
+    "example_en": "\"unconditional guarantee\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「无条件保函（unconditional guarantee）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "conditional guarantee",
+    "phonetic": "",
+    "meaning_cn": "有条件保函",
+    "example_en": "The FAT protocol includes a checklist item for \"conditional guarantee\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「有条件保函（conditional guarantee）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid evaluation",
+    "phonetic": "",
+    "meaning_cn": "评标",
+    "example_en": "After SAT, the utility requested documentation related to \"bid evaluation\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「评标（bid evaluation）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical evaluation",
+    "phonetic": "",
+    "meaning_cn": "技术评标",
+    "example_en": "The project manager updated the client on \"technical evaluation\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「技术评标（technical evaluation）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "commercial evaluation",
+    "phonetic": "",
+    "meaning_cn": "商务评标",
+    "example_en": "\"commercial evaluation\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「商务评标（commercial evaluation）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "combined evaluation",
+    "phonetic": "",
+    "meaning_cn": "综合评标",
+    "example_en": "The FAT protocol includes a checklist item for \"combined evaluation\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「综合评标（combined evaluation）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "lowest bid",
+    "phonetic": "",
+    "meaning_cn": "最低价投标",
+    "example_en": "After SAT, the utility requested documentation related to \"lowest bid\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「最低价投标（lowest bid）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "best value bid",
+    "phonetic": "",
+    "meaning_cn": "最优价值投标",
+    "example_en": "The project manager updated the client on \"best value bid\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「最优价值投标（best value bid）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "quality and cost based selection",
+    "phonetic": "",
+    "meaning_cn": "质量与成本综合选择",
+    "example_en": "\"quality and cost based selection\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「质量与成本综合选择（quality and cost based selection）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "QCBS",
+    "phonetic": "",
+    "meaning_cn": "质量与成本综合选择",
+    "example_en": "The FAT protocol includes a checklist item for \"QCBS\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「质量与成本综合选择（QCBS）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical pass/fail",
+    "phonetic": "",
+    "meaning_cn": "技术合格/不合格",
+    "example_en": "After SAT, the utility requested documentation related to \"technical pass/fail\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「技术合格/不合格（technical pass/fail）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "mandatory requirement",
+    "phonetic": "",
+    "meaning_cn": "强制性要求",
+    "example_en": "The project manager updated the client on \"mandatory requirement\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「强制性要求（mandatory requirement）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "shall requirement",
+    "phonetic": "",
+    "meaning_cn": "应满足要求",
+    "example_en": "\"shall requirement\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「应满足要求（shall requirement）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "should requirement",
+    "phonetic": "",
+    "meaning_cn": "宜满足要求",
+    "example_en": "The FAT protocol includes a checklist item for \"should requirement\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「宜满足要求（should requirement）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "may requirement",
+    "phonetic": "",
+    "meaning_cn": "可选项要求",
+    "example_en": "After SAT, the utility requested documentation related to \"may requirement\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「可选项要求（may requirement）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical specification compliance",
+    "phonetic": "",
+    "meaning_cn": "技术规范符合性",
+    "example_en": "The project manager updated the client on \"technical specification compliance\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「技术规范符合性（technical specification compliance）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "no deviation",
+    "phonetic": "",
+    "meaning_cn": "无偏差",
+    "example_en": "\"no deviation\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「无偏差（no deviation）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "minor deviation",
+    "phonetic": "",
+    "meaning_cn": "微小偏差",
+    "example_en": "The FAT protocol includes a checklist item for \"minor deviation\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「微小偏差（minor deviation）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "major deviation",
+    "phonetic": "",
+    "meaning_cn": "重大偏差",
+    "example_en": "After SAT, the utility requested documentation related to \"major deviation\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「重大偏差（major deviation）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "material deviation",
+    "phonetic": "",
+    "meaning_cn": "实质性偏差",
+    "example_en": "The project manager updated the client on \"material deviation\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「实质性偏差（material deviation）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "deviation approval",
+    "phonetic": "",
+    "meaning_cn": "偏差批准",
+    "example_en": "\"deviation approval\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「偏差批准（deviation approval）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "exception request",
+    "phonetic": "",
+    "meaning_cn": "例外申请",
+    "example_en": "The FAT protocol includes a checklist item for \"exception request\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「例外申请（exception request）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "waiver request",
+    "phonetic": "",
+    "meaning_cn": "豁免申请",
+    "example_en": "After SAT, the utility requested documentation related to \"waiver request\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「豁免申请（waiver request）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "equivalent standard",
+    "phonetic": "",
+    "meaning_cn": "等效标准",
+    "example_en": "The project manager updated the client on \"equivalent standard\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「等效标准（equivalent standard）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "or equal",
+    "phonetic": "",
+    "meaning_cn": "或同等",
+    "example_en": "\"or equal\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「或同等（or equal）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "approved equal",
+    "phonetic": "",
+    "meaning_cn": "批准同等",
+    "example_en": "The FAT protocol includes a checklist item for \"approved equal\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「批准同等（approved equal）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "reference standard list",
+    "phonetic": "",
+    "meaning_cn": "引用标准清单",
+    "example_en": "After SAT, the utility requested documentation related to \"reference standard list\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「引用标准清单（reference standard list）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "applicable standard",
+    "phonetic": "",
+    "meaning_cn": "适用标准",
+    "example_en": "The project manager updated the client on \"applicable standard\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「适用标准（applicable standard）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "latest edition",
+    "phonetic": "",
+    "meaning_cn": "最新版",
+    "example_en": "\"latest edition\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「最新版（latest edition）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "including amendments",
+    "phonetic": "",
+    "meaning_cn": "含修订",
+    "example_en": "The FAT protocol includes a checklist item for \"including amendments\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「含修订（including amendments）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "type test report",
+    "phonetic": "",
+    "meaning_cn": "型式试验报告",
+    "example_en": "After SAT, the utility requested documentation related to \"type test report\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「型式试验报告（type test report）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "routine test report",
+    "phonetic": "",
+    "meaning_cn": "例行试验报告",
+    "example_en": "The project manager updated the client on \"routine test report\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「例行试验报告（routine test report）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "special test report",
+    "phonetic": "",
+    "meaning_cn": "特殊试验报告",
+    "example_en": "\"special test report\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「特殊试验报告（special test report）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "design test",
+    "phonetic": "",
+    "meaning_cn": "设计试验",
+    "example_en": "The FAT protocol includes a checklist item for \"design test\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「设计试验（design test）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "production test",
+    "phonetic": "",
+    "meaning_cn": "生产试验",
+    "example_en": "After SAT, the utility requested documentation related to \"production test\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「生产试验（production test）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "witness test",
+    "phonetic": "",
+    "meaning_cn": "见证试验",
+    "example_en": "The project manager updated the client on \"witness test\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「见证试验（witness test）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "third-party test",
+    "phonetic": "",
+    "meaning_cn": "第三方试验",
+    "example_en": "\"third-party test\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「第三方试验（third-party test）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "accredited test body",
+    "phonetic": "",
+    "meaning_cn": "认可试验机构",
+    "example_en": "The FAT protocol includes a checklist item for \"accredited test body\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「认可试验机构（accredited test body）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "test certificate validity",
+    "phonetic": "",
+    "meaning_cn": "试验证书有效期",
+    "example_en": "After SAT, the utility requested documentation related to \"test certificate validity\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「试验证书有效期（test certificate validity）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "factory audit",
+    "phonetic": "",
+    "meaning_cn": "工厂审核",
+    "example_en": "The project manager updated the client on \"factory audit\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「工厂审核（factory audit）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "quality audit",
+    "phonetic": "",
+    "meaning_cn": "质量审核",
+    "example_en": "\"quality audit\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「质量审核（quality audit）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical audit",
+    "phonetic": "",
+    "meaning_cn": "技术审核",
+    "example_en": "The FAT protocol includes a checklist item for \"technical audit\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「技术审核（technical audit）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "prequalification document",
+    "phonetic": "",
+    "meaning_cn": "资格预审文件",
+    "example_en": "After SAT, the utility requested documentation related to \"prequalification document\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「资格预审文件（prequalification document）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "PQ document",
+    "phonetic": "",
+    "meaning_cn": "资格预审文件",
+    "example_en": "The project manager updated the client on \"PQ document\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「资格预审文件（PQ document）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "financial capability",
+    "phonetic": "",
+    "meaning_cn": "财务能力",
+    "example_en": "\"financial capability\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「财务能力（financial capability）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "experience requirement",
+    "phonetic": "",
+    "meaning_cn": "业绩要求",
+    "example_en": "The FAT protocol includes a checklist item for \"experience requirement\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「业绩要求（experience requirement）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "similar contract value",
+    "phonetic": "",
+    "meaning_cn": "类似合同金额",
+    "example_en": "After SAT, the utility requested documentation related to \"similar contract value\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「类似合同金额（similar contract value）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "minimum experience years",
+    "phonetic": "",
+    "meaning_cn": "最低经验年限",
+    "example_en": "The project manager updated the client on \"minimum experience years\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「最低经验年限（minimum experience years）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "key personnel CV",
+    "phonetic": "",
+    "meaning_cn": "关键人员简历",
+    "example_en": "\"key personnel CV\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「关键人员简历（key personnel CV）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "project reference list",
+    "phonetic": "",
+    "meaning_cn": "项目参考清单",
+    "example_en": "The FAT protocol includes a checklist item for \"project reference list\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「项目参考清单（project reference list）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "client reference letter",
+    "phonetic": "",
+    "meaning_cn": "客户推荐信",
+    "example_en": "After SAT, the utility requested documentation related to \"client reference letter\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「客户推荐信（client reference letter）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "performance certificate",
+    "phonetic": "",
+    "meaning_cn": "履约证明",
+    "example_en": "The project manager updated the client on \"performance certificate\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「履约证明（performance certificate）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "completion certificate",
+    "phonetic": "",
+    "meaning_cn": "竣工证明",
+    "example_en": "\"completion certificate\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「竣工证明（completion certificate）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "litigation history",
+    "phonetic": "",
+    "meaning_cn": "诉讼历史",
+    "example_en": "The FAT protocol includes a checklist item for \"litigation history\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「诉讼历史（litigation history）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "blacklist check",
+    "phonetic": "",
+    "meaning_cn": "黑名单核查",
+    "example_en": "After SAT, the utility requested documentation related to \"blacklist check\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「黑名单核查（blacklist check）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "debarment",
+    "phonetic": "",
+    "meaning_cn": "禁止投标",
+    "example_en": "The project manager updated the client on \"debarment\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「禁止投标（debarment）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "conflict of interest",
+    "phonetic": "",
+    "meaning_cn": "利益冲突",
+    "example_en": "\"conflict of interest\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「利益冲突（conflict of interest）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "joint venture bid",
+    "phonetic": "",
+    "meaning_cn": "联合体投标",
+    "example_en": "The FAT protocol includes a checklist item for \"joint venture bid\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「联合体投标（joint venture bid）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "consortium agreement",
+    "phonetic": "",
+    "meaning_cn": "联合体协议",
+    "example_en": "After SAT, the utility requested documentation related to \"consortium agreement\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「联合体协议（consortium agreement）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "lead member",
+    "phonetic": "",
+    "meaning_cn": "牵头方",
+    "example_en": "The project manager updated the client on \"lead member\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「牵头方（lead member）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "subcontractor declaration",
+    "phonetic": "",
+    "meaning_cn": "分包商声明",
+    "example_en": "\"subcontractor declaration\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「分包商声明（subcontractor declaration）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "local partner requirement",
+    "phonetic": "",
+    "meaning_cn": "本地合作伙伴要求",
+    "example_en": "The FAT protocol includes a checklist item for \"local partner requirement\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「本地合作伙伴要求（local partner requirement）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "local content requirement",
+    "phonetic": "",
+    "meaning_cn": "本地化要求",
+    "example_en": "After SAT, the utility requested documentation related to \"local content requirement\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「本地化要求（local content requirement）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "indigenous content",
+    "phonetic": "",
+    "meaning_cn": "本土含量",
+    "example_en": "The project manager updated the client on \"indigenous content\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「本土含量（indigenous content）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "BEE compliance",
+    "phonetic": "",
+    "meaning_cn": "黑人经济振兴合规",
+    "example_en": "\"BEE compliance\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「黑人经济振兴合规（BEE compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "Saudi localization",
+    "phonetic": "",
+    "meaning_cn": "沙特本地化",
+    "example_en": "The FAT protocol includes a checklist item for \"Saudi localization\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「沙特本地化（Saudi localization）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "IKTVA",
+    "phonetic": "",
+    "meaning_cn": "沙特本地化计划",
+    "example_en": "After SAT, the utility requested documentation related to \"IKTVA\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「沙特本地化计划（IKTVA）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "technical proposal format",
+    "phonetic": "",
+    "meaning_cn": "技术方案格式",
+    "example_en": "The project manager updated the client on \"technical proposal format\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「技术方案格式（technical proposal format）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "method statement",
+    "phonetic": "",
+    "meaning_cn": "施工/方法说明",
+    "example_en": "\"method statement\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「施工/方法说明（method statement）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "project execution plan",
+    "phonetic": "",
+    "meaning_cn": "项目执行计划",
+    "example_en": "The FAT protocol includes a checklist item for \"project execution plan\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「项目执行计划（project execution plan）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "organization chart",
+    "phonetic": "",
+    "meaning_cn": "组织架构图",
+    "example_en": "After SAT, the utility requested documentation related to \"organization chart\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「组织架构图（organization chart）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "project team structure",
+    "phonetic": "",
+    "meaning_cn": "项目团队结构",
+    "example_en": "The project manager updated the client on \"project team structure\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「项目团队结构（project team structure）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "work schedule",
+    "phonetic": "",
+    "meaning_cn": "工期计划",
+    "example_en": "\"work schedule\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「工期计划（work schedule）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "Gantt chart",
+    "phonetic": "",
+    "meaning_cn": "甘特图",
+    "example_en": "The FAT protocol includes a checklist item for \"Gantt chart\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「甘特图（Gantt chart）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "critical path",
+    "phonetic": "",
+    "meaning_cn": "关键路径",
+    "example_en": "After SAT, the utility requested documentation related to \"critical path\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「关键路径（critical path）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "resource plan",
+    "phonetic": "",
+    "meaning_cn": "资源计划",
+    "example_en": "The project manager updated the client on \"resource plan\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「资源计划（resource plan）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "risk register",
+    "phonetic": "",
+    "meaning_cn": "风险登记册",
+    "example_en": "\"risk register\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「风险登记册（risk register）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "risk mitigation plan",
+    "phonetic": "",
+    "meaning_cn": "风险缓解计划",
+    "example_en": "The FAT protocol includes a checklist item for \"risk mitigation plan\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「风险缓解计划（risk mitigation plan）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "HSE plan",
+    "phonetic": "",
+    "meaning_cn": "健康安全环保计划",
+    "example_en": "After SAT, the utility requested documentation related to \"HSE plan\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「健康安全环保计划（HSE plan）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "quality plan",
+    "phonetic": "",
+    "meaning_cn": "质量计划",
+    "example_en": "The project manager updated the client on \"quality plan\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「质量计划（quality plan）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "inspection and test plan",
+    "phonetic": "",
+    "meaning_cn": "检验试验计划",
+    "example_en": "\"inspection and test plan\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「检验试验计划（inspection and test plan）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "ITP",
+    "phonetic": "",
+    "meaning_cn": "检验试验计划",
+    "example_en": "The FAT protocol includes a checklist item for \"ITP\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「检验试验计划（ITP）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "document submission list",
+    "phonetic": "",
+    "meaning_cn": "文件提交清单",
+    "example_en": "After SAT, the utility requested documentation related to \"document submission list\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「文件提交清单（document submission list）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "drawing list",
+    "phonetic": "",
+    "meaning_cn": "图纸清单",
+    "example_en": "The project manager updated the client on \"drawing list\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「图纸清单（drawing list）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "data sheet submission",
+    "phonetic": "",
+    "meaning_cn": "数据表提交",
+    "example_en": "\"data sheet submission\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「数据表提交（data sheet submission）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "catalogue submission",
+    "phonetic": "",
+    "meaning_cn": "样本提交",
+    "example_en": "The FAT protocol includes a checklist item for \"catalogue submission\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「样本提交（catalogue submission）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "calculation report",
+    "phonetic": "",
+    "meaning_cn": "计算报告",
+    "example_en": "After SAT, the utility requested documentation related to \"calculation report\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「计算报告（calculation report）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "short-circuit calculation",
+    "phonetic": "",
+    "meaning_cn": "短路计算",
+    "example_en": "The project manager updated the client on \"short-circuit calculation\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「短路计算（short-circuit calculation）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "insulation coordination study",
+    "phonetic": "",
+    "meaning_cn": "绝缘配合研究",
+    "example_en": "\"insulation coordination study\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「绝缘配合研究（insulation coordination study）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "earthing study",
+    "phonetic": "",
+    "meaning_cn": "接地研究",
+    "example_en": "The FAT protocol includes a checklist item for \"earthing study\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「接地研究（earthing study）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "protection coordination study",
+    "phonetic": "",
+    "meaning_cn": "保护配合研究",
+    "example_en": "After SAT, the utility requested documentation related to \"protection coordination study\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「保护配合研究（protection coordination study）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "arc flash study",
+    "phonetic": "",
+    "meaning_cn": "电弧闪光研究",
+    "example_en": "The project manager updated the client on \"arc flash study\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「电弧闪光研究（arc flash study）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "seismic analysis",
+    "phonetic": "",
+    "meaning_cn": "抗震分析",
+    "example_en": "\"seismic analysis\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「抗震分析（seismic analysis）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "foundation load",
+    "phonetic": "",
+    "meaning_cn": "基础荷载",
+    "example_en": "The FAT protocol includes a checklist item for \"foundation load\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「基础荷载（foundation load）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "civil interface drawing",
+    "phonetic": "",
+    "meaning_cn": "土建接口图",
+    "example_en": "After SAT, the utility requested documentation related to \"civil interface drawing\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「土建接口图（civil interface drawing）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "electrical interface",
+    "phonetic": "",
+    "meaning_cn": "电气接口",
+    "example_en": "The project manager updated the client on \"electrical interface\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「电气接口（electrical interface）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "secondary interface",
+    "phonetic": "",
+    "meaning_cn": "二次接口",
+    "example_en": "\"secondary interface\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「二次接口（secondary interface）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "SCADA interface",
+    "phonetic": "",
+    "meaning_cn": "SCADA 接口",
+    "example_en": "The FAT protocol includes a checklist item for \"SCADA interface\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「SCADA 接口（SCADA interface）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "communication protocol",
+    "phonetic": "",
+    "meaning_cn": "通信协议",
+    "example_en": "After SAT, the utility requested documentation related to \"communication protocol\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「通信协议（communication protocol）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "IEC 61850 compliance",
+    "phonetic": "",
+    "meaning_cn": "IEC 61850 符合性",
+    "example_en": "The project manager updated the client on \"IEC 61850 compliance\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「IEC 61850 符合性（IEC 61850 compliance）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "GOOSE message",
+    "phonetic": "",
+    "meaning_cn": "GOOSE 报文",
+    "example_en": "\"GOOSE message\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「GOOSE 报文（GOOSE message）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "MMS protocol",
+    "phonetic": "",
+    "meaning_cn": "MMS 协议",
+    "example_en": "The FAT protocol includes a checklist item for \"MMS protocol\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「MMS 协议（MMS protocol）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "substation automation",
+    "phonetic": "",
+    "meaning_cn": "变电站自动化",
+    "example_en": "After SAT, the utility requested documentation related to \"substation automation\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「变电站自动化（substation automation）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "SAS",
+    "phonetic": "",
+    "meaning_cn": "变电站自动化系统",
+    "example_en": "The project manager updated the client on \"SAS\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「变电站自动化系统（SAS）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "protection relay list",
+    "phonetic": "",
+    "meaning_cn": "保护继电器清单",
+    "example_en": "\"protection relay list\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「保护继电器清单（protection relay list）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "single line diagram approval",
+    "phonetic": "",
+    "meaning_cn": "单线图审批",
+    "example_en": "The FAT protocol includes a checklist item for \"single line diagram approval\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「单线图审批（single line diagram approval）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "general arrangement drawing",
+    "phonetic": "",
+    "meaning_cn": "总布置图",
+    "example_en": "After SAT, the utility requested documentation related to \"general arrangement drawing\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「总布置图（general arrangement drawing）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "GA drawing",
+    "phonetic": "",
+    "meaning_cn": "总布置图",
+    "example_en": "The project manager updated the client on \"GA drawing\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「总布置图（GA drawing）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "section drawing",
+    "phonetic": "",
+    "meaning_cn": "剖面图",
+    "example_en": "\"section drawing\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「剖面图（section drawing）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "foundation drawing",
+    "phonetic": "",
+    "meaning_cn": "基础图",
+    "example_en": "The FAT protocol includes a checklist item for \"foundation drawing\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「基础图（foundation drawing）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "cable schedule",
+    "phonetic": "",
+    "meaning_cn": "电缆清册",
+    "example_en": "After SAT, the utility requested documentation related to \"cable schedule\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「电缆清册（cable schedule）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "terminal diagram",
+    "phonetic": "",
+    "meaning_cn": "端子图",
+    "example_en": "The project manager updated the client on \"terminal diagram\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「端子图（terminal diagram）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "wiring diagram",
+    "phonetic": "",
+    "meaning_cn": "接线图",
+    "example_en": "\"wiring diagram\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「接线图（wiring diagram）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "nameplate drawing",
+    "phonetic": "",
+    "meaning_cn": "铭牌图",
+    "example_en": "The FAT protocol includes a checklist item for \"nameplate drawing\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「铭牌图（nameplate drawing）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "O&M manual draft",
+    "phonetic": "",
+    "meaning_cn": "运维手册草案",
+    "example_en": "After SAT, the utility requested documentation related to \"O&M manual draft\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「运维手册草案（O&M manual draft）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "spare parts list submission",
+    "phonetic": "",
+    "meaning_cn": "备件清单提交",
+    "example_en": "The project manager updated the client on \"spare parts list submission\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「备件清单提交（spare parts list submission）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "recommended spare parts",
+    "phonetic": "",
+    "meaning_cn": "推荐备件",
+    "example_en": "\"recommended spare parts\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「推荐备件（recommended spare parts）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "mandatory spare parts",
+    "phonetic": "",
+    "meaning_cn": "强制备件",
+    "example_en": "The FAT protocol includes a checklist item for \"mandatory spare parts\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「强制备件（mandatory spare parts）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "special tools list",
+    "phonetic": "",
+    "meaning_cn": "专用工具清单",
+    "example_en": "After SAT, the utility requested documentation related to \"special tools list\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「专用工具清单（special tools list）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "training plan submission",
+    "phonetic": "",
+    "meaning_cn": "培训计划提交",
+    "example_en": "The project manager updated the client on \"training plan submission\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「培训计划提交（training plan submission）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "warranty terms compliance",
+    "phonetic": "",
+    "meaning_cn": "质保条款符合性",
+    "example_en": "\"warranty terms compliance\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「质保条款符合性（warranty terms compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "LD cap",
+    "phonetic": "",
+    "meaning_cn": "违约金上限",
+    "example_en": "The FAT protocol includes a checklist item for \"LD cap\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「违约金上限（LD cap）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "limitation of liability",
+    "phonetic": "",
+    "meaning_cn": "责任限制",
+    "example_en": "After SAT, the utility requested documentation related to \"limitation of liability\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「责任限制（limitation of liability）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "force majeure clause",
+    "phonetic": "",
+    "meaning_cn": "不可抗力条款",
+    "example_en": "The project manager updated the client on \"force majeure clause\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「不可抗力条款（force majeure clause）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "governing law",
+    "phonetic": "",
+    "meaning_cn": "适用法律",
+    "example_en": "\"governing law\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「适用法律（governing law）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "dispute resolution",
+    "phonetic": "",
+    "meaning_cn": "争议解决",
+    "example_en": "The FAT protocol includes a checklist item for \"dispute resolution\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「争议解决（dispute resolution）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "arbitration clause",
+    "phonetic": "",
+    "meaning_cn": "仲裁条款",
+    "example_en": "After SAT, the utility requested documentation related to \"arbitration clause\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「仲裁条款（arbitration clause）」有关的资料。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "ICC arbitration",
+    "phonetic": "",
+    "meaning_cn": "ICC 仲裁",
+    "example_en": "The project manager updated the client on \"ICC arbitration\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「ICC 仲裁（ICC arbitration）」进展。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "SIAC arbitration",
+    "phonetic": "",
+    "meaning_cn": "新加坡国际仲裁",
+    "example_en": "\"SIAC arbitration\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「新加坡国际仲裁（SIAC arbitration）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "UNCITRAL rules",
+    "phonetic": "",
+    "meaning_cn": "联合国国际贸易法委员会规则",
+    "example_en": "The FAT protocol includes a checklist item for \"UNCITRAL rules\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「联合国国际贸易法委员会规则（UNCITRAL rules）」见证签字检查项。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid protest",
+    "phonetic": "",
+    "meaning_cn": "投标质疑",
+    "example_en": "After SAT, the utility requested documentation related to \"bid protest\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「投标质疑（bid protest）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "clarification log",
+    "phonetic": "",
+    "meaning_cn": "澄清记录",
+    "example_en": "The project manager updated the client on \"clarification log\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「澄清记录（clarification log）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "Q&A register",
+    "phonetic": "",
+    "meaning_cn": "问答登记",
+    "example_en": "\"Q&A register\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「问答登记（Q&A register）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "addendum issuance",
+    "phonetic": "",
+    "meaning_cn": "补遗发布",
+    "example_en": "The FAT protocol includes a checklist item for \"addendum issuance\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「补遗发布（addendum issuance）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid extension",
+    "phonetic": "",
+    "meaning_cn": "投标延期",
+    "example_en": "After SAT, the utility requested documentation related to \"bid extension\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「投标延期（bid extension）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid withdrawal",
+    "phonetic": "",
+    "meaning_cn": "撤标",
+    "example_en": "The project manager updated the client on \"bid withdrawal\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「撤标（bid withdrawal）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "no-bid decision",
+    "phonetic": "",
+    "meaning_cn": "放弃投标",
+    "example_en": "\"no-bid decision\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「放弃投标（no-bid decision）」。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "go/no-go meeting",
+    "phonetic": "",
+    "meaning_cn": "投/不投决策会",
+    "example_en": "The FAT protocol includes a checklist item for \"go/no-go meeting\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「投/不投决策会（go/no-go meeting）」见证签字检查项。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "bid strategy",
+    "phonetic": "",
+    "meaning_cn": "投标策略",
+    "example_en": "After SAT, the utility requested documentation related to \"bid strategy\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「投标策略（bid strategy）」有关的资料。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "pricing strategy",
+    "phonetic": "",
+    "meaning_cn": "定价策略",
+    "example_en": "The project manager updated the client on \"pricing strategy\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「定价策略（pricing strategy）」进展。",
+    "tags": [
+      "tender"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "power_project",
+    "term": "competitive intelligence",
+    "phonetic": "",
+    "meaning_cn": "竞争情报",
+    "example_en": "\"competitive intelligence\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「竞争情报（competitive intelligence）」。",
+    "tags": [
+      "tender"
+    ]
+  }
+]

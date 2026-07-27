@@ -1,0 +1,170 @@
+[
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "how about the payment terms",
+    "phonetic": "",
+    "meaning_cn": "付款条件如何",
+    "example_en": "We included \"how about the payment terms\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「付款条件如何（how about the payment terms）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "what Incoterms do you prefer",
+    "phonetic": "",
+    "meaning_cn": "您偏好什么贸易术语",
+    "example_en": "Buyers often ask about \"what Incoterms do you prefer\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「您偏好什么贸易术语（what Incoterms do you prefer）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "can you open an LC",
+    "phonetic": "",
+    "meaning_cn": "能开信用证吗",
+    "example_en": "The commercial team confirmed \"can you open an LC\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「能开信用证吗（can you open an LC）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "what is the bid deadline",
+    "phonetic": "",
+    "meaning_cn": "投标截止是什么时候",
+    "example_en": "Your RFQ response should clearly state \"what is the bid deadline\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「投标截止是什么时候（what is the bid deadline）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "when will you award the contract",
+    "phonetic": "",
+    "meaning_cn": "何时定标",
+    "example_en": "We included \"when will you award the contract\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「何时定标（when will you award the contract）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "how many bidders are there",
+    "phonetic": "",
+    "meaning_cn": "有多少投标者",
+    "example_en": "Buyers often ask about \"how many bidders are there\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「有多少投标者（how many bidders are there）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "what is the evaluation criteria",
+    "phonetic": "",
+    "meaning_cn": "评标标准是什么",
+    "example_en": "The commercial team confirmed \"what is the evaluation criteria\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「评标标准是什么（what is the evaluation criteria）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "price or quality weighted more",
+    "phonetic": "",
+    "meaning_cn": "价格还是质量权重更大",
+    "example_en": "Your RFQ response should clearly state \"price or quality weighted more\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「价格还是质量权重更大（price or quality weighted more）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "can we submit a deviation list",
+    "phonetic": "",
+    "meaning_cn": "能提交偏差表吗",
+    "example_en": "We included \"can we submit a deviation list\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「能提交偏差表吗（can we submit a deviation list）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "is a bid bond required",
+    "phonetic": "",
+    "meaning_cn": "需要投标保证金吗",
+    "example_en": "Buyers often ask about \"is a bid bond required\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「需要投标保证金吗（is a bid bond required）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "what is the performance bond percentage",
+    "phonetic": "",
+    "meaning_cn": "履约保函比例多少",
+    "example_en": "The commercial team confirmed \"what is the performance bond percentage\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「履约保函比例多少（what is the performance bond percentage）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "do you accept bank guarantee from China",
+    "phonetic": "",
+    "meaning_cn": "接受中国银行保函吗",
+    "example_en": "Your RFQ response should clearly state \"do you accept bank guarantee from China\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「接受中国银行保函吗（do you accept bank guarantee from China）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "what is the liquidated damages rate",
+    "phonetic": "",
+    "meaning_cn": "违约金比例多少",
+    "example_en": "We included \"what is the liquidated damages rate\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「违约金比例多少（what is the liquidated damages rate）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "is there a cap on LD",
+    "phonetic": "",
+    "meaning_cn": "违约金有上限吗",
+    "example_en": "Buyers often ask about \"is there a cap on LD\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「违约金有上限吗（is there a cap on LD）」。",
+    "tags": [
+      "dialogue"
+    ]
+  }
+]

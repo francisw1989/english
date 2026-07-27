@@ -1,0 +1,566 @@
+[
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "dead tank",
+    "phonetic": "",
+    "meaning_cn": "落地罐式",
+    "example_en": "The datasheet lists \"dead tank\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「落地罐式（dead tank）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "live tank",
+    "phonetic": "",
+    "meaning_cn": "瓷柱式",
+    "example_en": "Site engineers asked us to clarify \"live tank\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「瓷柱式（live tank）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "vacuum interrupter",
+    "phonetic": "",
+    "meaning_cn": "真空灭弧室",
+    "example_en": "Our breaker design meets the tender requirement for \"vacuum interrupter\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「真空灭弧室（vacuum interrupter）」的招标要求。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "operating mechanism",
+    "phonetic": "",
+    "meaning_cn": "操动机构",
+    "example_en": "\"operating mechanism\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「操动机构（operating mechanism）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "spring mechanism",
+    "phonetic": "",
+    "meaning_cn": "弹簧机构",
+    "example_en": "The datasheet lists \"spring mechanism\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「弹簧机构（spring mechanism）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "hydraulic mechanism",
+    "phonetic": "",
+    "meaning_cn": "液压机构",
+    "example_en": "Site engineers asked us to clarify \"hydraulic mechanism\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「液压机构（hydraulic mechanism）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "motor drive",
+    "phonetic": "",
+    "meaning_cn": "电动机构",
+    "example_en": "Our breaker design meets the tender requirement for \"motor drive\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「电动机构（motor drive）」的招标要求。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "gas density",
+    "phonetic": "",
+    "meaning_cn": "气体密度",
+    "example_en": "\"gas density\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「气体密度（gas density）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "density monitor",
+    "phonetic": "",
+    "meaning_cn": "密度继电器/密度监控",
+    "example_en": "The datasheet lists \"density monitor\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「密度继电器/密度监控（density monitor）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "bursting disc",
+    "phonetic": "",
+    "meaning_cn": "防爆膜",
+    "example_en": "Site engineers asked us to clarify \"bursting disc\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「防爆膜（bursting disc）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "absorber",
+    "phonetic": "",
+    "meaning_cn": "吸附剂",
+    "example_en": "Our breaker design meets the tender requirement for \"absorber\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「吸附剂（absorber）」的招标要求。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "bushing",
+    "phonetic": "",
+    "meaning_cn": "套管",
+    "example_en": "\"bushing\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「套管（bushing）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "cable sealing end",
+    "phonetic": "",
+    "meaning_cn": "电缆终端",
+    "example_en": "The datasheet lists \"cable sealing end\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「电缆终端（cable sealing end）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "plug-in",
+    "phonetic": "",
+    "meaning_cn": "插拔式",
+    "example_en": "Site engineers asked us to clarify \"plug-in\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「插拔式（plug-in）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "plug-and-play",
+    "phonetic": "",
+    "meaning_cn": "即插即用",
+    "example_en": "Our breaker design meets the tender requirement for \"plug-and-play\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「即插即用（plug-and-play）」的招标要求。",
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "compact GIS",
+    "phonetic": "",
+    "meaning_cn": "紧凑型 GIS",
+    "example_en": "\"compact GIS\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「紧凑型 GIS（compact GIS）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "hybrid switchgear",
+    "phonetic": "",
+    "meaning_cn": "混合式开关设备",
+    "example_en": "The datasheet lists \"hybrid switchgear\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「混合式开关设备（hybrid switchgear）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "PASS",
+    "phonetic": "",
+    "meaning_cn": "复合式开关设备",
+    "example_en": "Site engineers asked us to clarify \"PASS\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「复合式开关设备（PASS）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "RMU",
+    "phonetic": "",
+    "meaning_cn": "环网柜",
+    "example_en": "Our breaker design meets the tender requirement for \"RMU\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「环网柜（RMU）」的招标要求。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "pad-mounted",
+    "phonetic": "",
+    "meaning_cn": "箱式/落地式",
+    "example_en": "\"pad-mounted\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「箱式/落地式（pad-mounted）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "kiosk",
+    "phonetic": "",
+    "meaning_cn": "箱式电站/亭式",
+    "example_en": "The datasheet lists \"kiosk\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「箱式电站/亭式（kiosk）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "bus duct",
+    "phonetic": "",
+    "meaning_cn": "母线槽",
+    "example_en": "Site engineers asked us to clarify \"bus duct\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「母线槽（bus duct）」。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "conductor",
+    "phonetic": "",
+    "meaning_cn": "导体",
+    "example_en": "Our breaker design meets the tender requirement for \"conductor\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「导体（conductor）」的招标要求。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "enclosure",
+    "phonetic": "",
+    "meaning_cn": "外壳",
+    "example_en": "\"enclosure\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「外壳（enclosure）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "compartment",
+    "phonetic": "",
+    "meaning_cn": "隔室",
+    "example_en": "The datasheet lists \"compartment\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「隔室（compartment）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "partition",
+    "phonetic": "",
+    "meaning_cn": "隔板",
+    "example_en": "Site engineers asked us to clarify \"partition\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「隔板（partition）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "viewing window",
+    "phonetic": "",
+    "meaning_cn": "观察窗",
+    "example_en": "Our breaker design meets the tender requirement for \"viewing window\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「观察窗（viewing window）」的招标要求。",
+    "tags": [
+      "product"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "pressure relief",
+    "phonetic": "",
+    "meaning_cn": "泄压",
+    "example_en": "\"pressure relief\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「泄压（pressure relief）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "internal arc",
+    "phonetic": "",
+    "meaning_cn": "内部电弧",
+    "example_en": "The datasheet lists \"internal arc\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「内部电弧（internal arc）」。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "IAC",
+    "phonetic": "",
+    "meaning_cn": "内部电弧等级",
+    "example_en": "Site engineers asked us to clarify \"IAC\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「内部电弧等级（IAC）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "IP rating",
+    "phonetic": "",
+    "meaning_cn": "防护等级",
+    "example_en": "Our breaker design meets the tender requirement for \"IP rating\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「防护等级（IP rating）」的招标要求。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "IK rating",
+    "phonetic": "",
+    "meaning_cn": "抗冲击等级",
+    "example_en": "\"IK rating\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「抗冲击等级（IK rating）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "corrosion",
+    "phonetic": "",
+    "meaning_cn": "腐蚀",
+    "example_en": "The datasheet lists \"corrosion\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「腐蚀（corrosion）」。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "coating",
+    "phonetic": "",
+    "meaning_cn": "涂层",
+    "example_en": "Site engineers asked us to clarify \"coating\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「涂层（coating）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "galvanized",
+    "phonetic": "",
+    "meaning_cn": "镀锌的",
+    "example_en": "Our breaker design meets the tender requirement for \"galvanized\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「镀锌的（galvanized）」的招标要求。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "stainless steel",
+    "phonetic": "",
+    "meaning_cn": "不锈钢",
+    "example_en": "\"stainless steel\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「不锈钢（stainless steel）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "aluminum",
+    "phonetic": "",
+    "meaning_cn": "铝",
+    "example_en": "The datasheet lists \"aluminum\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「铝（aluminum）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "copper",
+    "phonetic": "",
+    "meaning_cn": "铜",
+    "example_en": "Site engineers asked us to clarify \"copper\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「铜（copper）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "silver plating",
+    "phonetic": "",
+    "meaning_cn": "镀银",
+    "example_en": "Our breaker design meets the tender requirement for \"silver plating\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「镀银（silver plating）」的招标要求。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "contact resistance",
+    "phonetic": "",
+    "meaning_cn": "接触电阻",
+    "example_en": "\"contact resistance\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「接触电阻（contact resistance）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "mechanical endurance",
+    "phonetic": "",
+    "meaning_cn": "机械寿命",
+    "example_en": "The datasheet lists \"mechanical endurance\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「机械寿命（mechanical endurance）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "electrical endurance",
+    "phonetic": "",
+    "meaning_cn": "电气寿命",
+    "example_en": "Site engineers asked us to clarify \"electrical endurance\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「电气寿命（electrical endurance）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "CO operation",
+    "phonetic": "",
+    "meaning_cn": "合分操作",
+    "example_en": "Our breaker design meets the tender requirement for \"CO operation\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「合分操作（CO operation）」的招标要求。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "O-CO",
+    "phonetic": "",
+    "meaning_cn": "分-合分操作循环",
+    "example_en": "\"O-CO\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「分-合分操作循环（O-CO）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "auto-reclosing",
+    "phonetic": "",
+    "meaning_cn": "自动重合闸",
+    "example_en": "The datasheet lists \"auto-reclosing\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「自动重合闸（auto-reclosing）」。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "sync check",
+    "phonetic": "",
+    "meaning_cn": "同期检定",
+    "example_en": "Site engineers asked us to clarify \"sync check\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「同期检定（sync check）」。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_products",
+    "term": "anti-pumping",
+    "phonetic": "",
+    "meaning_cn": "防跳跃",
+    "example_en": "Our breaker design meets the tender requirement for \"anti-pumping\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「防跳跃（anti-pumping）」的招标要求。",
+    "tags": [
+      "ops"
+    ]
+  }
+]

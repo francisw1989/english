@@ -1,0 +1,134 @@
+[
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "what documents are required at FAT",
+    "phonetic": "",
+    "meaning_cn": "FAT 需要什么文件",
+    "example_en": "The project manager updated the client on \"what documents are required at FAT\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「FAT 需要什么文件（what documents are required at FAT）」进展。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "will you witness the FAT",
+    "phonetic": "",
+    "meaning_cn": "您会见证 FAT 吗",
+    "example_en": "\"will you witness the FAT\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「您会见证 FAT 吗（will you witness the FAT）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "how many days for SAT",
+    "phonetic": "",
+    "meaning_cn": "SAT 需要几天",
+    "example_en": "The FAT protocol includes a checklist item for \"how many days for SAT\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「SAT 需要几天（how many days for SAT）」见证签字检查项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "who provides the test equipment",
+    "phonetic": "",
+    "meaning_cn": "谁提供试验设备",
+    "example_en": "After SAT, the utility requested documentation related to \"who provides the test equipment\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「谁提供试验设备（who provides the test equipment）」有关的资料。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "what is the acceptance criteria",
+    "phonetic": "",
+    "meaning_cn": "验收标准是什么",
+    "example_en": "The project manager updated the client on \"what is the acceptance criteria\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「验收标准是什么（what is the acceptance criteria）」进展。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "what happens if tests fail",
+    "phonetic": "",
+    "meaning_cn": "试验不通过怎么办",
+    "example_en": "\"what happens if tests fail\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「试验不通过怎么办（what happens if tests fail）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "how long is the warranty period",
+    "phonetic": "",
+    "meaning_cn": "质保期多长",
+    "example_en": "The FAT protocol includes a checklist item for \"how long is the warranty period\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「质保期多长（how long is the warranty period）」见证签字检查项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "what is the response time for service",
+    "phonetic": "",
+    "meaning_cn": "服务响应时间",
+    "example_en": "After SAT, the utility requested documentation related to \"what is the response time for service\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「服务响应时间（what is the response time for service）」有关的资料。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "do you have a local service team",
+    "phonetic": "",
+    "meaning_cn": "有本地服务团队吗",
+    "example_en": "The project manager updated the client on \"do you have a local service team\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「有本地服务团队吗（do you have a local service team）」进展。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "can you train our operators",
+    "phonetic": "",
+    "meaning_cn": "能培训我们的操作员吗",
+    "example_en": "\"can you train our operators\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「能培训我们的操作员吗（can you train our operators）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "how many trainees",
+    "phonetic": "",
+    "meaning_cn": "多少培训人员",
+    "example_en": "The FAT protocol includes a checklist item for \"how many trainees\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「多少培训人员（how many trainees）」见证签字检查项。",
+    "tags": [
+      "dialogue"
+    ]
+  }
+]

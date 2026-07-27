@@ -1,0 +1,302 @@
+[
+  {
+    "pack": "power_basics",
+    "term": "power grid",
+    "phonetic": "",
+    "meaning_cn": "电网",
+    "example_en": "Our equipment is designed for reliable operation on national power grids.",
+    "example_cn": "我方设备面向国家电网可靠运行而设计。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "generation",
+    "phonetic": "/ˌdʒenəˈreɪʃn/",
+    "meaning_cn": "发电",
+    "example_en": "The project connects a renewable generation plant to the transmission network.",
+    "example_cn": "该项目将可再生能源发电厂接入输电网。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "transmission",
+    "phonetic": "/trænzˈmɪʃn/",
+    "meaning_cn": "输电",
+    "example_en": "High-voltage transmission lines move bulk power over long distances.",
+    "example_cn": "高压输电线路实现远距离大容量电力输送。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "distribution",
+    "phonetic": "/ˌdɪstrɪˈbjuːʃn/",
+    "meaning_cn": "配电",
+    "example_en": "Medium-voltage switchgear is widely used in urban distribution networks.",
+    "example_cn": "中压开关设备广泛应用于城市配电网。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "substation",
+    "phonetic": "/ˈsʌbsteɪʃn/",
+    "meaning_cn": "变电站",
+    "example_en": "The new substation will step down voltage for the industrial park.",
+    "example_cn": "新变电站将为工业园区降压供电。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "high voltage",
+    "phonetic": "",
+    "meaning_cn": "高压（HV）",
+    "example_en": "We specialize in high voltage products for 72.5 kV and above.",
+    "example_cn": "我们专注于 72.5 千伏及以上高压产品。",
+    "tags": [
+      "voltage"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "medium voltage",
+    "phonetic": "",
+    "meaning_cn": "中压（MV）",
+    "example_en": "Medium voltage cubicles are required for the plant distribution system.",
+    "example_cn": "工厂配电系统需要中压开关柜。",
+    "tags": [
+      "voltage"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "rated voltage",
+    "phonetic": "",
+    "meaning_cn": "额定电压",
+    "example_en": "Please confirm the rated voltage of the GIS: 145 kV or 170 kV?",
+    "example_cn": "请确认 GIS 的额定电压是 145 千伏还是 170 千伏？",
+    "tags": [
+      "param"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "rated current",
+    "phonetic": "",
+    "meaning_cn": "额定电流",
+    "example_en": "The busbar rated current shall be at least 3150 A.",
+    "example_cn": "母线额定电流应至少为 3150 安。",
+    "tags": [
+      "param"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "short-circuit",
+    "phonetic": "",
+    "meaning_cn": "短路",
+    "example_en": "The breaker must interrupt the maximum short-circuit current safely.",
+    "example_cn": "断路器必须能安全开断最大短路电流。",
+    "tags": [
+      "param"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "insulation",
+    "phonetic": "/ˌɪnsjəˈleɪʃn/",
+    "meaning_cn": "绝缘",
+    "example_en": "SF6 provides excellent insulation performance in compact GIS designs.",
+    "example_cn": "SF6 在紧凑型 GIS 设计中提供优异绝缘性能。",
+    "tags": [
+      "tech"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "kV",
+    "phonetic": "",
+    "meaning_cn": "千伏",
+    "example_en": "This bay is designed for a system voltage of 132 kV.",
+    "example_cn": "该间隔按 132 千伏系统电压设计。",
+    "tags": [
+      "unit"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "load",
+    "phonetic": "/ləʊd/",
+    "meaning_cn": "负荷；负载",
+    "example_en": "Peak load growth is driving substation expansion in the region.",
+    "example_cn": "峰值负荷增长推动该地区变电站扩建。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "feeder",
+    "phonetic": "/ˈfiːdə/",
+    "meaning_cn": "馈线",
+    "example_en": "Each outgoing feeder will be equipped with a circuit breaker and CT.",
+    "example_cn": "每回出线馈线将配置断路器与电流互感器。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "busbar",
+    "phonetic": "/ˈbʌsbɑː/",
+    "meaning_cn": "母线",
+    "example_en": "Double busbar configuration improves operational flexibility.",
+    "example_cn": "双母线配置可提高运行灵活性。",
+    "tags": [
+      "equipment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "bay",
+    "phonetic": "/beɪ/",
+    "meaning_cn": "间隔",
+    "example_en": "The substation scope includes eight GIS bays plus a bus coupler.",
+    "example_cn": "变电站范围包括八个 GIS 间隔加一台母联。",
+    "tags": [
+      "equipment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "single-line diagram",
+    "phonetic": "",
+    "meaning_cn": "单线图（SLD）",
+    "example_en": "Please send the latest single-line diagram for our engineering review.",
+    "example_cn": "请发送最新单线图供我方工程评审。",
+    "tags": [
+      "doc"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "renewable integration",
+    "phonetic": "",
+    "meaning_cn": "可再生能源并网/接入",
+    "example_en": "Renewable integration projects often need fast-delivery switchgear.",
+    "example_cn": "可再生能源接入项目通常需要快速交付的开关设备。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "industrial park",
+    "phonetic": "",
+    "meaning_cn": "工业园区",
+    "example_en": "The industrial park requires a dedicated 110 kV intake substation.",
+    "example_cn": "该工业园区需要专用的 110 千伏进线变电站。",
+    "tags": [
+      "scenario"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "overhead line",
+    "phonetic": "",
+    "meaning_cn": "架空线路",
+    "example_en": "The overhead line connects the power plant to the receiving substation.",
+    "example_cn": "架空线路将电厂与受电变电站相连。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "cable",
+    "phonetic": "/ˈkeɪbl/",
+    "meaning_cn": "电缆",
+    "example_en": "Underground cable feeders are preferred in dense urban areas.",
+    "example_cn": "在密集城区更倾向采用地下电缆馈线。",
+    "tags": [
+      "grid"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "earthing",
+    "phonetic": "/ˈɜːθɪŋ/",
+    "meaning_cn": "接地",
+    "example_en": "Proper earthing is critical for personnel and equipment safety.",
+    "example_cn": "正确接地对人员与设备安全至关重要。",
+    "tags": [
+      "safety"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "reliability",
+    "phonetic": "/rɪˌlaɪəˈbɪləti/",
+    "meaning_cn": "可靠性",
+    "example_en": "Utilities prioritize reliability when selecting primary equipment suppliers.",
+    "example_cn": "电力公司在选择一次设备供应商时优先考虑可靠性。",
+    "tags": [
+      "value"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "outage",
+    "phonetic": "/ˈaʊtɪdʒ/",
+    "meaning_cn": "停电；停运",
+    "example_en": "The retrofit must be completed within a short planned outage window.",
+    "example_cn": "改造必须在较短的计划停运窗口内完成。",
+    "tags": [
+      "ops"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_basics",
+    "term": "commissioning",
+    "phonetic": "/kəˈmɪʃənɪŋ/",
+    "meaning_cn": "调试；投运前试验",
+    "example_en": "Our engineers can support on-site commissioning after installation.",
+    "example_cn": "安装完成后，我方工程师可支持现场调试。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  }
+]

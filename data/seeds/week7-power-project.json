@@ -1,0 +1,98 @@
+[
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "letter of award negotiation",
+    "phonetic": "",
+    "meaning_cn": "中标函谈判",
+    "example_en": "After SAT, the utility requested documentation related to \"letter of award negotiation\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「中标函谈判（letter of award negotiation）」有关的资料。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "contract redlining",
+    "phonetic": "",
+    "meaning_cn": "合同红线修改",
+    "example_en": "The project manager updated the client on \"contract redlining\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「合同红线修改（contract redlining）」进展。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "markup review",
+    "phonetic": "",
+    "meaning_cn": "批注审阅",
+    "example_en": "\"markup review\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「批注审阅（markup review）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "legal review cycle",
+    "phonetic": "",
+    "meaning_cn": "法务审阅周期",
+    "example_en": "The FAT protocol includes a checklist item for \"legal review cycle\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「法务审阅周期（legal review cycle）」见证签字检查项。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "clause by clause review",
+    "phonetic": "",
+    "meaning_cn": "逐条审阅",
+    "example_en": "After SAT, the utility requested documentation related to \"clause by clause review\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「逐条审阅（clause by clause review）」有关的资料。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "indemnity negotiation",
+    "phonetic": "",
+    "meaning_cn": "赔偿条款谈判",
+    "example_en": "The project manager updated the client on \"indemnity negotiation\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「赔偿条款谈判（indemnity negotiation）」进展。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "limitation of liability cap",
+    "phonetic": "",
+    "meaning_cn": "责任上限",
+    "example_en": "\"limitation of liability cap\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「责任上限（limitation of liability cap）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_project",
+    "term": "consequential damages exclusion",
+    "phonetic": "",
+    "meaning_cn": "间接损失免责",
+    "example_en": "The FAT protocol includes a checklist item for \"consequential damages exclusion\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「间接损失免责（consequential damages exclusion）」见证签字检查项。",
+    "tags": [
+      "negotiation"
+    ]
+  }
+]

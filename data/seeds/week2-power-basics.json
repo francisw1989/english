@@ -1,0 +1,974 @@
+[
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "grid code",
+    "phonetic": "",
+    "meaning_cn": "电网规程",
+    "example_en": "\"grid code\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「电网规程（grid code）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "standard"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "system voltage",
+    "phonetic": "",
+    "meaning_cn": "系统电压",
+    "example_en": "The grid study referenced \"system voltage\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「系统电压（system voltage）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "nominal voltage",
+    "phonetic": "",
+    "meaning_cn": "标称电压",
+    "example_en": "Operators must understand \"nominal voltage\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「标称电压（nominal voltage）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "highest voltage",
+    "phonetic": "",
+    "meaning_cn": "最高电压",
+    "example_en": "Our proposal explains how \"highest voltage\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「最高电压（highest voltage）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "frequency",
+    "phonetic": "",
+    "meaning_cn": "频率",
+    "example_en": "\"frequency\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「频率（frequency）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "Hz",
+    "phonetic": "",
+    "meaning_cn": "赫兹",
+    "example_en": "The grid study referenced \"Hz\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「赫兹（Hz）」。",
+    "tags": [
+      "unit"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "three-phase",
+    "phonetic": "",
+    "meaning_cn": "三相",
+    "example_en": "Operators must understand \"three-phase\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「三相（three-phase）」以评估输电网短路水平。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "single-phase",
+    "phonetic": "",
+    "meaning_cn": "单相",
+    "example_en": "Our proposal explains how \"single-phase\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「单相（single-phase）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "neutral",
+    "phonetic": "",
+    "meaning_cn": "中性点/中性线",
+    "example_en": "\"neutral\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「中性点/中性线（neutral）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "grounding",
+    "phonetic": "",
+    "meaning_cn": "接地",
+    "example_en": "The grid study referenced \"grounding\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「接地（grounding）」。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "fault current",
+    "phonetic": "",
+    "meaning_cn": "故障电流",
+    "example_en": "Operators must understand \"fault current\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「故障电流（fault current）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "load flow",
+    "phonetic": "",
+    "meaning_cn": "潮流",
+    "example_en": "Our proposal explains how \"load flow\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「潮流（load flow）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "power factor",
+    "phonetic": "",
+    "meaning_cn": "功率因数",
+    "example_en": "\"power factor\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「功率因数（power factor）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "reactive power",
+    "phonetic": "",
+    "meaning_cn": "无功功率",
+    "example_en": "The grid study referenced \"reactive power\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「无功功率（reactive power）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "active power",
+    "phonetic": "",
+    "meaning_cn": "有功功率",
+    "example_en": "Operators must understand \"active power\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「有功功率（active power）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "MW",
+    "phonetic": "",
+    "meaning_cn": "兆瓦",
+    "example_en": "Our proposal explains how \"MW\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「兆瓦（MW）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "unit"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "MVA",
+    "phonetic": "",
+    "meaning_cn": "兆伏安",
+    "example_en": "\"MVA\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「兆伏安（MVA）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "unit"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "A",
+    "phonetic": "",
+    "meaning_cn": "安培",
+    "example_en": "The grid study referenced \"A\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「安培（A）」。",
+    "tags": [
+      "unit"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "switching",
+    "phonetic": "",
+    "meaning_cn": "倒闸/开关操作",
+    "example_en": "Operators must understand \"switching\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「倒闸/开关操作（switching）」以评估输电网短路水平。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "blackout",
+    "phonetic": "",
+    "meaning_cn": "大面积停电",
+    "example_en": "Our proposal explains how \"blackout\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「大面积停电（blackout）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "brownout",
+    "phonetic": "",
+    "meaning_cn": "电压降低/限电",
+    "example_en": "\"brownout\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「电压降低/限电（brownout）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "peak demand",
+    "phonetic": "",
+    "meaning_cn": "峰值需求",
+    "example_en": "The grid study referenced \"peak demand\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「峰值需求（peak demand）」。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "base load",
+    "phonetic": "",
+    "meaning_cn": "基荷",
+    "example_en": "Operators must understand \"base load\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「基荷（base load）」以评估输电网短路水平。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "spinning reserve",
+    "phonetic": "",
+    "meaning_cn": "旋转备用",
+    "example_en": "Our proposal explains how \"spinning reserve\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「旋转备用（spinning reserve）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "interconnection",
+    "phonetic": "",
+    "meaning_cn": "互联/并网连接",
+    "example_en": "\"interconnection\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「互联/并网连接（interconnection）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "grid connection",
+    "phonetic": "",
+    "meaning_cn": "并网",
+    "example_en": "The grid study referenced \"grid connection\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「并网（grid connection）」。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "step-up",
+    "phonetic": "",
+    "meaning_cn": "升压",
+    "example_en": "Operators must understand \"step-up\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「升压（step-up）」以评估输电网短路水平。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "step-down",
+    "phonetic": "",
+    "meaning_cn": "降压",
+    "example_en": "Our proposal explains how \"step-down\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「降压（step-down）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "incoming",
+    "phonetic": "",
+    "meaning_cn": "进线",
+    "example_en": "\"incoming\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「进线（incoming）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "outgoing",
+    "phonetic": "",
+    "meaning_cn": "出线",
+    "example_en": "The grid study referenced \"outgoing\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「出线（outgoing）」。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "ring main",
+    "phonetic": "",
+    "meaning_cn": "环网",
+    "example_en": "Operators must understand \"ring main\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「环网（ring main）」以评估输电网短路水平。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "radial network",
+    "phonetic": "",
+    "meaning_cn": "放射式网络",
+    "example_en": "Our proposal explains how \"radial network\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「放射式网络（radial network）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "n-1 criterion",
+    "phonetic": "",
+    "meaning_cn": "N-1 准则",
+    "example_en": "\"n-1 criterion\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「N-1 准则（n-1 criterion）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "redundancy",
+    "phonetic": "",
+    "meaning_cn": "冗余",
+    "example_en": "The grid study referenced \"redundancy\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「冗余（redundancy）」。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "contingency",
+    "phonetic": "",
+    "meaning_cn": "事故备用/应急工况",
+    "example_en": "Operators must understand \"contingency\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「事故备用/应急工况（contingency）」以评估输电网短路水平。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "islanding",
+    "phonetic": "",
+    "meaning_cn": "孤岛运行",
+    "example_en": "Our proposal explains how \"islanding\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「孤岛运行（islanding）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "harmonic",
+    "phonetic": "",
+    "meaning_cn": "谐波",
+    "example_en": "\"harmonic\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「谐波（harmonic）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "transient",
+    "phonetic": "",
+    "meaning_cn": "暂态",
+    "example_en": "The grid study referenced \"transient\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「暂态（transient）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "overvoltage",
+    "phonetic": "",
+    "meaning_cn": "过电压",
+    "example_en": "Operators must understand \"overvoltage\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「过电压（overvoltage）」以评估输电网短路水平。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "undervoltage",
+    "phonetic": "",
+    "meaning_cn": "欠电压",
+    "example_en": "Our proposal explains how \"undervoltage\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「欠电压（undervoltage）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "short-circuit level",
+    "phonetic": "",
+    "meaning_cn": "短路水平",
+    "example_en": "\"short-circuit level\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「短路水平（short-circuit level）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "withstand",
+    "phonetic": "",
+    "meaning_cn": "耐受",
+    "example_en": "The grid study referenced \"withstand\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「耐受（withstand）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "creepage",
+    "phonetic": "",
+    "meaning_cn": "爬电",
+    "example_en": "Operators must understand \"creepage\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「爬电（creepage）」以评估输电网短路水平。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "clearance",
+    "phonetic": "",
+    "meaning_cn": "电气间隙",
+    "example_en": "Our proposal explains how \"clearance\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「电气间隙（clearance）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "pollution level",
+    "phonetic": "",
+    "meaning_cn": "污秽等级",
+    "example_en": "\"pollution level\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「污秽等级（pollution level）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "altitude",
+    "phonetic": "",
+    "meaning_cn": "海拔",
+    "example_en": "The grid study referenced \"altitude\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「海拔（altitude）」。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "ambient temperature",
+    "phonetic": "",
+    "meaning_cn": "环境温度",
+    "example_en": "Operators must understand \"ambient temperature\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「环境温度（ambient temperature）」以评估输电网短路水平。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "humidity",
+    "phonetic": "",
+    "meaning_cn": "湿度",
+    "example_en": "Our proposal explains how \"humidity\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「湿度（humidity）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "seismic",
+    "phonetic": "",
+    "meaning_cn": "抗震的",
+    "example_en": "\"seismic\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「抗震的（seismic）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "env"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "indoor",
+    "phonetic": "",
+    "meaning_cn": "户内",
+    "example_en": "The grid study referenced \"indoor\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「户内（indoor）」。",
+    "tags": [
+      "scenario"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "outdoor",
+    "phonetic": "",
+    "meaning_cn": "户外",
+    "example_en": "Operators must understand \"outdoor\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「户外（outdoor）」以评估输电网短路水平。",
+    "tags": [
+      "scenario"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "switchyard",
+    "phonetic": "",
+    "meaning_cn": "开关站",
+    "example_en": "Our proposal explains how \"switchyard\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「开关站（switchyard）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "control building",
+    "phonetic": "",
+    "meaning_cn": "控制室建筑",
+    "example_en": "\"control building\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「控制室建筑（control building）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "relay room",
+    "phonetic": "",
+    "meaning_cn": "继电保护室",
+    "example_en": "The grid study referenced \"relay room\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「继电保护室（relay room）」。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "SCADA",
+    "phonetic": "",
+    "meaning_cn": "数据采集与监控系统",
+    "example_en": "Operators must understand \"SCADA\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「数据采集与监控系统（SCADA）」以评估输电网短路水平。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "RTU",
+    "phonetic": "",
+    "meaning_cn": "远程终端单元",
+    "example_en": "Our proposal explains how \"RTU\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「远程终端单元（RTU）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "IED",
+    "phonetic": "",
+    "meaning_cn": "智能电子设备",
+    "example_en": "\"IED\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「智能电子设备（IED）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "bay controller",
+    "phonetic": "",
+    "meaning_cn": "间隔控制器",
+    "example_en": "The grid study referenced \"bay controller\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「间隔控制器（bay controller）」。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "protection scheme",
+    "phonetic": "",
+    "meaning_cn": "保护方案",
+    "example_en": "Operators must understand \"protection scheme\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「保护方案（protection scheme）」以评估输电网短路水平。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "differential protection",
+    "phonetic": "",
+    "meaning_cn": "差动保护",
+    "example_en": "Our proposal explains how \"differential protection\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「差动保护（differential protection）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "overcurrent protection",
+    "phonetic": "",
+    "meaning_cn": "过流保护",
+    "example_en": "\"overcurrent protection\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「过流保护（overcurrent protection）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "distance protection",
+    "phonetic": "",
+    "meaning_cn": "距离保护",
+    "example_en": "The grid study referenced \"distance protection\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「距离保护（distance protection）」。",
+    "tags": [
+      "secondary"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "lockout",
+    "phonetic": "",
+    "meaning_cn": "闭锁",
+    "example_en": "Operators must understand \"lockout\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「闭锁（lockout）」以评估输电网短路水平。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "interlock",
+    "phonetic": "",
+    "meaning_cn": "联锁",
+    "example_en": "Our proposal explains how \"interlock\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「联锁（interlock）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "permit to work",
+    "phonetic": "",
+    "meaning_cn": "工作许可",
+    "example_en": "\"permit to work\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「工作许可（permit to work）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "LOTO",
+    "phonetic": "",
+    "meaning_cn": "上锁挂牌",
+    "example_en": "The grid study referenced \"LOTO\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「上锁挂牌（LOTO）」。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "PPE",
+    "phonetic": "",
+    "meaning_cn": "个人防护装备",
+    "example_en": "Operators must understand \"PPE\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「个人防护装备（PPE）」以评估输电网短路水平。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "arc flash",
+    "phonetic": "",
+    "meaning_cn": "电弧闪光",
+    "example_en": "Our proposal explains how \"arc flash\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「电弧闪光（arc flash）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "touch potential",
+    "phonetic": "",
+    "meaning_cn": "接触电位",
+    "example_en": "\"touch potential\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「接触电位（touch potential）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "step potential",
+    "phonetic": "",
+    "meaning_cn": "跨步电位",
+    "example_en": "The grid study referenced \"step potential\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「跨步电位（step potential）」。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "earthing grid",
+    "phonetic": "",
+    "meaning_cn": "接地网",
+    "example_en": "Operators must understand \"earthing grid\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「接地网（earthing grid）」以评估输电网短路水平。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "equipotential",
+    "phonetic": "",
+    "meaning_cn": "等电位",
+    "example_en": "Our proposal explains how \"equipotential\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「等电位（equipotential）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "insulation coordination",
+    "phonetic": "",
+    "meaning_cn": "绝缘配合",
+    "example_en": "\"insulation coordination\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「绝缘配合（insulation coordination）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "BIL",
+    "phonetic": "",
+    "meaning_cn": "基本绝缘水平",
+    "example_en": "The grid study referenced \"BIL\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「基本绝缘水平（BIL）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "power quality",
+    "phonetic": "",
+    "meaning_cn": "电能质量",
+    "example_en": "Operators must understand \"power quality\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「电能质量（power quality）」以评估输电网短路水平。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "voltage dip",
+    "phonetic": "",
+    "meaning_cn": "电压暂降",
+    "example_en": "Our proposal explains how \"voltage dip\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「电压暂降（voltage dip）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "flicker",
+    "phonetic": "",
+    "meaning_cn": "闪变",
+    "example_en": "\"flicker\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「闪变（flicker）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "inrush current",
+    "phonetic": "",
+    "meaning_cn": "励磁涌流",
+    "example_en": "The grid study referenced \"inrush current\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「励磁涌流（inrush current）」。",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "energize",
+    "phonetic": "",
+    "meaning_cn": "送电/充电",
+    "example_en": "Operators must understand \"energize\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「送电/充电（energize）」以评估输电网短路水平。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "de-energize",
+    "phonetic": "",
+    "meaning_cn": "停电/断电",
+    "example_en": "Our proposal explains how \"de-energize\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「停电/断电（de-energize）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "power_basics",
+    "term": "live line",
+    "phonetic": "",
+    "meaning_cn": "带电线路",
+    "example_en": "\"live line\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「带电线路（live line）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "ops"
+    ]
+  }
+]

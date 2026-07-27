@@ -1,0 +1,134 @@
+[
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "rated voltage class",
+    "phonetic": "",
+    "meaning_cn": "额定电压等级",
+    "example_en": "Operators must understand \"rated voltage class\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「额定电压等级（rated voltage class）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "voltage class",
+    "phonetic": "",
+    "meaning_cn": "电压等级",
+    "example_en": "Our proposal explains how \"voltage class\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「电压等级（voltage class）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "extra high voltage",
+    "phonetic": "",
+    "meaning_cn": "特高压",
+    "example_en": "\"extra high voltage\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「特高压（extra high voltage）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "ultra high voltage",
+    "phonetic": "",
+    "meaning_cn": "特高压",
+    "example_en": "The grid study referenced \"ultra high voltage\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「特高压（ultra high voltage）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "EHV",
+    "phonetic": "",
+    "meaning_cn": "超高压",
+    "example_en": "Operators must understand \"EHV\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「超高压（EHV）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "UHV",
+    "phonetic": "",
+    "meaning_cn": "特高压",
+    "example_en": "Our proposal explains how \"UHV\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「特高压（UHV）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "765 kV",
+    "phonetic": "",
+    "meaning_cn": "765 千伏",
+    "example_en": "\"765 kV\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「765 千伏（765 kV）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "400 kV",
+    "phonetic": "",
+    "meaning_cn": "400 千伏",
+    "example_en": "The grid study referenced \"400 kV\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「400 千伏（400 kV）」。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "230 kV",
+    "phonetic": "",
+    "meaning_cn": "230 千伏",
+    "example_en": "Operators must understand \"230 kV\" to assess fault levels on the transmission network.",
+    "example_cn": "调度运行人员需理解「230 千伏（230 kV）」以评估输电网短路水平。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "161 kV",
+    "phonetic": "",
+    "meaning_cn": "161 千伏",
+    "example_en": "Our proposal explains how \"161 kV\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「161 千伏（161 kV）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "param"
+    ]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "69 kV",
+    "phonetic": "",
+    "meaning_cn": "69 千伏",
+    "example_en": "\"69 kV\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「69 千伏（69 kV）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "param"
+    ]
+  }
+]

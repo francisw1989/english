@@ -1,0 +1,78 @@
+{
+  "targetWords": 2000,
+  "dailyNewDefault": 30,
+  "weeks": [
+    {
+      "week": 1,
+      "title": "打底：商务沟通 + 电力入门",
+      "focus": ["biz_comms", "biz_quote", "power_basics", "power_products", "power_project"],
+      "theme": "建立海外销售沟通与电力系统基本词库"
+    },
+    {
+      "week": 2,
+      "title": "客户开发与拜访深化",
+      "focus": ["biz_comms", "power_basics"],
+      "theme": "拓客、拜访、需求澄清与电网场景词"
+    },
+    {
+      "week": 3,
+      "title": "邮件与商务跟进",
+      "focus": ["biz_comms", "biz_quote"],
+      "theme": "询盘回复、跟进话术、报价要素扩展"
+    },
+    {
+      "week": 4,
+      "title": "一次设备与参数",
+      "focus": ["power_products", "power_basics"],
+      "theme": "GIS/断路器等产品与额定参数表达"
+    },
+    {
+      "week": 5,
+      "title": "需求挖掘与方案销售",
+      "focus": ["biz_comms", "power_products"],
+      "theme": "痛点、卖点、方案对比与产品价值词"
+    },
+    {
+      "week": 6,
+      "title": "招投标与技术应答",
+      "focus": ["biz_quote", "power_project"],
+      "theme": "标书、技术规范、符合性与评标用语"
+    },
+    {
+      "week": 7,
+      "title": "异议处理与谈判",
+      "focus": ["biz_quote", "biz_comms"],
+      "theme": "价格、交期、质量异议与谈判让步"
+    },
+    {
+      "week": 8,
+      "title": "项目交付与售后",
+      "focus": ["power_project", "power_products"],
+      "theme": "FAT/SAT、安装调试、质保与备件"
+    },
+    {
+      "week": 9,
+      "title": "合同、付款与合规",
+      "focus": ["biz_quote", "power_project"],
+      "theme": "合同条款、支付工具、合规与风险词"
+    },
+    {
+      "week": 10,
+      "title": "物流、清关与交付",
+      "focus": ["biz_quote", "power_project"],
+      "theme": "包装发运、贸易术语、清关与到货"
+    },
+    {
+      "week": 11,
+      "title": "面试与客户对话高频",
+      "focus": ["biz_comms", "power_basics", "power_products"],
+      "theme": "自我介绍、行业问答、产品介绍话术词"
+    },
+    {
+      "week": 12,
+      "title": "冲刺复盘与进阶表达",
+      "focus": ["biz_comms", "biz_quote", "power_project"],
+      "theme": "高频巩固补充 + 进阶商务/项目表达"
+    }
+  ]
+}

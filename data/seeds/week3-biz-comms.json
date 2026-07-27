@@ -1,0 +1,686 @@
+[
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "subject line",
+    "phonetic": "",
+    "meaning_cn": "邮件主题行",
+    "example_en": "In the meeting minutes, \"subject line\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「邮件主题行（subject line）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "dear sir or madam",
+    "phonetic": "",
+    "meaning_cn": "尊敬的先生/女士",
+    "example_en": "During our call with the utility, we used \"dear sir or madam\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「尊敬的先生/女士（dear sir or madam）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "dear team",
+    "phonetic": "",
+    "meaning_cn": "各位同事/团队",
+    "example_en": "Please note \"dear team\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「各位同事/团队（dear team）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "I hope this email finds you well",
+    "phonetic": "",
+    "meaning_cn": "希望您一切安好",
+    "example_en": "Our regional manager highlighted \"I hope this email finds you well\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「希望您一切安好（I hope this email finds you well）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "I am writing to",
+    "phonetic": "",
+    "meaning_cn": "我写信是为了",
+    "example_en": "In the meeting minutes, \"I am writing to\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我写信是为了（I am writing to）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "I am reaching out regarding",
+    "phonetic": "",
+    "meaning_cn": "就…事宜联系您",
+    "example_en": "During our call with the utility, we used \"I am reaching out regarding\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「就…事宜联系您（I am reaching out regarding）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please find attached",
+    "phonetic": "",
+    "meaning_cn": "请查收附件",
+    "example_en": "Please note \"please find attached\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「请查收附件（please find attached）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "attached please find",
+    "phonetic": "",
+    "meaning_cn": "附件请查收",
+    "example_en": "Our regional manager highlighted \"attached please find\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「附件请查收（attached please find）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "see attachment",
+    "phonetic": "",
+    "meaning_cn": "见附件",
+    "example_en": "In the meeting minutes, \"see attachment\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「见附件（see attachment）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "enclosed herewith",
+    "phonetic": "",
+    "meaning_cn": "随函附上",
+    "example_en": "During our call with the utility, we used \"enclosed herewith\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「随函附上（enclosed herewith）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "further to",
+    "phonetic": "",
+    "meaning_cn": "继…之后",
+    "example_en": "Please note \"further to\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「继…之后（further to）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "with reference to",
+    "phonetic": "",
+    "meaning_cn": "关于/参照",
+    "example_en": "Our regional manager highlighted \"with reference to\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「关于/参照（with reference to）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "in response to",
+    "phonetic": "",
+    "meaning_cn": "回复/回应",
+    "example_en": "In the meeting minutes, \"in response to\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「回复/回应（in response to）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "thank you for your prompt reply",
+    "phonetic": "",
+    "meaning_cn": "感谢您的及时回复",
+    "example_en": "During our call with the utility, we used \"thank you for your prompt reply\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「感谢您的及时回复（thank you for your prompt reply）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "acknowledge receipt",
+    "phonetic": "",
+    "meaning_cn": "确认收到",
+    "example_en": "Please note \"acknowledge receipt\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「确认收到（acknowledge receipt）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "we confirm receipt of",
+    "phonetic": "",
+    "meaning_cn": "我们确认收到",
+    "example_en": "Our regional manager highlighted \"we confirm receipt of\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「我们确认收到（we confirm receipt of）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "could you please",
+    "phonetic": "",
+    "meaning_cn": "能否请您",
+    "example_en": "In the meeting minutes, \"could you please\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「能否请您（could you please）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "would you mind",
+    "phonetic": "",
+    "meaning_cn": "您介意…吗",
+    "example_en": "During our call with the utility, we used \"would you mind\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「您介意…吗（would you mind）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "I would appreciate it if",
+    "phonetic": "",
+    "meaning_cn": "如能…我将不胜感激",
+    "example_en": "Please note \"I would appreciate it if\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「如能…我将不胜感激（I would appreciate it if）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please advise",
+    "phonetic": "",
+    "meaning_cn": "请告知",
+    "example_en": "Our regional manager highlighted \"please advise\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「请告知（please advise）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please confirm",
+    "phonetic": "",
+    "meaning_cn": "请确认",
+    "example_en": "In the meeting minutes, \"please confirm\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「请确认（please confirm）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please revert",
+    "phonetic": "",
+    "meaning_cn": "请回复",
+    "example_en": "During our call with the utility, we used \"please revert\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请回复（please revert）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "awaiting your feedback",
+    "phonetic": "",
+    "meaning_cn": "等待您的反馈",
+    "example_en": "Please note \"awaiting your feedback\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「等待您的反馈（awaiting your feedback）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "looking forward to hearing from you",
+    "phonetic": "",
+    "meaning_cn": "期待您的回复",
+    "example_en": "Our regional manager highlighted \"looking forward to hearing from you\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「期待您的回复（looking forward to hearing from you）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "feel free to contact me",
+    "phonetic": "",
+    "meaning_cn": "欢迎随时联系我",
+    "example_en": "In the meeting minutes, \"feel free to contact me\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「欢迎随时联系我（feel free to contact me）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "do not hesitate to reach out",
+    "phonetic": "",
+    "meaning_cn": "请随时联系",
+    "example_en": "During our call with the utility, we used \"do not hesitate to reach out\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请随时联系（do not hesitate to reach out）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "best regards",
+    "phonetic": "",
+    "meaning_cn": "此致敬礼",
+    "example_en": "Please note \"best regards\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「此致敬礼（best regards）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "kind regards",
+    "phonetic": "",
+    "meaning_cn": "谨致问候",
+    "example_en": "Our regional manager highlighted \"kind regards\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「谨致问候（kind regards）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "sincerely",
+    "phonetic": "",
+    "meaning_cn": "诚挚地",
+    "example_en": "In the meeting minutes, \"sincerely\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「诚挚地（sincerely）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "warm regards",
+    "phonetic": "",
+    "meaning_cn": "亲切问候",
+    "example_en": "During our call with the utility, we used \"warm regards\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「亲切问候（warm regards）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "thanks in advance",
+    "phonetic": "",
+    "meaning_cn": "预先感谢",
+    "example_en": "Please note \"thanks in advance\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「预先感谢（thanks in advance）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "much appreciated",
+    "phonetic": "",
+    "meaning_cn": "非常感谢",
+    "example_en": "Our regional manager highlighted \"much appreciated\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「非常感谢（much appreciated）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "noted with thanks",
+    "phonetic": "",
+    "meaning_cn": "已知悉，谢谢",
+    "example_en": "In the meeting minutes, \"noted with thanks\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「已知悉，谢谢（noted with thanks）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "well received",
+    "phonetic": "",
+    "meaning_cn": "已收到",
+    "example_en": "During our call with the utility, we used \"well received\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「已收到（well received）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "under review",
+    "phonetic": "",
+    "meaning_cn": "审核中",
+    "example_en": "Please note \"under review\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「审核中（under review）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "pending approval",
+    "phonetic": "",
+    "meaning_cn": "待批准",
+    "example_en": "Our regional manager highlighted \"pending approval\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「待批准（pending approval）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "pending clarification",
+    "phonetic": "",
+    "meaning_cn": "待澄清",
+    "example_en": "In the meeting minutes, \"pending clarification\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「待澄清（pending clarification）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "action required",
+    "phonetic": "",
+    "meaning_cn": "需采取行动",
+    "example_en": "During our call with the utility, we used \"action required\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「需采取行动（action required）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "for immediate attention",
+    "phonetic": "",
+    "meaning_cn": "请立即处理",
+    "example_en": "Please note \"for immediate attention\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「请立即处理（for immediate attention）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "high priority",
+    "phonetic": "",
+    "meaning_cn": "高优先级",
+    "example_en": "Our regional manager highlighted \"high priority\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「高优先级（high priority）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "reminder",
+    "phonetic": "",
+    "meaning_cn": "提醒",
+    "example_en": "In the meeting minutes, \"reminder\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「提醒（reminder）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "gentle reminder",
+    "phonetic": "",
+    "meaning_cn": "温馨提示",
+    "example_en": "During our call with the utility, we used \"gentle reminder\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「温馨提示（gentle reminder）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "second follow-up",
+    "phonetic": "",
+    "meaning_cn": "第二次跟进",
+    "example_en": "Please note \"second follow-up\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「第二次跟进（second follow-up）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "final reminder",
+    "phonetic": "",
+    "meaning_cn": "最后提醒",
+    "example_en": "Our regional manager highlighted \"final reminder\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「最后提醒（final reminder）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "no response yet",
+    "phonetic": "",
+    "meaning_cn": "尚未收到回复",
+    "example_en": "In the meeting minutes, \"no response yet\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「尚未收到回复（no response yet）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "bounce back",
+    "phonetic": "",
+    "meaning_cn": "邮件被退回",
+    "example_en": "During our call with the utility, we used \"bounce back\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「邮件被退回（bounce back）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "out of office",
+    "phonetic": "",
+    "meaning_cn": "不在办公室",
+    "example_en": "Please note \"out of office\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「不在办公室（out of office）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "auto-reply",
+    "phonetic": "",
+    "meaning_cn": "自动回复",
+    "example_en": "Our regional manager highlighted \"auto-reply\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「自动回复（auto-reply）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "read receipt",
+    "phonetic": "",
+    "meaning_cn": "已读回执",
+    "example_en": "In the meeting minutes, \"read receipt\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「已读回执（read receipt）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "thread",
+    "phonetic": "",
+    "meaning_cn": "邮件往来串",
+    "example_en": "During our call with the utility, we used \"thread\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「邮件往来串（thread）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "forward",
+    "phonetic": "",
+    "meaning_cn": "转发",
+    "example_en": "Please note \"forward\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「转发（forward）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "reply all",
+    "phonetic": "",
+    "meaning_cn": "回复全部",
+    "example_en": "Our regional manager highlighted \"reply all\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「回复全部（reply all）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "draft",
+    "phonetic": "",
+    "meaning_cn": "草稿",
+    "example_en": "In the meeting minutes, \"draft\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「草稿（draft）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "signature block",
+    "phonetic": "",
+    "meaning_cn": "邮件签名栏",
+    "example_en": "During our call with the utility, we used \"signature block\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「邮件签名栏（signature block）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "disclaimer",
+    "phonetic": "",
+    "meaning_cn": "免责声明",
+    "example_en": "Please note \"disclaimer\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「免责声明（disclaimer）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "confidential",
+    "phonetic": "",
+    "meaning_cn": "机密",
+    "example_en": "Our regional manager highlighted \"confidential\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「机密（confidential）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "internal use only",
+    "phonetic": "",
+    "meaning_cn": "仅供内部使用",
+    "example_en": "In the meeting minutes, \"internal use only\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「仅供内部使用（internal use only）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  }
+]

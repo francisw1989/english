@@ -1,0 +1,302 @@
+[
+  {
+    "pack": "power_project",
+    "term": "engineering",
+    "phonetic": "/ˌendʒɪˈnɪərɪŋ/",
+    "meaning_cn": "工程设计",
+    "example_en": "Detailed engineering starts after the customer approves the drawings.",
+    "example_cn": "客户批准图纸后开始详细工程设计。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "manufacturing",
+    "phonetic": "/ˌmænjuˈfæktʃərɪŋ/",
+    "meaning_cn": "制造；生产",
+    "example_en": "Manufacturing progress is tracked weekly against the delivery plan.",
+    "example_cn": "制造进度按周对照交货计划跟踪。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "FAT",
+    "phonetic": "",
+    "meaning_cn": "出厂验收试验（Factory Acceptance Test）",
+    "example_en": "The customer is invited to witness the FAT at our factory.",
+    "example_cn": "邀请客户到我方工厂见证出厂验收试验。",
+    "tags": [
+      "test"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "SAT",
+    "phonetic": "",
+    "meaning_cn": "现场验收试验（Site Acceptance Test）",
+    "example_en": "SAT will be performed after installation and primary injection tests.",
+    "example_cn": "安装与一次通流试验后将进行现场验收试验。",
+    "tags": [
+      "test"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "type test",
+    "phonetic": "",
+    "meaning_cn": "型式试验",
+    "example_en": "We can provide type test reports issued by an accredited laboratory.",
+    "example_cn": "我们可以提供由认可实验室出具的型式试验报告。",
+    "tags": [
+      "test"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "IEC",
+    "phonetic": "",
+    "meaning_cn": "国际电工委员会标准",
+    "example_en": "All offered equipment complies with applicable IEC standards.",
+    "example_cn": "所报设备均符合适用的 IEC 标准。",
+    "tags": [
+      "standard"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "technical specification",
+    "phonetic": "",
+    "meaning_cn": "技术规范",
+    "example_en": "Our design fully meets the employer's technical specification.",
+    "example_cn": "我方设计完全满足业主技术规范。",
+    "tags": [
+      "tender"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "bid document",
+    "phonetic": "",
+    "meaning_cn": "招标文件",
+    "example_en": "Please review clause 12 of the bid document regarding liquidated damages.",
+    "example_cn": "请审阅招标文件第 12 条关于违约赔偿的规定。",
+    "tags": [
+      "tender"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "drawing approval",
+    "phonetic": "",
+    "meaning_cn": "图纸批准",
+    "example_en": "Lead time starts from drawing approval by the customer.",
+    "example_cn": "交期自客户图纸批准之日起算。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "packing",
+    "phonetic": "/ˈpækɪŋ/",
+    "meaning_cn": "包装",
+    "example_en": "Export packing is suitable for ocean transportation and tropical climate.",
+    "example_cn": "出口包装适用于海运及热带气候。",
+    "tags": [
+      "delivery"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "shipment",
+    "phonetic": "/ˈʃɪpmənt/",
+    "meaning_cn": "发运；装运",
+    "example_en": "Shipment will be arranged within one week after FAT completion.",
+    "example_cn": "出厂验收完成后一周内安排发运。",
+    "tags": [
+      "delivery"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "installation",
+    "phonetic": "/ˌɪnstəˈleɪʃn/",
+    "meaning_cn": "安装",
+    "example_en": "We can dispatch supervisors to guide local installation teams.",
+    "example_cn": "我们可派督导指导当地安装团队。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "turnkey",
+    "phonetic": "/ˈtɜːnkiː/",
+    "meaning_cn": "交钥匙（工程）",
+    "example_en": "Some customers prefer a turnkey package including civil interface support.",
+    "example_cn": "部分客户希望包含土建接口支持的交钥匙方案。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "retrofit",
+    "phonetic": "/ˈretrəʊfɪt/",
+    "meaning_cn": "改造；更新换代",
+    "example_en": "The retrofit replaces aging breakers without rebuilding the whole substation.",
+    "example_cn": "该改造在不重建整座变电站的情况下更换老旧断路器。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "O&M",
+    "phonetic": "",
+    "meaning_cn": "运维（Operation and Maintenance）",
+    "example_en": "We offer training programs for the customer's O&M staff.",
+    "example_cn": "我们为客户运维人员提供培训项目。",
+    "tags": [
+      "aftersales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "training",
+    "phonetic": "/ˈtreɪnɪŋ/",
+    "meaning_cn": "培训",
+    "example_en": "Factory training can be arranged before shipment of the GIS.",
+    "example_cn": "GIS 发运前可安排工厂培训。",
+    "tags": [
+      "aftersales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "compliance",
+    "phonetic": "/kəmˈplaɪəns/",
+    "meaning_cn": "合规；符合性",
+    "example_en": "Please confirm compliance with local grid code requirements.",
+    "example_cn": "请确认符合当地电网规程要求。",
+    "tags": [
+      "standard"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "certificate",
+    "phonetic": "/səˈtɪfɪkət/",
+    "meaning_cn": "证书",
+    "example_en": "ISO and product certificates are included in the bid submission.",
+    "example_cn": "投标文件中包含 ISO 与产品证书。",
+    "tags": [
+      "doc"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "witness",
+    "phonetic": "/ˈwɪtnəs/",
+    "meaning_cn": "见证（试验）",
+    "example_en": "The consultant will witness key routine tests during FAT.",
+    "example_cn": "顾问将在出厂验收期间见证关键例行试验。",
+    "tags": [
+      "test"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "interface",
+    "phonetic": "/ˈɪntəfeɪs/",
+    "meaning_cn": "接口",
+    "example_en": "Please clarify the civil and secondary interface responsibilities.",
+    "example_cn": "请澄清土建与二次接口责任划分。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "scope of supply",
+    "phonetic": "",
+    "meaning_cn": "供货范围",
+    "example_en": "The scope of supply includes GIS, control cabinets, and spare parts.",
+    "example_cn": "供货范围包括 GIS、控制柜与备件。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "liquidated damages",
+    "phonetic": "",
+    "meaning_cn": "约定违约金（迟交赔偿）",
+    "example_en": "Liquidated damages for delay are capped at 5% of the contract value.",
+    "example_cn": "延迟违约金上限为合同金额的 5%。",
+    "tags": [
+      "contract"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "milestone",
+    "phonetic": "/ˈmaɪlstəʊn/",
+    "meaning_cn": "里程碑",
+    "example_en": "Payment is linked to project milestones such as FAT and shipment.",
+    "example_cn": "付款与出厂验收、发运等项目里程碑挂钩。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "kick-off meeting",
+    "phonetic": "",
+    "meaning_cn": "项目启动会",
+    "example_en": "A kick-off meeting will be held within two weeks after PO placement.",
+    "example_cn": "下单后两周内召开项目启动会。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "power_project",
+    "term": "as-built",
+    "phonetic": "",
+    "meaning_cn": "竣工（图/文件）",
+    "example_en": "As-built drawings will be submitted within 30 days after commissioning.",
+    "example_cn": "竣工图将在投运后 30 天内提交。",
+    "tags": [
+      "doc"
+    ],
+    "week": 1
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "qualify a lead",
+    "phonetic": "",
+    "meaning_cn": "确认/筛选销售线索",
+    "example_en": "During our call with the utility, we used \"qualify a lead\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「确认/筛选销售线索（qualify a lead）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "cold call",
+    "phonetic": "",
+    "meaning_cn": "陌生拜访/电话开发",
+    "example_en": "Please note \"cold call\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「陌生拜访/电话开发（cold call）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "site visit",
+    "phonetic": "",
+    "meaning_cn": "现场拜访",
+    "example_en": "Our regional manager highlighted \"site visit\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「现场拜访（site visit）」。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "kick the tires",
+    "phonetic": "",
+    "meaning_cn": "初步考察/试探",
+    "example_en": "In the meeting minutes, \"kick the tires\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「初步考察/试探（kick the tires）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "gatekeeper",
+    "phonetic": "",
+    "meaning_cn": "门卫型对接人",
+    "example_en": "During our call with the utility, we used \"gatekeeper\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「门卫型对接人（gatekeeper）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "champion",
+    "phonetic": "",
+    "meaning_cn": "内部推动者",
+    "example_en": "Please note \"champion\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「内部推动者（champion）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "buying committee",
+    "phonetic": "",
+    "meaning_cn": "采购决策委员会",
+    "example_en": "Our regional manager highlighted \"buying committee\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「采购决策委员会（buying committee）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "discovery call",
+    "phonetic": "",
+    "meaning_cn": "需求挖掘通话",
+    "example_en": "In the meeting minutes, \"discovery call\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「需求挖掘通话（discovery call）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "agenda",
+    "phonetic": "",
+    "meaning_cn": "会议议程",
+    "example_en": "During our call with the utility, we used \"agenda\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「会议议程（agenda）」来对齐下一步安排。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "minutes",
+    "phonetic": "",
+    "meaning_cn": "会议纪要",
+    "example_en": "Please note \"minutes\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「会议纪要（minutes）」相关表达。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "action item",
+    "phonetic": "",
+    "meaning_cn": "待办事项",
+    "example_en": "Our regional manager highlighted \"action item\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「待办事项（action item）」。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "touch base",
+    "phonetic": "",
+    "meaning_cn": "通个气/简单同步",
+    "example_en": "In the meeting minutes, \"touch base\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「通个气/简单同步（touch base）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "circle back",
+    "phonetic": "",
+    "meaning_cn": "回头再沟通",
+    "example_en": "During our call with the utility, we used \"circle back\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「回头再沟通（circle back）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "loop in",
+    "phonetic": "",
+    "meaning_cn": "把某人拉进沟通",
+    "example_en": "Please note \"loop in\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「把某人拉进沟通（loop in）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "cc",
+    "phonetic": "",
+    "meaning_cn": "抄送",
+    "example_en": "Our regional manager highlighted \"cc\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「抄送（cc）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "bcc",
+    "phonetic": "",
+    "meaning_cn": "密送",
+    "example_en": "In the meeting minutes, \"bcc\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「密送（bcc）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "as discussed",
+    "phonetic": "",
+    "meaning_cn": "如先前讨论",
+    "example_en": "During our call with the utility, we used \"as discussed\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「如先前讨论（as discussed）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "per our conversation",
+    "phonetic": "",
+    "meaning_cn": "根据我们的谈话",
+    "example_en": "Please note \"per our conversation\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「根据我们的谈话（per our conversation）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "look forward to",
+    "phonetic": "",
+    "meaning_cn": "期待",
+    "example_en": "Our regional manager highlighted \"look forward to\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「期待（look forward to）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "at your earliest convenience",
+    "phonetic": "",
+    "meaning_cn": "在您方便时尽快",
+    "example_en": "In the meeting minutes, \"at your earliest convenience\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「在您方便时尽快（at your earliest convenience）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "kindly",
+    "phonetic": "",
+    "meaning_cn": "烦请",
+    "example_en": "During our call with the utility, we used \"kindly\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「烦请（kindly）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "please be advised",
+    "phonetic": "",
+    "meaning_cn": "敬请知悉",
+    "example_en": "Please note \"please be advised\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「敬请知悉（please be advised）」相关表达。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "for your reference",
+    "phonetic": "",
+    "meaning_cn": "供您参考",
+    "example_en": "Our regional manager highlighted \"for your reference\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「供您参考（for your reference）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "for your information",
+    "phonetic": "",
+    "meaning_cn": "供您了解（FYI）",
+    "example_en": "In the meeting minutes, \"for your information\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「供您了解（FYI）（for your information）」列为销售团队的关键行动项。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "as soon as possible",
+    "phonetic": "",
+    "meaning_cn": "尽快",
+    "example_en": "During our call with the utility, we used \"as soon as possible\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「尽快（as soon as possible）」来对齐下一步安排。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "priority",
+    "phonetic": "",
+    "meaning_cn": "优先级",
+    "example_en": "Please note \"priority\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「优先级（priority）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "urgent",
+    "phonetic": "",
+    "meaning_cn": "紧急的",
+    "example_en": "Our regional manager highlighted \"urgent\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「紧急的（urgent）」。",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "postpone",
+    "phonetic": "",
+    "meaning_cn": "推迟",
+    "example_en": "In the meeting minutes, \"postpone\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「推迟（postpone）」列为销售团队的关键行动项。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "reschedule",
+    "phonetic": "",
+    "meaning_cn": "改期",
+    "example_en": "During our call with the utility, we used \"reschedule\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「改期（reschedule）」来对齐下一步安排。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "no-show",
+    "phonetic": "",
+    "meaning_cn": "爽约未到",
+    "example_en": "Please note \"no-show\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「爽约未到（no-show）」相关表达。",
+    "tags": [
+      "meeting"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "rapport",
+    "phonetic": "",
+    "meaning_cn": "融洽关系",
+    "example_en": "Our regional manager highlighted \"rapport\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「融洽关系（rapport）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "credibility",
+    "phonetic": "",
+    "meaning_cn": "可信度",
+    "example_en": "In the meeting minutes, \"credibility\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「可信度（credibility）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "value proposition",
+    "phonetic": "",
+    "meaning_cn": "价值主张",
+    "example_en": "During our call with the utility, we used \"value proposition\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「价值主张（value proposition）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "elevator pitch",
+    "phonetic": "",
+    "meaning_cn": "电梯演讲/一分钟介绍",
+    "example_en": "Please note \"elevator pitch\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「电梯演讲/一分钟介绍（elevator pitch）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 2,
+    "pack": "biz_comms",
+    "term": "talking points",
+    "phonetic": "",
+    "meaning_cn": "发言要点",
+    "example_en": "Our regional manager highlighted \"talking points\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「发言要点（talking points）」。",
+    "tags": [
+      "meeting"
+    ]
+  }
+]

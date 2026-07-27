@@ -1,0 +1,26 @@
+[
+  {
+    "week": 10,
+    "pack": "power_products",
+    "term": "SF6 transport regulation",
+    "phonetic": "",
+    "meaning_cn": "SF6 运输规定",
+    "example_en": "The datasheet lists \"SF6 transport regulation\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「SF6 运输规定（SF6 transport regulation）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "power_products",
+    "term": "pressure vessel transport",
+    "phonetic": "",
+    "meaning_cn": "压力容器运输",
+    "example_en": "Site engineers asked us to clarify \"pressure vessel transport\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「压力容器运输（pressure vessel transport）」。",
+    "tags": [
+      "logistics"
+    ]
+  }
+]

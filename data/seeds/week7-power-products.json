@@ -1,0 +1,542 @@
+[
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "technical compromise",
+    "phonetic": "",
+    "meaning_cn": "技术妥协",
+    "example_en": "Our breaker design meets the tender requirement for \"technical compromise\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「技术妥协（technical compromise）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "equivalent product offer",
+    "phonetic": "",
+    "meaning_cn": "等效产品报价",
+    "example_en": "\"equivalent product offer\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「等效产品报价（equivalent product offer）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "alternative brand",
+    "phonetic": "",
+    "meaning_cn": "替代品牌",
+    "example_en": "The datasheet lists \"alternative brand\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「替代品牌（alternative brand）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "local assembly offer",
+    "phonetic": "",
+    "meaning_cn": "本地组装方案",
+    "example_en": "Site engineers asked us to clarify \"local assembly offer\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「本地组装方案（local assembly offer）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "CKD offer",
+    "phonetic": "",
+    "meaning_cn": "散件供应方案",
+    "example_en": "Our breaker design meets the tender requirement for \"CKD offer\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「散件供应方案（CKD offer）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "SKD offer",
+    "phonetic": "",
+    "meaning_cn": "半散件供应方案",
+    "example_en": "\"SKD offer\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「半散件供应方案（SKD offer）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "partial localization",
+    "phonetic": "",
+    "meaning_cn": "部分本地化",
+    "example_en": "The datasheet lists \"partial localization\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「部分本地化（partial localization）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "technology licensing",
+    "phonetic": "",
+    "meaning_cn": "技术许可",
+    "example_en": "Site engineers asked us to clarify \"technology licensing\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「技术许可（technology licensing）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "joint development",
+    "phonetic": "",
+    "meaning_cn": "联合开发",
+    "example_en": "Our breaker design meets the tender requirement for \"joint development\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「联合开发（joint development）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "co-branding",
+    "phonetic": "",
+    "meaning_cn": "联合品牌",
+    "example_en": "\"co-branding\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「联合品牌（co-branding）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "white label",
+    "phonetic": "",
+    "meaning_cn": "贴牌",
+    "example_en": "The datasheet lists \"white label\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「贴牌（white label）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "OEM arrangement",
+    "phonetic": "",
+    "meaning_cn": "OEM 安排",
+    "example_en": "Site engineers asked us to clarify \"OEM arrangement\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「OEM 安排（OEM arrangement）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "ODM arrangement",
+    "phonetic": "",
+    "meaning_cn": "ODM 安排",
+    "example_en": "Our breaker design meets the tender requirement for \"ODM arrangement\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「ODM 安排（ODM arrangement）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "exclusivity request",
+    "phonetic": "",
+    "meaning_cn": "独家要求",
+    "example_en": "\"exclusivity request\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「独家要求（exclusivity request）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "non-compete clause",
+    "phonetic": "",
+    "meaning_cn": "竞业禁止",
+    "example_en": "The datasheet lists \"non-compete clause\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「竞业禁止（non-compete clause）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "territory restriction",
+    "phonetic": "",
+    "meaning_cn": "区域限制",
+    "example_en": "Site engineers asked us to clarify \"territory restriction\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「区域限制（territory restriction）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "market exclusivity",
+    "phonetic": "",
+    "meaning_cn": "市场独家",
+    "example_en": "Our breaker design meets the tender requirement for \"market exclusivity\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「市场独家（market exclusivity）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "MOQ negotiation",
+    "phonetic": "",
+    "meaning_cn": "起订量谈判",
+    "example_en": "\"MOQ negotiation\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「起订量谈判（MOQ negotiation）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "MOQ reduction",
+    "phonetic": "",
+    "meaning_cn": "降低起订量",
+    "example_en": "The datasheet lists \"MOQ reduction\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「降低起订量（MOQ reduction）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "trial order",
+    "phonetic": "",
+    "meaning_cn": "试单",
+    "example_en": "Site engineers asked us to clarify \"trial order\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「试单（trial order）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "sample order",
+    "phonetic": "",
+    "meaning_cn": "样品订单",
+    "example_en": "Our breaker design meets the tender requirement for \"sample order\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「样品订单（sample order）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "prototype supply",
+    "phonetic": "",
+    "meaning_cn": "样机供应",
+    "example_en": "\"prototype supply\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「样机供应（prototype supply）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "pilot batch",
+    "phonetic": "",
+    "meaning_cn": "小批量试产",
+    "example_en": "The datasheet lists \"pilot batch\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「小批量试产（pilot batch）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "ramp-up schedule",
+    "phonetic": "",
+    "meaning_cn": "产能爬坡计划",
+    "example_en": "Site engineers asked us to clarify \"ramp-up schedule\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「产能爬坡计划（ramp-up schedule）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "capacity reservation",
+    "phonetic": "",
+    "meaning_cn": "产能预留",
+    "example_en": "Our breaker design meets the tender requirement for \"capacity reservation\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「产能预留（capacity reservation）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "slot booking",
+    "phonetic": "",
+    "meaning_cn": "排产占位",
+    "example_en": "\"slot booking\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「排产占位（slot booking）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "priority customer",
+    "phonetic": "",
+    "meaning_cn": "优先客户",
+    "example_en": "The datasheet lists \"priority customer\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「优先客户（priority customer）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "VIP treatment",
+    "phonetic": "",
+    "meaning_cn": "VIP 待遇",
+    "example_en": "Site engineers asked us to clarify \"VIP treatment\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「VIP 待遇（VIP treatment）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "dedicated project manager",
+    "phonetic": "",
+    "meaning_cn": "专属项目经理",
+    "example_en": "Our breaker design meets the tender requirement for \"dedicated project manager\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「专属项目经理（dedicated project manager）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "single point of contact",
+    "phonetic": "",
+    "meaning_cn": "单一联系人",
+    "example_en": "\"single point of contact\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「单一联系人（single point of contact）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "SPOC",
+    "phonetic": "",
+    "meaning_cn": "单一联系人",
+    "example_en": "The datasheet lists \"SPOC\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「单一联系人（SPOC）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "executive sponsor",
+    "phonetic": "",
+    "meaning_cn": "高管赞助人",
+    "example_en": "Site engineers asked us to clarify \"executive sponsor\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「高管赞助人（executive sponsor）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "quarterly business review",
+    "phonetic": "",
+    "meaning_cn": "季度业务回顾",
+    "example_en": "Our breaker design meets the tender requirement for \"quarterly business review\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「季度业务回顾（quarterly business review）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "QBR",
+    "phonetic": "",
+    "meaning_cn": "季度业务回顾",
+    "example_en": "\"QBR\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「季度业务回顾（QBR）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "annual review meeting",
+    "phonetic": "",
+    "meaning_cn": "年度回顾会",
+    "example_en": "The datasheet lists \"annual review meeting\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「年度回顾会（annual review meeting）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "performance review",
+    "phonetic": "",
+    "meaning_cn": "绩效回顾",
+    "example_en": "Site engineers asked us to clarify \"performance review\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「绩效回顾（performance review）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "contract renewal negotiation",
+    "phonetic": "",
+    "meaning_cn": "续约谈判",
+    "example_en": "Our breaker design meets the tender requirement for \"contract renewal negotiation\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「续约谈判（contract renewal negotiation）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "renewal discount",
+    "phonetic": "",
+    "meaning_cn": "续约折扣",
+    "example_en": "\"renewal discount\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「续约折扣（renewal discount）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "loyalty bonus",
+    "phonetic": "",
+    "meaning_cn": "忠诚奖励",
+    "example_en": "The datasheet lists \"loyalty bonus\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「忠诚奖励（loyalty bonus）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "referral incentive",
+    "phonetic": "",
+    "meaning_cn": "推荐奖励",
+    "example_en": "Site engineers asked us to clarify \"referral incentive\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「推荐奖励（referral incentive）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "partnership deepening",
+    "phonetic": "",
+    "meaning_cn": "深化合作",
+    "example_en": "Our breaker design meets the tender requirement for \"partnership deepening\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「深化合作（partnership deepening）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "memorandum of understanding",
+    "phonetic": "",
+    "meaning_cn": "谅解备忘录",
+    "example_en": "\"memorandum of understanding\" was highlighted as a differentiator versus the competing switchgear offer.",
+    "example_cn": "「谅解备忘录（memorandum of understanding）」被作为相对竞品开关柜方案的差异化优势。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "MOU signing",
+    "phonetic": "",
+    "meaning_cn": "签署 MOU",
+    "example_en": "The datasheet lists \"MOU signing\" for each bay of the 145 kV GIS.",
+    "example_cn": "数据表为每个 145 千伏 GIS 间隔列出了「签署 MOU（MOU signing）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "term sheet",
+    "phonetic": "",
+    "meaning_cn": "条款清单",
+    "example_en": "Site engineers asked us to clarify \"term sheet\" during the technical clarification meeting.",
+    "example_cn": "现场工程师在技术澄清会上要求我方说明「条款清单（term sheet）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "power_products",
+    "term": "heads of agreement",
+    "phonetic": "",
+    "meaning_cn": "协议要点",
+    "example_en": "Our breaker design meets the tender requirement for \"heads of agreement\" under IEC 62271-100.",
+    "example_cn": "我方断路器设计满足 IEC 62271-100 对「协议要点（heads of agreement）」的招标要求。",
+    "tags": [
+      "negotiation"
+    ]
+  }
+]

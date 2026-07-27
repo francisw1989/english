@@ -1,0 +1,1946 @@
+[
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "sales contract",
+    "phonetic": "",
+    "meaning_cn": "销售合同",
+    "example_en": "The commercial team confirmed \"sales contract\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「销售合同（sales contract）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "purchase agreement",
+    "phonetic": "",
+    "meaning_cn": "采购协议",
+    "example_en": "Your RFQ response should clearly state \"purchase agreement\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「采购协议（purchase agreement）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "supply agreement",
+    "phonetic": "",
+    "meaning_cn": "供应协议",
+    "example_en": "We included \"supply agreement\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「供应协议（supply agreement）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "framework contract",
+    "phonetic": "",
+    "meaning_cn": "框架合同",
+    "example_en": "Buyers often ask about \"framework contract\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「框架合同（framework contract）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "EPC contract",
+    "phonetic": "",
+    "meaning_cn": "EPC 合同",
+    "example_en": "The commercial team confirmed \"EPC contract\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「EPC 合同（EPC contract）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "turnkey contract",
+    "phonetic": "",
+    "meaning_cn": "交钥匙合同",
+    "example_en": "Your RFQ response should clearly state \"turnkey contract\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「交钥匙合同（turnkey contract）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract effective date",
+    "phonetic": "",
+    "meaning_cn": "合同生效日",
+    "example_en": "We included \"contract effective date\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「合同生效日（contract effective date）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract expiry",
+    "phonetic": "",
+    "meaning_cn": "合同到期",
+    "example_en": "Buyers often ask about \"contract expiry\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「合同到期（contract expiry）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract termination",
+    "phonetic": "",
+    "meaning_cn": "合同终止",
+    "example_en": "The commercial team confirmed \"contract termination\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「合同终止（contract termination）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "termination for convenience",
+    "phonetic": "",
+    "meaning_cn": "便利终止",
+    "example_en": "Your RFQ response should clearly state \"termination for convenience\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「便利终止（termination for convenience）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "termination for cause",
+    "phonetic": "",
+    "meaning_cn": "因故终止",
+    "example_en": "We included \"termination for cause\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「因故终止（termination for cause）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "notice period",
+    "phonetic": "",
+    "meaning_cn": "通知期",
+    "example_en": "Buyers often ask about \"notice period\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「通知期（notice period）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract amendment",
+    "phonetic": "",
+    "meaning_cn": "合同修订",
+    "example_en": "The commercial team confirmed \"contract amendment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「合同修订（contract amendment）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "side letter",
+    "phonetic": "",
+    "meaning_cn": "补充函",
+    "example_en": "Your RFQ response should clearly state \"side letter\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「补充函（side letter）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "general conditions",
+    "phonetic": "",
+    "meaning_cn": "通用条件",
+    "example_en": "We included \"general conditions\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「通用条件（general conditions）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "special conditions",
+    "phonetic": "",
+    "meaning_cn": "特殊条件",
+    "example_en": "Buyers often ask about \"special conditions\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「特殊条件（special conditions）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "particular conditions",
+    "phonetic": "",
+    "meaning_cn": "专用条件",
+    "example_en": "The commercial team confirmed \"particular conditions\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「专用条件（particular conditions）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "FIDIC conditions",
+    "phonetic": "",
+    "meaning_cn": "FIDIC 条件",
+    "example_en": "Your RFQ response should clearly state \"FIDIC conditions\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「FIDIC 条件（FIDIC conditions）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "FIDIC Red Book",
+    "phonetic": "",
+    "meaning_cn": "FIDIC 红皮书",
+    "example_en": "We included \"FIDIC Red Book\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「FIDIC 红皮书（FIDIC Red Book）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "FIDIC Yellow Book",
+    "phonetic": "",
+    "meaning_cn": "FIDIC 黄皮书",
+    "example_en": "Buyers often ask about \"FIDIC Yellow Book\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「FIDIC 黄皮书（FIDIC Yellow Book）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "scope of work",
+    "phonetic": "",
+    "meaning_cn": "工作范围",
+    "example_en": "The commercial team confirmed \"scope of work\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「工作范围（scope of work）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "SOW",
+    "phonetic": "",
+    "meaning_cn": "工作范围",
+    "example_en": "Your RFQ response should clearly state \"SOW\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「工作范围（SOW）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "technical appendix",
+    "phonetic": "",
+    "meaning_cn": "技术附录",
+    "example_en": "We included \"technical appendix\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「技术附录（technical appendix）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "commercial appendix",
+    "phonetic": "",
+    "meaning_cn": "商务附录",
+    "example_en": "Buyers often ask about \"commercial appendix\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「商务附录（commercial appendix）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "price schedule",
+    "phonetic": "",
+    "meaning_cn": "价格表",
+    "example_en": "The commercial team confirmed \"price schedule\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「价格表（price schedule）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract price",
+    "phonetic": "",
+    "meaning_cn": "合同价",
+    "example_en": "Your RFQ response should clearly state \"contract price\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「合同价（contract price）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract value",
+    "phonetic": "",
+    "meaning_cn": "合同金额",
+    "example_en": "We included \"contract value\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「合同金额（contract value）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "fixed contract price",
+    "phonetic": "",
+    "meaning_cn": "固定合同价",
+    "example_en": "Buyers often ask about \"fixed contract price\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「固定合同价（fixed contract price）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "re-measurement contract",
+    "phonetic": "",
+    "meaning_cn": "重新计量合同",
+    "example_en": "The commercial team confirmed \"re-measurement contract\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「重新计量合同（re-measurement contract）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "cost reimbursable",
+    "phonetic": "",
+    "meaning_cn": "成本补偿",
+    "example_en": "Your RFQ response should clearly state \"cost reimbursable\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「成本补偿（cost reimbursable）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "provisional sum",
+    "phonetic": "",
+    "meaning_cn": "暂列金额",
+    "example_en": "We included \"provisional sum\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「暂列金额（provisional sum）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contingency sum",
+    "phonetic": "",
+    "meaning_cn": "预备费",
+    "example_en": "Buyers often ask about \"contingency sum\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「预备费（contingency sum）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "daywork rate",
+    "phonetic": "",
+    "meaning_cn": "计日工单价",
+    "example_en": "The commercial team confirmed \"daywork rate\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「计日工单价（daywork rate）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "variation procedure",
+    "phonetic": "",
+    "meaning_cn": "变更程序",
+    "example_en": "Your RFQ response should clearly state \"variation procedure\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「变更程序（variation procedure）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "claim procedure",
+    "phonetic": "",
+    "meaning_cn": "索赔程序",
+    "example_en": "We included \"claim procedure\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「索赔程序（claim procedure）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "extension of time",
+    "phonetic": "",
+    "meaning_cn": "工期延长",
+    "example_en": "Buyers often ask about \"extension of time\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「工期延长（extension of time）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "EOT",
+    "phonetic": "",
+    "meaning_cn": "工期延长",
+    "example_en": "The commercial team confirmed \"EOT\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「工期延长（EOT）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "delay claim",
+    "phonetic": "",
+    "meaning_cn": "延误索赔",
+    "example_en": "Your RFQ response should clearly state \"delay claim\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「延误索赔（delay claim）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "disruption claim",
+    "phonetic": "",
+    "meaning_cn": "干扰索赔",
+    "example_en": "We included \"disruption claim\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「干扰索赔（disruption claim）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "acceleration cost",
+    "phonetic": "",
+    "meaning_cn": "赶工费用",
+    "example_en": "Buyers often ask about \"acceleration cost\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「赶工费用（acceleration cost）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "payment certificate",
+    "phonetic": "",
+    "meaning_cn": "付款证书",
+    "example_en": "The commercial team confirmed \"payment certificate\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「付款证书（payment certificate）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "interim payment",
+    "phonetic": "",
+    "meaning_cn": "期中付款",
+    "example_en": "Your RFQ response should clearly state \"interim payment\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「期中付款（interim payment）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "milestone payment",
+    "phonetic": "",
+    "meaning_cn": "里程碑付款",
+    "example_en": "We included \"milestone payment\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「里程碑付款（milestone payment）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "payment application",
+    "phonetic": "",
+    "meaning_cn": "付款申请",
+    "example_en": "Buyers often ask about \"payment application\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「付款申请（payment application）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "invoice submission",
+    "phonetic": "",
+    "meaning_cn": "发票提交",
+    "example_en": "The commercial team confirmed \"invoice submission\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「发票提交（invoice submission）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "tax invoice",
+    "phonetic": "",
+    "meaning_cn": "税务发票",
+    "example_en": "Your RFQ response should clearly state \"tax invoice\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「税务发票（tax invoice）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "proforma invoice",
+    "phonetic": "",
+    "meaning_cn": "形式发票",
+    "example_en": "We included \"proforma invoice\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「形式发票（proforma invoice）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "commercial invoice payment",
+    "phonetic": "",
+    "meaning_cn": "商业发票付款",
+    "example_en": "Buyers often ask about \"commercial invoice payment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「商业发票付款（commercial invoice payment）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "payment due date",
+    "phonetic": "",
+    "meaning_cn": "付款到期日",
+    "example_en": "The commercial team confirmed \"payment due date\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「付款到期日（payment due date）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "overdue payment",
+    "phonetic": "",
+    "meaning_cn": "逾期付款",
+    "example_en": "Your RFQ response should clearly state \"overdue payment\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「逾期付款（overdue payment）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "late payment interest",
+    "phonetic": "",
+    "meaning_cn": "逾期利息",
+    "example_en": "We included \"late payment interest\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「逾期利息（late payment interest）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "payment reminder",
+    "phonetic": "",
+    "meaning_cn": "付款提醒",
+    "example_en": "Buyers often ask about \"payment reminder\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「付款提醒（payment reminder）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "dunning letter",
+    "phonetic": "",
+    "meaning_cn": "催款函",
+    "example_en": "The commercial team confirmed \"dunning letter\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「催款函（dunning letter）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "collection agency",
+    "phonetic": "",
+    "meaning_cn": "催收机构",
+    "example_en": "Your RFQ response should clearly state \"collection agency\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「催收机构（collection agency）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bad debt provision",
+    "phonetic": "",
+    "meaning_cn": "坏账准备",
+    "example_en": "We included \"bad debt provision\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「坏账准备（bad debt provision）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "write-off",
+    "phonetic": "",
+    "meaning_cn": "核销",
+    "example_en": "Buyers often ask about \"write-off\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「核销（write-off）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "payment reconciliation",
+    "phonetic": "",
+    "meaning_cn": "付款对账",
+    "example_en": "The commercial team confirmed \"payment reconciliation\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「付款对账（payment reconciliation）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bank reconciliation",
+    "phonetic": "",
+    "meaning_cn": "银行对账",
+    "example_en": "Your RFQ response should clearly state \"bank reconciliation\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「银行对账（bank reconciliation）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "SWIFT transfer",
+    "phonetic": "",
+    "meaning_cn": "SWIFT 转账",
+    "example_en": "We included \"SWIFT transfer\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「SWIFT 转账（SWIFT transfer）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "wire transfer",
+    "phonetic": "",
+    "meaning_cn": "电汇",
+    "example_en": "Buyers often ask about \"wire transfer\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「电汇（wire transfer）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "TT payment confirmation",
+    "phonetic": "",
+    "meaning_cn": "电汇付款确认",
+    "example_en": "The commercial team confirmed \"TT payment confirmation\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「电汇付款确认（TT payment confirmation）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "beneficiary bank",
+    "phonetic": "",
+    "meaning_cn": "受益行",
+    "example_en": "Your RFQ response should clearly state \"beneficiary bank\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「受益行（beneficiary bank）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "correspondent bank",
+    "phonetic": "",
+    "meaning_cn": "代理行",
+    "example_en": "We included \"correspondent bank\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「代理行（correspondent bank）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "intermediary bank",
+    "phonetic": "",
+    "meaning_cn": "中间行",
+    "example_en": "Buyers often ask about \"intermediary bank\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「中间行（intermediary bank）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "IBAN",
+    "phonetic": "",
+    "meaning_cn": "国际银行账号",
+    "example_en": "The commercial team confirmed \"IBAN\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「国际银行账号（IBAN）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "SWIFT code",
+    "phonetic": "",
+    "meaning_cn": "SWIFT 代码",
+    "example_en": "Your RFQ response should clearly state \"SWIFT code\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「SWIFT 代码（SWIFT code）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "LC document presentation",
+    "phonetic": "",
+    "meaning_cn": "信用证交单",
+    "example_en": "We included \"LC document presentation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「信用证交单（LC document presentation）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "documentary collection",
+    "phonetic": "",
+    "meaning_cn": "跟单托收",
+    "example_en": "Buyers often ask about \"documentary collection\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「跟单托收（documentary collection）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "D/P",
+    "phonetic": "",
+    "meaning_cn": "付款交单",
+    "example_en": "The commercial team confirmed \"D/P\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「付款交单（D/P）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "D/A",
+    "phonetic": "",
+    "meaning_cn": "承兑交单",
+    "example_en": "Your RFQ response should clearly state \"D/A\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「承兑交单（D/A）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "discrepancy in LC",
+    "phonetic": "",
+    "meaning_cn": "信用证不符点",
+    "example_en": "We included \"discrepancy in LC\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「信用证不符点（discrepancy in LC）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "LC amendment fee",
+    "phonetic": "",
+    "meaning_cn": "信用证修改费",
+    "example_en": "Buyers often ask about \"LC amendment fee\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「信用证修改费（LC amendment fee）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "negotiating bank",
+    "phonetic": "",
+    "meaning_cn": "议付行",
+    "example_en": "The commercial team confirmed \"negotiating bank\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「议付行（negotiating bank）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "confirming bank fee",
+    "phonetic": "",
+    "meaning_cn": "保兑行费用",
+    "example_en": "Your RFQ response should clearly state \"confirming bank fee\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「保兑行费用（confirming bank fee）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "LC expiry",
+    "phonetic": "",
+    "meaning_cn": "信用证到期",
+    "example_en": "We included \"LC expiry\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「信用证到期（LC expiry）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "latest shipment date",
+    "phonetic": "",
+    "meaning_cn": "最迟装运日",
+    "example_en": "Buyers often ask about \"latest shipment date\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「最迟装运日（latest shipment date）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "partial shipment allowed",
+    "phonetic": "",
+    "meaning_cn": "允许分批装运",
+    "example_en": "The commercial team confirmed \"partial shipment allowed\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「允许分批装运（partial shipment allowed）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "transshipment allowed",
+    "phonetic": "",
+    "meaning_cn": "允许转运",
+    "example_en": "Your RFQ response should clearly state \"transshipment allowed\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「允许转运（transshipment allowed）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "retention release",
+    "phonetic": "",
+    "meaning_cn": "保留金释放",
+    "example_en": "We included \"retention release\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「保留金释放（retention release）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "performance certificate payment",
+    "phonetic": "",
+    "meaning_cn": "履约证书付款",
+    "example_en": "Buyers often ask about \"performance certificate payment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「履约证书付款（performance certificate payment）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "final account settlement",
+    "phonetic": "",
+    "meaning_cn": "最终结算",
+    "example_en": "The commercial team confirmed \"final account settlement\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「最终结算（final account settlement）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "set-off",
+    "phonetic": "",
+    "meaning_cn": "抵扣",
+    "example_en": "Your RFQ response should clearly state \"set-off\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「抵扣（set-off）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "back-to-back LC",
+    "phonetic": "",
+    "meaning_cn": "背对背信用证",
+    "example_en": "We included \"back-to-back LC\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「背对背信用证（back-to-back LC）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "standby LC",
+    "phonetic": "",
+    "meaning_cn": "备用信用证",
+    "example_en": "Buyers often ask about \"standby LC\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「备用信用证（standby LC）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "SBLC",
+    "phonetic": "",
+    "meaning_cn": "备用信用证",
+    "example_en": "The commercial team confirmed \"SBLC\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「备用信用证（SBLC）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bank comfort letter",
+    "phonetic": "",
+    "meaning_cn": "银行安慰函",
+    "example_en": "Your RFQ response should clearly state \"bank comfort letter\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「银行安慰函（bank comfort letter）」。",
+    "tags": [
+      "payment"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "financial covenant",
+    "phonetic": "",
+    "meaning_cn": "财务契约",
+    "example_en": "We included \"financial covenant\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「财务契约（financial covenant）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "audit rights",
+    "phonetic": "",
+    "meaning_cn": "审计权",
+    "example_en": "Buyers often ask about \"audit rights\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「审计权（audit rights）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "anti-bribery clause",
+    "phonetic": "",
+    "meaning_cn": "反贿赂条款",
+    "example_en": "The commercial team confirmed \"anti-bribery clause\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「反贿赂条款（anti-bribery clause）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "FCPA compliance",
+    "phonetic": "",
+    "meaning_cn": "FCPA 合规",
+    "example_en": "Your RFQ response should clearly state \"FCPA compliance\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「FCPA 合规（FCPA compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "UK Bribery Act",
+    "phonetic": "",
+    "meaning_cn": "英国反贿赂法",
+    "example_en": "We included \"UK Bribery Act\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「英国反贿赂法（UK Bribery Act）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "anti-corruption policy",
+    "phonetic": "",
+    "meaning_cn": "反腐败政策",
+    "example_en": "Buyers often ask about \"anti-corruption policy\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「反腐败政策（anti-corruption policy）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "gift and hospitality policy",
+    "phonetic": "",
+    "meaning_cn": "礼品招待政策",
+    "example_en": "The commercial team confirmed \"gift and hospitality policy\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「礼品招待政策（gift and hospitality policy）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "due diligence check",
+    "phonetic": "",
+    "meaning_cn": "尽职调查",
+    "example_en": "Your RFQ response should clearly state \"due diligence check\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「尽职调查（due diligence check）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "KYC check",
+    "phonetic": "",
+    "meaning_cn": "了解你的客户",
+    "example_en": "We included \"KYC check\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「了解你的客户（KYC check）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "sanctions screening",
+    "phonetic": "",
+    "meaning_cn": "制裁筛查",
+    "example_en": "Buyers often ask about \"sanctions screening\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「制裁筛查（sanctions screening）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "OFAC screening",
+    "phonetic": "",
+    "meaning_cn": "OFAC 筛查",
+    "example_en": "The commercial team confirmed \"OFAC screening\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「OFAC 筛查（OFAC screening）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "export control compliance",
+    "phonetic": "",
+    "meaning_cn": "出口管制合规",
+    "example_en": "Your RFQ response should clearly state \"export control compliance\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「出口管制合规（export control compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "EAR compliance",
+    "phonetic": "",
+    "meaning_cn": "EAR 合规",
+    "example_en": "We included \"EAR compliance\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「EAR 合规（EAR compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "ITAR",
+    "phonetic": "",
+    "meaning_cn": "国际武器贸易条例",
+    "example_en": "Buyers often ask about \"ITAR\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「国际武器贸易条例（ITAR）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "dual-use goods",
+    "phonetic": "",
+    "meaning_cn": "两用物项",
+    "example_en": "The commercial team confirmed \"dual-use goods\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「两用物项（dual-use goods）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "export license",
+    "phonetic": "",
+    "meaning_cn": "出口许可证",
+    "example_en": "Your RFQ response should clearly state \"export license\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「出口许可证（export license）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "end-user certificate",
+    "phonetic": "",
+    "meaning_cn": "最终用户证书",
+    "example_en": "We included \"end-user certificate\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「最终用户证书（end-user certificate）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "EUC",
+    "phonetic": "",
+    "meaning_cn": "最终用户证书",
+    "example_en": "Buyers often ask about \"EUC\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「最终用户证书（EUC）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "end-use statement",
+    "phonetic": "",
+    "meaning_cn": "最终用途声明",
+    "example_en": "The commercial team confirmed \"end-use statement\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「最终用途声明（end-use statement）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "embargo country",
+    "phonetic": "",
+    "meaning_cn": "禁运国",
+    "example_en": "Your RFQ response should clearly state \"embargo country\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「禁运国（embargo country）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "restricted party list",
+    "phonetic": "",
+    "meaning_cn": "受限方名单",
+    "example_en": "We included \"restricted party list\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「受限方名单（restricted party list）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "denied party screening",
+    "phonetic": "",
+    "meaning_cn": "拒绝方筛查",
+    "example_en": "Buyers often ask about \"denied party screening\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「拒绝方筛查（denied party screening）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "customs compliance",
+    "phonetic": "",
+    "meaning_cn": "海关合规",
+    "example_en": "The commercial team confirmed \"customs compliance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「海关合规（customs compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "HS code classification",
+    "phonetic": "",
+    "meaning_cn": "HS 编码归类",
+    "example_en": "Your RFQ response should clearly state \"HS code classification\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「HS 编码归类（HS code classification）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "customs valuation",
+    "phonetic": "",
+    "meaning_cn": "海关估价",
+    "example_en": "We included \"customs valuation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「海关估价（customs valuation）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "transfer pricing",
+    "phonetic": "",
+    "meaning_cn": "转让定价",
+    "example_en": "Buyers often ask about \"transfer pricing\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「转让定价（transfer pricing）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "tax compliance",
+    "phonetic": "",
+    "meaning_cn": "税务合规",
+    "example_en": "The commercial team confirmed \"tax compliance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「税务合规（tax compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "permanent establishment",
+    "phonetic": "",
+    "meaning_cn": "常设机构",
+    "example_en": "Your RFQ response should clearly state \"permanent establishment\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「常设机构（permanent establishment）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "withholding tax certificate",
+    "phonetic": "",
+    "meaning_cn": "预扣税证明",
+    "example_en": "We included \"withholding tax certificate\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「预扣税证明（withholding tax certificate）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "tax treaty benefit",
+    "phonetic": "",
+    "meaning_cn": "税收协定优惠",
+    "example_en": "Buyers often ask about \"tax treaty benefit\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「税收协定优惠（tax treaty benefit）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "double taxation avoidance",
+    "phonetic": "",
+    "meaning_cn": "避免双重征税",
+    "example_en": "The commercial team confirmed \"double taxation avoidance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「避免双重征税（double taxation avoidance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "VAT registration",
+    "phonetic": "",
+    "meaning_cn": "增值税登记",
+    "example_en": "Your RFQ response should clearly state \"VAT registration\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「增值税登记（VAT registration）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "import VAT",
+    "phonetic": "",
+    "meaning_cn": "进口增值税",
+    "example_en": "We included \"import VAT\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「进口增值税（import VAT）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "customs bond",
+    "phonetic": "",
+    "meaning_cn": "海关保证金",
+    "example_en": "Buyers often ask about \"customs bond\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「海关保证金（customs bond）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "ATA carnet",
+    "phonetic": "",
+    "meaning_cn": "ATA 单证册",
+    "example_en": "The commercial team confirmed \"ATA carnet\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「ATA 单证册（ATA carnet）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "temporary import",
+    "phonetic": "",
+    "meaning_cn": "暂时进口",
+    "example_en": "Your RFQ response should clearly state \"temporary import\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「暂时进口（temporary import）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bonded warehouse",
+    "phonetic": "",
+    "meaning_cn": "保税仓库",
+    "example_en": "We included \"bonded warehouse\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「保税仓库（bonded warehouse）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "free trade zone",
+    "phonetic": "",
+    "meaning_cn": "自由贸易区",
+    "example_en": "Buyers often ask about \"free trade zone\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「自由贸易区（free trade zone）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "FTZ",
+    "phonetic": "",
+    "meaning_cn": "自由贸易区",
+    "example_en": "The commercial team confirmed \"FTZ\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「自由贸易区（FTZ）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "rules of origin",
+    "phonetic": "",
+    "meaning_cn": "原产地规则",
+    "example_en": "Your RFQ response should clearly state \"rules of origin\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「原产地规则（rules of origin）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "preferential tariff",
+    "phonetic": "",
+    "meaning_cn": "优惠关税",
+    "example_en": "We included \"preferential tariff\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「优惠关税（preferential tariff）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "Form A",
+    "phonetic": "",
+    "meaning_cn": "普惠制原产地证",
+    "example_en": "Buyers often ask about \"Form A\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「普惠制原产地证（Form A）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "Form E",
+    "phonetic": "",
+    "meaning_cn": "中国-东盟原产地证",
+    "example_en": "The commercial team confirmed \"Form E\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「中国-东盟原产地证（Form E）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "RCEP certificate",
+    "phonetic": "",
+    "meaning_cn": "RCEP 原产地证",
+    "example_en": "Your RFQ response should clearly state \"RCEP certificate\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「RCEP 原产地证（RCEP certificate）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "legal entity",
+    "phonetic": "",
+    "meaning_cn": "法律实体",
+    "example_en": "We included \"legal entity\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「法律实体（legal entity）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contracting party",
+    "phonetic": "",
+    "meaning_cn": "签约方",
+    "example_en": "Buyers often ask about \"contracting party\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「签约方（contracting party）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "authorized signatory",
+    "phonetic": "",
+    "meaning_cn": "授权签字人",
+    "example_en": "The commercial team confirmed \"authorized signatory\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「授权签字人（authorized signatory）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "power of attorney",
+    "phonetic": "",
+    "meaning_cn": "授权委托书",
+    "example_en": "Your RFQ response should clearly state \"power of attorney\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「授权委托书（power of attorney）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "POA",
+    "phonetic": "",
+    "meaning_cn": "授权委托书",
+    "example_en": "We included \"POA\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「授权委托书（POA）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "company chop",
+    "phonetic": "",
+    "meaning_cn": "公司公章",
+    "example_en": "Buyers often ask about \"company chop\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「公司公章（company chop）」。",
+    "tags": [
+      "contract"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "legalization",
+    "phonetic": "",
+    "meaning_cn": "领事认证",
+    "example_en": "The commercial team confirmed \"legalization\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「领事认证（legalization）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "apostille",
+    "phonetic": "",
+    "meaning_cn": "海牙认证",
+    "example_en": "Your RFQ response should clearly state \"apostille\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「海牙认证（apostille）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "notarization",
+    "phonetic": "",
+    "meaning_cn": "公证",
+    "example_en": "We included \"notarization\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「公证（notarization）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "chamber of commerce certification",
+    "phonetic": "",
+    "meaning_cn": "商会认证",
+    "example_en": "Buyers often ask about \"chamber of commerce certification\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「商会认证（chamber of commerce certification）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "embassy legalization",
+    "phonetic": "",
+    "meaning_cn": "使馆认证",
+    "example_en": "The commercial team confirmed \"embassy legalization\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「使馆认证（embassy legalization）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "document authentication",
+    "phonetic": "",
+    "meaning_cn": "文件认证",
+    "example_en": "Your RFQ response should clearly state \"document authentication\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「文件认证（document authentication）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "confidentiality agreement",
+    "phonetic": "",
+    "meaning_cn": "保密协议",
+    "example_en": "We included \"confidentiality agreement\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「保密协议（confidentiality agreement）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "NDA breach",
+    "phonetic": "",
+    "meaning_cn": "NDA 违约",
+    "example_en": "Buyers often ask about \"NDA breach\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「NDA 违约（NDA breach）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "non-disclosure period",
+    "phonetic": "",
+    "meaning_cn": "保密期限",
+    "example_en": "The commercial team confirmed \"non-disclosure period\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「保密期限（non-disclosure period）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "data protection clause",
+    "phonetic": "",
+    "meaning_cn": "数据保护条款",
+    "example_en": "Your RFQ response should clearly state \"data protection clause\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「数据保护条款（data protection clause）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "GDPR compliance",
+    "phonetic": "",
+    "meaning_cn": "GDPR 合规",
+    "example_en": "We included \"GDPR compliance\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「GDPR 合规（GDPR compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "personal data processing",
+    "phonetic": "",
+    "meaning_cn": "个人数据处理",
+    "example_en": "Buyers often ask about \"personal data processing\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「个人数据处理（personal data processing）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "cybersecurity requirement",
+    "phonetic": "",
+    "meaning_cn": "网络安全要求",
+    "example_en": "The commercial team confirmed \"cybersecurity requirement\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「网络安全要求（cybersecurity requirement）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "information security audit",
+    "phonetic": "",
+    "meaning_cn": "信息安全审计",
+    "example_en": "Your RFQ response should clearly state \"information security audit\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「信息安全审计（information security audit）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "ISO 27001",
+    "phonetic": "",
+    "meaning_cn": "ISO 27001 认证",
+    "example_en": "We included \"ISO 27001\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「ISO 27001 认证（ISO 27001）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "business continuity plan",
+    "phonetic": "",
+    "meaning_cn": "业务连续性计划",
+    "example_en": "Buyers often ask about \"business continuity plan\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「业务连续性计划（business continuity plan）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "BCP",
+    "phonetic": "",
+    "meaning_cn": "业务连续性计划",
+    "example_en": "The commercial team confirmed \"BCP\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「业务连续性计划（BCP）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "disaster recovery plan",
+    "phonetic": "",
+    "meaning_cn": "灾难恢复计划",
+    "example_en": "Your RFQ response should clearly state \"disaster recovery plan\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「灾难恢复计划（disaster recovery plan）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "insurance requirement compliance",
+    "phonetic": "",
+    "meaning_cn": "保险要求合规",
+    "example_en": "We included \"insurance requirement compliance\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「保险要求合规（insurance requirement compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "contract insurance",
+    "phonetic": "",
+    "meaning_cn": "合同保险",
+    "example_en": "Buyers often ask about \"contract insurance\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「合同保险（contract insurance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "third-party liability",
+    "phonetic": "",
+    "meaning_cn": "第三方责任",
+    "example_en": "The commercial team confirmed \"third-party liability\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「第三方责任（third-party liability）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "product recall insurance",
+    "phonetic": "",
+    "meaning_cn": "产品召回保险",
+    "example_en": "Your RFQ response should clearly state \"product recall insurance\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「产品召回保险（product recall insurance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "environmental liability",
+    "phonetic": "",
+    "meaning_cn": "环境责任",
+    "example_en": "We included \"environmental liability\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「环境责任（environmental liability）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "HSE compliance",
+    "phonetic": "",
+    "meaning_cn": "HSE 合规",
+    "example_en": "Buyers often ask about \"HSE compliance\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「HSE 合规（HSE compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "ISO 45001 compliance",
+    "phonetic": "",
+    "meaning_cn": "ISO 45001 合规",
+    "example_en": "The commercial team confirmed \"ISO 45001 compliance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「ISO 45001 合规（ISO 45001 compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "local regulation compliance",
+    "phonetic": "",
+    "meaning_cn": "当地法规合规",
+    "example_en": "Your RFQ response should clearly state \"local regulation compliance\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「当地法规合规（local regulation compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "needs analysis",
+    "phonetic": "",
+    "meaning_cn": "需求分析",
+    "example_en": "During our call with the utility, we used \"needs analysis\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「需求分析（needs analysis）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "pain point mapping",
+    "phonetic": "",
+    "meaning_cn": "痛点梳理",
+    "example_en": "Please note \"pain point mapping\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「痛点梳理（pain point mapping）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "stakeholder mapping",
+    "phonetic": "",
+    "meaning_cn": "利益相关方梳理",
+    "example_en": "Our regional manager highlighted \"stakeholder mapping\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「利益相关方梳理（stakeholder mapping）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "decision process",
+    "phonetic": "",
+    "meaning_cn": "决策流程",
+    "example_en": "In the meeting minutes, \"decision process\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「决策流程（decision process）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "buying signal",
+    "phonetic": "",
+    "meaning_cn": "购买信号",
+    "example_en": "During our call with the utility, we used \"buying signal\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「购买信号（buying signal）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "budget cycle",
+    "phonetic": "",
+    "meaning_cn": "预算周期",
+    "example_en": "Please note \"budget cycle\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「预算周期（budget cycle）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "fiscal year",
+    "phonetic": "",
+    "meaning_cn": "财年",
+    "example_en": "Our regional manager highlighted \"fiscal year\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「财年（fiscal year）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "capital budget",
+    "phonetic": "",
+    "meaning_cn": "资本预算",
+    "example_en": "In the meeting minutes, \"capital budget\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「资本预算（capital budget）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "operating budget",
+    "phonetic": "",
+    "meaning_cn": "运营预算",
+    "example_en": "During our call with the utility, we used \"operating budget\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「运营预算（operating budget）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "project pipeline",
+    "phonetic": "",
+    "meaning_cn": "项目储备",
+    "example_en": "Please note \"project pipeline\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「项目储备（project pipeline）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "opportunity qualification",
+    "phonetic": "",
+    "meaning_cn": "机会确认",
+    "example_en": "Our regional manager highlighted \"opportunity qualification\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「机会确认（opportunity qualification）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "BANT",
+    "phonetic": "",
+    "meaning_cn": "预算/权限/需求/时间框架",
+    "example_en": "In the meeting minutes, \"BANT\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「预算/权限/需求/时间框架（BANT）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "MEDDIC",
+    "phonetic": "",
+    "meaning_cn": "MEDDIC 销售法",
+    "example_en": "During our call with the utility, we used \"MEDDIC\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「MEDDIC 销售法（MEDDIC）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "SPIN selling",
+    "phonetic": "",
+    "meaning_cn": "SPIN 销售法",
+    "example_en": "Please note \"SPIN selling\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「SPIN 销售法（SPIN selling）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "situation question",
+    "phonetic": "",
+    "meaning_cn": "现状问题",
+    "example_en": "Our regional manager highlighted \"situation question\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「现状问题（situation question）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "problem question",
+    "phonetic": "",
+    "meaning_cn": "问题提问",
+    "example_en": "In the meeting minutes, \"problem question\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「问题提问（problem question）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "implication question",
+    "phonetic": "",
+    "meaning_cn": "影响提问",
+    "example_en": "During our call with the utility, we used \"implication question\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「影响提问（implication question）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "need-payoff question",
+    "phonetic": "",
+    "meaning_cn": "需求-收益提问",
+    "example_en": "Please note \"need-payoff question\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「需求-收益提问（need-payoff question）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "consultative selling",
+    "phonetic": "",
+    "meaning_cn": "顾问式销售",
+    "example_en": "Our regional manager highlighted \"consultative selling\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「顾问式销售（consultative selling）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "solution selling",
+    "phonetic": "",
+    "meaning_cn": "解决方案销售",
+    "example_en": "In the meeting minutes, \"solution selling\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「解决方案销售（solution selling）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "value selling",
+    "phonetic": "",
+    "meaning_cn": "价值销售",
+    "example_en": "During our call with the utility, we used \"value selling\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「价值销售（value selling）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "technical selling",
+    "phonetic": "",
+    "meaning_cn": "技术销售",
+    "example_en": "Please note \"technical selling\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「技术销售（technical selling）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "relationship selling",
+    "phonetic": "",
+    "meaning_cn": "关系销售",
+    "example_en": "Our regional manager highlighted \"relationship selling\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「关系销售（relationship selling）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "account planning",
+    "phonetic": "",
+    "meaning_cn": "客户规划",
+    "example_en": "In the meeting minutes, \"account planning\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户规划（account planning）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "key account",
+    "phonetic": "",
+    "meaning_cn": "重点客户",
+    "example_en": "During our call with the utility, we used \"key account\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「重点客户（key account）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "strategic account",
+    "phonetic": "",
+    "meaning_cn": "战略客户",
+    "example_en": "Please note \"strategic account\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「战略客户（strategic account）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "wallet share",
+    "phonetic": "",
+    "meaning_cn": "份额",
+    "example_en": "Our regional manager highlighted \"wallet share\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「份额（wallet share）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "share of wallet",
+    "phonetic": "",
+    "meaning_cn": "客户支出占比",
+    "example_en": "In the meeting minutes, \"share of wallet\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户支出占比（share of wallet）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "cross-sell",
+    "phonetic": "",
+    "meaning_cn": "交叉销售",
+    "example_en": "During our call with the utility, we used \"cross-sell\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「交叉销售（cross-sell）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "upsell",
+    "phonetic": "",
+    "meaning_cn": "向上销售",
+    "example_en": "Please note \"upsell\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「向上销售（upsell）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "land and expand",
+    "phonetic": "",
+    "meaning_cn": "先落地再扩展",
+    "example_en": "Our regional manager highlighted \"land and expand\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「先落地再扩展（land and expand）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "proof of concept",
+    "phonetic": "",
+    "meaning_cn": "概念验证",
+    "example_en": "In the meeting minutes, \"proof of concept\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「概念验证（proof of concept）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "POC",
+    "phonetic": "",
+    "meaning_cn": "概念验证",
+    "example_en": "During our call with the utility, we used \"POC\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「概念验证（POC）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "pilot project",
+    "phonetic": "",
+    "meaning_cn": "试点项目",
+    "example_en": "Please note \"pilot project\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「试点项目（pilot project）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "reference visit",
+    "phonetic": "",
+    "meaning_cn": "参考项目参观",
+    "example_en": "Our regional manager highlighted \"reference visit\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「参考项目参观（reference visit）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "site reference",
+    "phonetic": "",
+    "meaning_cn": "现场参考",
+    "example_en": "In the meeting minutes, \"site reference\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「现场参考（site reference）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "customer testimonial",
+    "phonetic": "",
+    "meaning_cn": "客户证言",
+    "example_en": "During our call with the utility, we used \"customer testimonial\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「客户证言（customer testimonial）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "success story",
+    "phonetic": "",
+    "meaning_cn": "成功案例",
+    "example_en": "Please note \"success story\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「成功案例（success story）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "ROI analysis",
+    "phonetic": "",
+    "meaning_cn": "投资回报分析",
+    "example_en": "Our regional manager highlighted \"ROI analysis\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「投资回报分析（ROI analysis）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "business case",
+    "phonetic": "",
+    "meaning_cn": "商业论证",
+    "example_en": "In the meeting minutes, \"business case\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「商业论证（business case）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "cost-benefit analysis",
+    "phonetic": "",
+    "meaning_cn": "成本效益分析",
+    "example_en": "During our call with the utility, we used \"cost-benefit analysis\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「成本效益分析（cost-benefit analysis）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "total value proposition",
+    "phonetic": "",
+    "meaning_cn": "总价值主张",
+    "example_en": "Please note \"total value proposition\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「总价值主张（total value proposition）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "differentiator",
+    "phonetic": "",
+    "meaning_cn": "差异化优势",
+    "example_en": "Our regional manager highlighted \"differentiator\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「差异化优势（differentiator）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "competitive advantage",
+    "phonetic": "",
+    "meaning_cn": "竞争优势",
+    "example_en": "In the meeting minutes, \"competitive advantage\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「竞争优势（competitive advantage）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "unique selling point",
+    "phonetic": "",
+    "meaning_cn": "独特卖点",
+    "example_en": "During our call with the utility, we used \"unique selling point\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「独特卖点（unique selling point）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "USP",
+    "phonetic": "",
+    "meaning_cn": "独特卖点",
+    "example_en": "Please note \"USP\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「独特卖点（USP）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "feature",
+    "phonetic": "",
+    "meaning_cn": "功能特性",
+    "example_en": "Our regional manager highlighted \"feature\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「功能特性（feature）」。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "benefit",
+    "phonetic": "",
+    "meaning_cn": "客户收益",
+    "example_en": "In the meeting minutes, \"benefit\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「客户收益（benefit）」列为销售团队的关键行动项。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "feature-benefit",
+    "phonetic": "",
+    "meaning_cn": "特性-收益",
+    "example_en": "During our call with the utility, we used \"feature-benefit\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「特性-收益（feature-benefit）」来对齐下一步安排。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "so what",
+    "phonetic": "",
+    "meaning_cn": "那又怎样（收益导向）",
+    "example_en": "Please note \"so what\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「那又怎样（收益导向）（so what）」相关表达。",
+    "tags": [
+      "sales"
+    ]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "customer outcome",
+    "phonetic": "",
+    "meaning_cn": "客户成果",
+    "example_en": "Our regional manager highlighted \"customer outcome\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「客户成果（customer outcome）」。",
+    "tags": [
+      "sales"
+    ]
+  }
+]

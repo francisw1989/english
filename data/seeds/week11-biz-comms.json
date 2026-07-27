@@ -1,0 +1,1298 @@
+[
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "tell me about yourself",
+    "phonetic": "",
+    "meaning_cn": "介绍一下你自己",
+    "example_en": "Our regional manager highlighted \"tell me about yourself\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「介绍一下你自己（tell me about yourself）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "walk me through your resume",
+    "phonetic": "",
+    "meaning_cn": "请介绍你的简历",
+    "example_en": "In the meeting minutes, \"walk me through your resume\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「请介绍你的简历（walk me through your resume）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "why this company",
+    "phonetic": "",
+    "meaning_cn": "为什么选择这家公司",
+    "example_en": "During our call with the utility, we used \"why this company\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「为什么选择这家公司（why this company）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "why this role",
+    "phonetic": "",
+    "meaning_cn": "为什么选择这个岗位",
+    "example_en": "Please note \"why this role\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「为什么选择这个岗位（why this role）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "career goal",
+    "phonetic": "",
+    "meaning_cn": "职业目标",
+    "example_en": "Our regional manager highlighted \"career goal\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「职业目标（career goal）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "five-year plan",
+    "phonetic": "",
+    "meaning_cn": "五年规划",
+    "example_en": "In the meeting minutes, \"five-year plan\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「五年规划（five-year plan）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "strengths and weaknesses",
+    "phonetic": "",
+    "meaning_cn": "优缺点",
+    "example_en": "During our call with the utility, we used \"strengths and weaknesses\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「优缺点（strengths and weaknesses）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "biggest achievement",
+    "phonetic": "",
+    "meaning_cn": "最大成就",
+    "example_en": "Please note \"biggest achievement\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「最大成就（biggest achievement）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "challenge you overcame",
+    "phonetic": "",
+    "meaning_cn": "克服的挑战",
+    "example_en": "Our regional manager highlighted \"challenge you overcame\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「克服的挑战（challenge you overcame）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "conflict resolution example",
+    "phonetic": "",
+    "meaning_cn": "冲突解决案例",
+    "example_en": "In the meeting minutes, \"conflict resolution example\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「冲突解决案例（conflict resolution example）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "teamwork example",
+    "phonetic": "",
+    "meaning_cn": "团队合作案例",
+    "example_en": "During our call with the utility, we used \"teamwork example\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「团队合作案例（teamwork example）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "leadership example",
+    "phonetic": "",
+    "meaning_cn": "领导力案例",
+    "example_en": "Please note \"leadership example\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「领导力案例（leadership example）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "pressure handling",
+    "phonetic": "",
+    "meaning_cn": "压力应对",
+    "example_en": "Our regional manager highlighted \"pressure handling\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「压力应对（pressure handling）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "time management",
+    "phonetic": "",
+    "meaning_cn": "时间管理",
+    "example_en": "In the meeting minutes, \"time management\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「时间管理（time management）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "self-motivated",
+    "phonetic": "",
+    "meaning_cn": "自驱力",
+    "example_en": "During our call with the utility, we used \"self-motivated\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「自驱力（self-motivated）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "proactive attitude",
+    "phonetic": "",
+    "meaning_cn": "主动态度",
+    "example_en": "Please note \"proactive attitude\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「主动态度（proactive attitude）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "detail-oriented",
+    "phonetic": "",
+    "meaning_cn": "注重细节",
+    "example_en": "Our regional manager highlighted \"detail-oriented\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「注重细节（detail-oriented）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "analytical thinking",
+    "phonetic": "",
+    "meaning_cn": "分析思维",
+    "example_en": "In the meeting minutes, \"analytical thinking\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「分析思维（analytical thinking）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "problem-solving skill",
+    "phonetic": "",
+    "meaning_cn": "解决问题能力",
+    "example_en": "During our call with the utility, we used \"problem-solving skill\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「解决问题能力（problem-solving skill）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "communication skill",
+    "phonetic": "",
+    "meaning_cn": "沟通能力",
+    "example_en": "Please note \"communication skill\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「沟通能力（communication skill）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "cross-cultural communication",
+    "phonetic": "",
+    "meaning_cn": "跨文化沟通",
+    "example_en": "Our regional manager highlighted \"cross-cultural communication\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「跨文化沟通（cross-cultural communication）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "language proficiency",
+    "phonetic": "",
+    "meaning_cn": "语言能力",
+    "example_en": "In the meeting minutes, \"language proficiency\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「语言能力（language proficiency）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "business English fluency",
+    "phonetic": "",
+    "meaning_cn": "商务英语流利度",
+    "example_en": "During our call with the utility, we used \"business English fluency\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「商务英语流利度（business English fluency）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "presentation skill",
+    "phonetic": "",
+    "meaning_cn": "演讲能力",
+    "example_en": "Please note \"presentation skill\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「演讲能力（presentation skill）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "negotiation experience",
+    "phonetic": "",
+    "meaning_cn": "谈判经验",
+    "example_en": "Our regional manager highlighted \"negotiation experience\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「谈判经验（negotiation experience）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "overseas experience",
+    "phonetic": "",
+    "meaning_cn": "海外经验",
+    "example_en": "In the meeting minutes, \"overseas experience\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「海外经验（overseas experience）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "expatriate assignment",
+    "phonetic": "",
+    "meaning_cn": "外派经历",
+    "example_en": "During our call with the utility, we used \"expatriate assignment\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「外派经历（expatriate assignment）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "willingness to travel",
+    "phonetic": "",
+    "meaning_cn": "出差意愿",
+    "example_en": "Please note \"willingness to travel\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「出差意愿（willingness to travel）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "relocation willingness",
+    "phonetic": "",
+    "meaning_cn": "Relocation 意愿",
+    "example_en": "Our regional manager highlighted \"relocation willingness\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「Relocation 意愿（relocation willingness）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "salary expectation",
+    "phonetic": "",
+    "meaning_cn": "薪资期望",
+    "example_en": "In the meeting minutes, \"salary expectation\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「薪资期望（salary expectation）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "compensation package",
+    "phonetic": "",
+    "meaning_cn": "薪酬包",
+    "example_en": "During our call with the utility, we used \"compensation package\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「薪酬包（compensation package）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "notice period current job",
+    "phonetic": "",
+    "meaning_cn": "现职通知期",
+    "example_en": "Please note \"notice period current job\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「现职通知期（notice period current job）」相关表达。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "availability to start",
+    "phonetic": "",
+    "meaning_cn": "可到岗时间",
+    "example_en": "Our regional manager highlighted \"availability to start\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「可到岗时间（availability to start）」。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "reference check",
+    "phonetic": "",
+    "meaning_cn": "背景调查",
+    "example_en": "In the meeting minutes, \"reference check\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「背景调查（reference check）」列为销售团队的关键行动项。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "do you have any questions",
+    "phonetic": "",
+    "meaning_cn": "你有什么问题",
+    "example_en": "During our call with the utility, we used \"do you have any questions\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「你有什么问题（do you have any questions）」来对齐下一步安排。",
+    "tags": [
+      "interview"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "good morning everyone",
+    "phonetic": "",
+    "meaning_cn": "各位早上好",
+    "example_en": "Please note \"good morning everyone\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「各位早上好（good morning everyone）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "thank you for having me",
+    "phonetic": "",
+    "meaning_cn": "感谢邀请",
+    "example_en": "Our regional manager highlighted \"thank you for having me\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「感谢邀请（thank you for having me）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "pleasure to meet you",
+    "phonetic": "",
+    "meaning_cn": "很高兴见到您",
+    "example_en": "In the meeting minutes, \"pleasure to meet you\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「很高兴见到您（pleasure to meet you）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "long time no see",
+    "phonetic": "",
+    "meaning_cn": "好久不见",
+    "example_en": "During our call with the utility, we used \"long time no see\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「好久不见（long time no see）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "how have you been",
+    "phonetic": "",
+    "meaning_cn": "近来好吗",
+    "example_en": "Please note \"how have you been\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「近来好吗（how have you been）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I represent",
+    "phonetic": "",
+    "meaning_cn": "我代表",
+    "example_en": "Our regional manager highlighted \"I represent\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「我代表（I represent）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "on behalf of our company",
+    "phonetic": "",
+    "meaning_cn": "代表我公司",
+    "example_en": "In the meeting minutes, \"on behalf of our company\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「代表我公司（on behalf of our company）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "let me introduce",
+    "phonetic": "",
+    "meaning_cn": "请允许我介绍",
+    "example_en": "During our call with the utility, we used \"let me introduce\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请允许我介绍（let me introduce）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "this is my colleague",
+    "phonetic": "",
+    "meaning_cn": "这是我的同事",
+    "example_en": "Please note \"this is my colleague\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「这是我的同事（this is my colleague）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "shall we begin",
+    "phonetic": "",
+    "meaning_cn": "我们开始吧",
+    "example_en": "Our regional manager highlighted \"shall we begin\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「我们开始吧（shall we begin）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "may I proceed",
+    "phonetic": "",
+    "meaning_cn": "我可以继续吗",
+    "example_en": "In the meeting minutes, \"may I proceed\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我可以继续吗（may I proceed）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "if I may",
+    "phonetic": "",
+    "meaning_cn": "请允许我",
+    "example_en": "During our call with the utility, we used \"if I may\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请允许我（if I may）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "with your permission",
+    "phonetic": "",
+    "meaning_cn": "经您允许",
+    "example_en": "Please note \"with your permission\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「经您允许（with your permission）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "could I ask",
+    "phonetic": "",
+    "meaning_cn": "请问",
+    "example_en": "Our regional manager highlighted \"could I ask\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「请问（could I ask）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "may I clarify",
+    "phonetic": "",
+    "meaning_cn": "我可以澄清吗",
+    "example_en": "In the meeting minutes, \"may I clarify\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我可以澄清吗（may I clarify）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "just to confirm",
+    "phonetic": "",
+    "meaning_cn": "确认一下",
+    "example_en": "During our call with the utility, we used \"just to confirm\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「确认一下（just to confirm）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "if I understand correctly",
+    "phonetic": "",
+    "meaning_cn": "如果我理解正确",
+    "example_en": "Please note \"if I understand correctly\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「如果我理解正确（if I understand correctly）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "correct me if I am wrong",
+    "phonetic": "",
+    "meaning_cn": "如有不对请纠正",
+    "example_en": "Our regional manager highlighted \"correct me if I am wrong\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「如有不对请纠正（correct me if I am wrong）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "that is a good question",
+    "phonetic": "",
+    "meaning_cn": "这是个好问题",
+    "example_en": "In the meeting minutes, \"that is a good question\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「这是个好问题（that is a good question）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I see your point",
+    "phonetic": "",
+    "meaning_cn": "我理解您的观点",
+    "example_en": "During our call with the utility, we used \"I see your point\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我理解您的观点（I see your point）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I take your point",
+    "phonetic": "",
+    "meaning_cn": "我接受您的观点",
+    "example_en": "Please note \"I take your point\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「我接受您的观点（I take your point）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "fair enough",
+    "phonetic": "",
+    "meaning_cn": "有道理",
+    "example_en": "Our regional manager highlighted \"fair enough\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「有道理（fair enough）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "that makes sense",
+    "phonetic": "",
+    "meaning_cn": "说得通",
+    "example_en": "In the meeting minutes, \"that makes sense\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「说得通（that makes sense）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I agree with you",
+    "phonetic": "",
+    "meaning_cn": "我同意您",
+    "example_en": "During our call with the utility, we used \"I agree with you\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我同意您（I agree with you）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I partially agree",
+    "phonetic": "",
+    "meaning_cn": "我部分同意",
+    "example_en": "Please note \"I partially agree\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「我部分同意（I partially agree）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I see it differently",
+    "phonetic": "",
+    "meaning_cn": "我有不同看法",
+    "example_en": "Our regional manager highlighted \"I see it differently\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「我有不同看法（I see it differently）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "from our perspective",
+    "phonetic": "",
+    "meaning_cn": "从我们的角度",
+    "example_en": "In the meeting minutes, \"from our perspective\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「从我们的角度（from our perspective）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "from the customer side",
+    "phonetic": "",
+    "meaning_cn": "从客户角度",
+    "example_en": "During our call with the utility, we used \"from the customer side\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「从客户角度（from the customer side）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "in our experience",
+    "phonetic": "",
+    "meaning_cn": "根据我们的经验",
+    "example_en": "Please note \"in our experience\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「根据我们的经验（in our experience）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "based on our track record",
+    "phonetic": "",
+    "meaning_cn": "基于我们的业绩",
+    "example_en": "Our regional manager highlighted \"based on our track record\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「基于我们的业绩（based on our track record）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "let me explain",
+    "phonetic": "",
+    "meaning_cn": "让我解释一下",
+    "example_en": "In the meeting minutes, \"let me explain\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「让我解释一下（let me explain）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "allow me to elaborate",
+    "phonetic": "",
+    "meaning_cn": "请允许我详述",
+    "example_en": "During our call with the utility, we used \"allow me to elaborate\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请允许我详述（allow me to elaborate）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "to put it simply",
+    "phonetic": "",
+    "meaning_cn": "简单来说",
+    "example_en": "Please note \"to put it simply\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「简单来说（to put it simply）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "in other words",
+    "phonetic": "",
+    "meaning_cn": "换句话说",
+    "example_en": "Our regional manager highlighted \"in other words\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「换句话说（in other words）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "the bottom line is",
+    "phonetic": "",
+    "meaning_cn": "归根结底",
+    "example_en": "In the meeting minutes, \"the bottom line is\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「归根结底（the bottom line is）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "the key point is",
+    "phonetic": "",
+    "meaning_cn": "关键是",
+    "example_en": "During our call with the utility, we used \"the key point is\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「关键是（the key point is）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what I mean is",
+    "phonetic": "",
+    "meaning_cn": "我的意思是",
+    "example_en": "Please note \"what I mean is\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「我的意思是（what I mean is）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what we propose is",
+    "phonetic": "",
+    "meaning_cn": "我们的建议是",
+    "example_en": "Our regional manager highlighted \"what we propose is\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「我们的建议是（what we propose is）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "our recommendation is",
+    "phonetic": "",
+    "meaning_cn": "我们建议",
+    "example_en": "In the meeting minutes, \"our recommendation is\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我们建议（our recommendation is）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we would suggest",
+    "phonetic": "",
+    "meaning_cn": "我们建议",
+    "example_en": "During our call with the utility, we used \"we would suggest\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我们建议（we would suggest）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we strongly recommend",
+    "phonetic": "",
+    "meaning_cn": "我们强烈推荐",
+    "example_en": "Please note \"we strongly recommend\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「我们强烈推荐（we strongly recommend）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "it would be advisable to",
+    "phonetic": "",
+    "meaning_cn": "建议",
+    "example_en": "Our regional manager highlighted \"it would be advisable to\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「建议（it would be advisable to）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we need to consider",
+    "phonetic": "",
+    "meaning_cn": "我们需要考虑",
+    "example_en": "In the meeting minutes, \"we need to consider\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我们需要考虑（we need to consider）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "have you considered",
+    "phonetic": "",
+    "meaning_cn": "您是否考虑过",
+    "example_en": "During our call with the utility, we used \"have you considered\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「您是否考虑过（have you considered）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what are your requirements",
+    "phonetic": "",
+    "meaning_cn": "您的要求是什么",
+    "example_en": "Please note \"what are your requirements\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「您的要求是什么（what are your requirements）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what is your timeline",
+    "phonetic": "",
+    "meaning_cn": "您的时间表是",
+    "example_en": "Our regional manager highlighted \"what is your timeline\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「您的时间表是（what is your timeline）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what is your budget range",
+    "phonetic": "",
+    "meaning_cn": "您的预算范围",
+    "example_en": "In the meeting minutes, \"what is your budget range\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「您的预算范围（what is your budget range）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "who is the decision maker",
+    "phonetic": "",
+    "meaning_cn": "决策人是谁",
+    "example_en": "During our call with the utility, we used \"who is the decision maker\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「决策人是谁（who is the decision maker）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "who else is involved",
+    "phonetic": "",
+    "meaning_cn": "还有谁参与",
+    "example_en": "Please note \"who else is involved\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「还有谁参与（who else is involved）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "what are the next steps",
+    "phonetic": "",
+    "meaning_cn": "下一步是什么",
+    "example_en": "Our regional manager highlighted \"what are the next steps\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「下一步是什么（what are the next steps）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "how would you like to proceed",
+    "phonetic": "",
+    "meaning_cn": "您希望如何推进",
+    "example_en": "In the meeting minutes, \"how would you like to proceed\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「您希望如何推进（how would you like to proceed）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "shall we schedule a meeting",
+    "phonetic": "",
+    "meaning_cn": "我们安排个会议吧",
+    "example_en": "During our call with the utility, we used \"shall we schedule a meeting\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我们安排个会议吧（shall we schedule a meeting）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "are you available next week",
+    "phonetic": "",
+    "meaning_cn": "您下周有空吗",
+    "example_en": "Please note \"are you available next week\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「您下周有空吗（are you available next week）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "does Tuesday work for you",
+    "phonetic": "",
+    "meaning_cn": "周二可以吗",
+    "example_en": "Our regional manager highlighted \"does Tuesday work for you\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「周二可以吗（does Tuesday work for you）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I will send a calendar invite",
+    "phonetic": "",
+    "meaning_cn": "我会发日历邀请",
+    "example_en": "In the meeting minutes, \"I will send a calendar invite\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我会发日历邀请（I will send a calendar invite）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "please block your calendar",
+    "phonetic": "",
+    "meaning_cn": "请预留时间",
+    "example_en": "During our call with the utility, we used \"please block your calendar\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「请预留时间（please block your calendar）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "looking forward to our meeting",
+    "phonetic": "",
+    "meaning_cn": "期待会面",
+    "example_en": "Please note \"looking forward to our meeting\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「期待会面（looking forward to our meeting）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "thank you for your time today",
+    "phonetic": "",
+    "meaning_cn": "感谢您今天的时间",
+    "example_en": "Our regional manager highlighted \"thank you for your time today\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「感谢您今天的时间（thank you for your time today）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "it was a productive discussion",
+    "phonetic": "",
+    "meaning_cn": "讨论很有成效",
+    "example_en": "In the meeting minutes, \"it was a productive discussion\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「讨论很有成效（it was a productive discussion）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we will follow up shortly",
+    "phonetic": "",
+    "meaning_cn": "我们会尽快跟进",
+    "example_en": "During our call with the utility, we used \"we will follow up shortly\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我们会尽快跟进（we will follow up shortly）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "I will get back to you by Friday",
+    "phonetic": "",
+    "meaning_cn": "周五前回复您",
+    "example_en": "Please note \"I will get back to you by Friday\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「周五前回复您（I will get back to you by Friday）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "please do not hesitate",
+    "phonetic": "",
+    "meaning_cn": "请随时",
+    "example_en": "Our regional manager highlighted \"please do not hesitate\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「请随时（please do not hesitate）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we appreciate your business",
+    "phonetic": "",
+    "meaning_cn": "感谢您的业务",
+    "example_en": "In the meeting minutes, \"we appreciate your business\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「感谢您的业务（we appreciate your business）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we value our partnership",
+    "phonetic": "",
+    "meaning_cn": "我们重视合作",
+    "example_en": "During our call with the utility, we used \"we value our partnership\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我们重视合作（we value our partnership）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "customer first",
+    "phonetic": "",
+    "meaning_cn": "客户第一",
+    "example_en": "Please note \"customer first\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「客户第一（customer first）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "your satisfaction is our priority",
+    "phonetic": "",
+    "meaning_cn": "您的满意是我们的首要",
+    "example_en": "Our regional manager highlighted \"your satisfaction is our priority\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「您的满意是我们的首要（your satisfaction is our priority）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we are committed to",
+    "phonetic": "",
+    "meaning_cn": "我们致力于",
+    "example_en": "In the meeting minutes, \"we are committed to\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「我们致力于（we are committed to）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "we stand behind our products",
+    "phonetic": "",
+    "meaning_cn": "我们对产品负责",
+    "example_en": "During our call with the utility, we used \"we stand behind our products\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「我们对产品负责（we stand behind our products）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "quality is our hallmark",
+    "phonetic": "",
+    "meaning_cn": "质量是我们的标志",
+    "example_en": "Please note \"quality is our hallmark\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「质量是我们的标志（quality is our hallmark）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "safety is paramount",
+    "phonetic": "",
+    "meaning_cn": "安全至上",
+    "example_en": "Our regional manager highlighted \"safety is paramount\" in the customer development plan.",
+    "example_cn": "区域经理在客户开发计划中强调了「安全至上（safety is paramount）」。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "environmental responsibility",
+    "phonetic": "",
+    "meaning_cn": "环境责任",
+    "example_en": "In the meeting minutes, \"environmental responsibility\" was listed as a key action for the sales team.",
+    "example_cn": "会议纪要中将「环境责任（environmental responsibility）」列为销售团队的关键行动项。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "innovation drives us",
+    "phonetic": "",
+    "meaning_cn": "创新驱动我们",
+    "example_en": "During our call with the utility, we used \"innovation drives us\" to align on next steps.",
+    "example_cn": "与电力公司通话时，我们用「创新驱动我们（innovation drives us）」来对齐下一步安排。",
+    "tags": [
+      "dialogue"
+    ]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "global presence local service",
+    "phonetic": "",
+    "meaning_cn": "全球布局本地服务",
+    "example_en": "Please note \"global presence local service\" when preparing your visit to the substation project.",
+    "example_cn": "拜访变电站项目前，请注意「全球布局本地服务（global presence local service）」相关表达。",
+    "tags": [
+      "dialogue"
+    ]
+  }
+]

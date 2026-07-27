@@ -1,0 +1,38 @@
+[
+  {
+    "week": 9,
+    "pack": "power_basics",
+    "term": "grid code compliance",
+    "phonetic": "",
+    "meaning_cn": "电网规程合规",
+    "example_en": "Our proposal explains how \"grid code compliance\" affects equipment selection for desert climates.",
+    "example_cn": "我方方案说明了「电网规程合规（grid code compliance）」如何影响沙漠环境下的设备选型。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "power_basics",
+    "term": "utility standard compliance",
+    "phonetic": "",
+    "meaning_cn": "电力公司标准合规",
+    "example_en": "\"utility standard compliance\" is a core parameter in the single-line diagram review with the end user.",
+    "example_cn": "「电力公司标准合规（utility standard compliance）」是与最终用户评审单线图时的核心参数。",
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "power_basics",
+    "term": "national standard compliance",
+    "phonetic": "",
+    "meaning_cn": "国家标准合规",
+    "example_en": "The grid study referenced \"national standard compliance\" when defining the substation voltage class.",
+    "example_cn": "电网研究在确定变电站电压等级时引用了「国家标准合规（national standard compliance）」。",
+    "tags": [
+      "compliance"
+    ]
+  }
+]

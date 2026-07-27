@@ -1,0 +1,110 @@
+[
+  {
+    "week": 1,
+    "title": "A First Call with an Overseas Utility",
+    "title_cn": "与海外电力公司的首次沟通",
+    "summary": "用询盘、报价、变电站与 GIS 等基础词串起一次完整销售开场。",
+    "focus_terms": ["inquiry", "quotation", "utility", "substation", "GIS", "lead time", "follow up", "circuit breaker", "commissioning", "warranty"],
+    "content_en": "Last Monday I received an inquiry from a national utility about a new 132 kV substation. The end user needs compact GIS because the site is limited, and they also asked about circuit breakers and spare parts. I sent a first quotation with unit price, payment terms, and a standard lead time of 18 to 22 weeks after drawing approval.\n\nDuring the call, I clarified the rated voltage and confirmed that our proposal covers engineering, manufacturing, and commissioning support. The EPC contractor will join the next meeting. I promised to follow up with the datasheet and a reference project from a similar installation.\n\nFor overseas sales, clear communication matters as much as the product. I kept the agenda short: scope of supply, delivery date, warranty, and after-sales. If the tender moves forward, we will schedule a site visit and prepare a stronger technical proposal.",
+    "content_cn": "上周一，我收到一家国家电力公司关于新建 132 千伏变电站的询盘。最终用户因场地受限需要紧凑型 GIS，并询问了断路器与备件。我发出了首份报价，包含单价、付款条件，以及图纸批准后 18 至 22 周的标准交期。\n\n通话中，我澄清了额定电压，并确认方案涵盖工程设计、制造与调试支持。EPC 总包商将参加下次会议。我承诺跟进发送数据表和类似安装的参考业绩。\n\n对海外销售而言，清晰沟通与产品同样重要。我把议程压缩为：供货范围、交货日期、质保与售后。若招标推进，我们将安排现场拜访并准备更有力的技术方案。"
+  },
+  {
+    "week": 2,
+    "title": "Qualifying a Lead Before the Site Visit",
+    "title_cn": "现场拜访前如何筛选线索",
+    "summary": "把拓客、拜访与电网基础场景连成一篇客户开发短文。",
+    "focus_terms": ["qualify a lead", "site visit", "discovery call", "decision maker", "power grid", "fault current", "protection scheme", "champion", "agenda", "grid connection"],
+    "content_en": "Before we book a site visit, we always try to qualify a lead. A short discovery call helps us find the decision maker, the project timeline, and whether the buying committee already has a preferred supplier. If there is an internal champion, we ask that person to share the single-line diagram and the latest load forecast.\n\nOn this project, the utility is expanding a transmission corridor and needs a reliable grid connection for a new industrial park. Peak demand is rising, and the short-circuit level on the busbar requires careful insulation coordination. We also discussed the protection scheme, interlocking, and whether outdoor switchyard space is enough.\n\nI sent an agenda with three talking points: system voltage, n-1 criterion, and land constraints. Building rapport early makes the later technical review easier. After the visit, we will circle back with a clear value proposition and the next action items.",
+    "content_cn": "在预约现场拜访前，我们总会先筛选线索。一次简短的需求挖掘通话，有助于找到决策人、项目时间表，以及采购委员会是否已有倾向供应商。若有内部推动者，我们会请对方分享单线图与最新负荷预测。\n\n本项目中，电力公司正在扩建输电通道，需要为新工业园区提供可靠并网。峰值需求上升，母线短路水平要求做好绝缘配合。我们也讨论了保护方案、联锁，以及户外开关站用地是否足够。\n\n我发出的议程只有三个要点：系统电压、N-1 准则与用地限制。尽早建立融洽关系，会让后续技术评审更容易。拜访后，我们将带着清晰的价值主张与待办事项再沟通。"
+  },
+  {
+    "week": 3,
+    "title": "How a Clean Follow-up Email Wins Time",
+    "title_cn": "一封干净的跟进邮件如何争取时间",
+    "summary": "练习询盘回复、报价要素与邮件跟进表达。",
+    "focus_terms": ["follow up", "RFQ", "quotation", "validity", "Incoterms", "as discussed", "for your reference", "payment terms", "discount", "lead time"],
+    "content_en": "After we received the RFQ, I replied within one business day. The email started with “as discussed” and attached our quotation for your reference. I highlighted three commercial points: quote validity of 60 days, payment terms of 30% deposit and 70% against shipping documents, and CIF versus FOB Incoterms.\n\nThe customer asked for a volume discount and a shorter lead time. I did not promise everything at once. Instead, I asked them to confirm the scope of supply and the approved drawings date. I also looped in our local distributor so after-sales questions would not get lost.\n\nA good follow-up is polite but specific. I wrote “please be advised” only when the tender deadline was close, and I offered two options rather than one hard number. Clear emails protect margin and keep the pipeline moving.",
+    "content_cn": "收到询价请求后，我在一个工作日内回复。邮件以“如先前讨论”开头，并附上报价供对方参考。我突出了三个商务点：60 天报价有效期、预付 30% 与凭装运单据支付 70% 的付款条件，以及 CIF 与 FOB 贸易术语对比。\n\n客户要求批量折扣和更短交期。我没有一次答应全部条件，而是请对方确认供货范围与图纸批准日期。我也把本地经销商拉进抄送，避免售后问题丢失。\n\n好的跟进既礼貌又具体。只有在招标截止临近时，我才使用“敬请知悉”，并给出两个方案而非一个硬数字。清晰的邮件既能保护利润率，也能推动商机向前。"
+  },
+  {
+    "week": 4,
+    "title": "Explaining GIS Ratings in Plain English",
+    "title_cn": "用明白的英语讲清 GIS 额定参数",
+    "summary": "把产品与参数词放进一次技术介绍场景。",
+    "focus_terms": ["GIS", "rated voltage", "rated current", "breaking capacity", "SF6", "compact footprint", "partial discharge", "bushing", "operating mechanism", "IP rating"],
+    "content_en": "When I present GIS to a new engineer, I start with the ratings, not the brochure. First comes rated voltage and rated current, then breaking capacity against the system short-circuit level. I explain why SF6 or an SF6-free design matters for insulation and arc-quenching, and how a compact footprint solves land limits in city substations.\n\nNext I walk through the bay layout: circuit breaker, disconnector, earthing switch, CT/VT, and surge arrester. Customers often ask about the operating mechanism, gas density monitor, bushing type, and IP rating of the control cabinet. Factory tests include partial discharge measurement and mechanical endurance checks.\n\nIf the site is coastal, we also talk about corrosion protection and coating. Technical clarity builds trust. A buyer who understands the datasheet is more ready to compare AIS and GIS on reliability, maintenance, and service life.",
+    "content_cn": "向新工程师介绍 GIS 时，我从额定参数讲起，而不是先念宣传册。先说额定电压与额定电流，再对照系统短路水平讲开断能力。我会说明 SF6 或无 SF6 方案对绝缘与灭弧的意义，以及紧凑占地如何解决城区变电站用地限制。\n\n接着介绍间隔布置：断路器、隔离开关、接地开关、CT/VT 与避雷器。客户常问操动机构、气体密度监控、套管型式和控制柜防护等级。工厂试验包括局部放电测量与机械寿命检查。\n\n若项目临海，我们还会谈防腐与涂层。技术讲清楚才能建立信任。读懂数据表的采购方，更愿意从可靠性、维护与寿命角度比较 AIS 与 GIS。"
+  },
+  {
+    "week": 5,
+    "title": "Turning a Pain Point into a Solution Story",
+    "title_cn": "把痛点变成方案故事",
+    "summary": "练习需求挖掘、卖点与产品价值表达。",
+    "focus_terms": ["pain point", "value proposition", "differentiator", "compact footprint", "low maintenance", "modular design", "feature", "benefit", "reference project", "case study"],
+    "content_en": "The customer’s main pain point was not price. It was a tight outage window and almost no free land for an outdoor switchyard. That changed our value proposition. Instead of listing every feature, I linked each benefit to the constraint: compact footprint, modular design for future bay extension, and low maintenance for a remote O&M team.\n\nOur differentiator was a proven reference project with similar system voltage and a short commissioning period. I shared a one-page case study showing how GIS reduced civil work and improved reliability. The champion inside the utility used that story in the internal review.\n\nSolution selling is simple when you listen first. Ask about budget, timeline, and decision criteria, then map product advantages to those answers. A strong story beats a long catalogue.",
+    "content_cn": "客户的主要痛点不是价格，而是停运窗口很紧，且几乎没有空地建户外开关站。这改变了我们的价值主张。与其罗列所有功能，不如把每个益处连到约束上：紧凑占地、便于未来扩建间隔的模块化设计，以及适合偏远运维团队的低维护。\n\n我们的差异化优势是电压等级相近、调试周期短的成熟参考业绩。我分享了一页案例，展示 GIS 如何减少土建并提升可靠性。电力公司内部推动者把这个故事用进了内部评审。\n\n先倾听，方案销售就会变简单。询问预算、时间表与决策标准，再把产品优势映射到这些答案上。有力的故事胜过冗长目录。"
+  },
+  {
+    "week": 6,
+    "title": "Reading a Bid Document Without Panic",
+    "title_cn": "冷静读懂招标文件",
+    "summary": "把招投标与技术符合性用语放进评标准备场景。",
+    "focus_terms": ["tender", "bid document", "technical specification", "compliance", "type test", "IEC", "evaluation", "deviation", "clarification", "award the contract"],
+    "content_en": "A thick bid document can look scary, but the method is steady. First mark the tender deadline, bid bond, and evaluation criteria. Then compare every clause in the technical specification with our datasheet. Where we are fully compliant with IEC requirements, we say so clearly. Where we need a deviation, we prepare a clarification question early.\n\nType test reports, certificates, and drawings must match the forms in the submission. Missing one annex can lose points even if the GIS design is strong. I keep a checklist for scope of supply, liquidated damages, and spare parts lists.\n\nOur goal is not only to submit a bid, but to help the committee award the contract with confidence. Clean compliance language and honest deviations protect both sides.",
+    "content_cn": "厚厚的招标文件看起来吓人，方法却可以很稳。先标出投标截止、投标保证金与评标标准，再把技术规范每条与数据表对照。完全符合 IEC 要求的地方要写清楚；需要偏差的地方，尽早准备澄清问题。\n\n型式试验报告、证书与图纸必须对应投标表格。即使 GIS 设计很强，少一个附件也可能丢分。我用清单核对供货范围、违约金与备件清单。\n\n目标不只是递交标书，更是让评标委员会有信心授标。干净的符合性表述与诚实的偏差说明对双方都是保护。"
+  },
+  {
+    "week": 7,
+    "title": "Handling Price and Lead-time Objections",
+    "title_cn": "应对价格与交期异议",
+    "summary": "用谈判与异议处理词完成一次商务拉锯。",
+    "focus_terms": ["too expensive", "discount", "concession", "lead time", "win-win", "margin", "counter offer", "negotiate", "warranty", "close the deal"],
+    "content_en": "“Your offer is too expensive.” I hear that sentence often. My first step is not a blind discount. I ask which line item worries them: unit price, freight, or spare parts. Sometimes a small concession on payment terms protects margin better than cutting the equipment price.\n\nLead time is another common objection. If the factory is full, I negotiate a staged delivery or an earlier drawing approval date. I also trade value: a longer warranty or training package in exchange for keeping the price firm. The aim is a win-win close, not a race to the bottom.\n\nWhen the counter offer arrives, I summarize what we can accept and what we cannot. Clear limits help close the deal without damaging trust.",
+    "content_cn": "“你们太贵了。”这句话我常听到。第一步不是盲目打折，而是问清楚对方担心的是单价、运费还是备件。有时在付款条件上小幅让步，比直接砍设备价更能保护利润率。\n\n交期是另一类常见异议。若工厂排产已满，我会协商分批交货或更早的图纸批准日期。也可以做价值交换：用更长质保或培训包换取价格坚守。目标是双赢成交，而不是一路降到底。\n\n收到还价后，我总结能接受与不能接受的部分。清晰边界有助于在不伤害信任的情况下促成成交。"
+  },
+  {
+    "week": 8,
+    "title": "From FAT to Commissioning on Site",
+    "title_cn": "从出厂验收到现场调试",
+    "summary": "串起项目交付、试验与售后关键词。",
+    "focus_terms": ["FAT", "SAT", "installation", "commissioning", "spare parts", "training", "shipment", "as-built", "O&M", "kick-off meeting"],
+    "content_en": "After the purchase order, we held a kick-off meeting and locked the manufacturing milestones. The customer witnessed FAT at the factory, including routine tests and a partial discharge check. One week later, shipment left under export packing suitable for ocean transport.\n\nOn site, our supervisor guided local installation teams, then supported commissioning and SAT. We provided training for the O&M staff and a recommended spare parts list for two years. As-built drawings were promised within thirty days after energization.\n\nProject delivery is where sales promises become real. A smooth FAT-to-commissioning path is often the reason a utility invites us to the next tender.",
+    "content_cn": "采购订单下达后，我们召开启动会并锁定制造里程碑。客户在工厂见证了出厂验收，包括例行试验与局部放电检查。一周后，货物以适合海运的出口包装发运。\n\n现场由我方督导指导当地安装团队，并支持调试与现场验收。我们为运维人员提供培训，并推荐两年备件清单。竣工图承诺在送电后三十天内提交。\n\n项目交付是销售承诺落地的地方。顺畅的出厂验收到调试路径，往往是电力公司邀请我们参与下一标的原因。"
+  },
+  {
+    "week": 9,
+    "title": "Payment Security and Contract Basics",
+    "title_cn": "付款安全与合同基础",
+    "summary": "把合同、支付与合规词放进签约前沟通。",
+    "focus_terms": ["L/C", "T/T", "contract", "penalty", "compliance", "milestone", "deposit", "balance", "liquidated damages", "NDA"],
+    "content_en": "Before we sign, both sides review the contract, NDA, and compliance statements. Payment security is critical for overseas projects. Many buyers open an irrevocable L/C at sight; for spare parts we may accept T/T. The deposit starts production, and the balance is linked to milestones such as FAT and shipment.\n\nWe also discuss penalty clauses and liquidated damages for delay. Caps must be reasonable, and force majeure language should be clear. If local regulations require special certificates, we confirm them early to avoid customs or site rejection later.\n\nGood contract talk is not unfriendly. It is risk management. Salespeople who understand payment tools protect cash flow and customer trust at the same time.",
+    "content_cn": "签约前，双方审阅合同、保密协议与合规声明。海外项目中，付款安全至关重要。许多买方开立不可撤销即期信用证；备件订单我们也可接受电汇。定金启动生产，尾款与出厂验收、发运等里程碑挂钩。\n\n我们也会讨论罚则与延迟违约金。上限须合理，不可抗力条款应写清楚。若当地法规要求特殊证书，尽早确认，以免日后清关或现场拒收。\n\n谈合同并非不友好，而是风险管理。懂支付工具的销售，能同时保护现金流与客户信任。"
+  },
+  {
+    "week": 10,
+    "title": "Getting Equipment Across the Border",
+    "title_cn": "把设备顺利运出国门",
+    "summary": "练习物流、贸易术语与清关相关表达。",
+    "focus_terms": ["shipment", "packing", "CIF", "FOB", "customs", "HS code", "freight", "delivery note", "port of discharge", "insurance"],
+    "content_en": "Logistics can delay a perfect technical bid. We confirm packing standards, shipping marks, and whether the price is FOB or CIF. Under CIF, we arrange ocean freight and marine insurance to the port of discharge. Under FOB, the buyer controls the vessel and often the forwarder.\n\nCustoms documents must match the commercial invoice, packing list, and HS code. A wrong description of GIS bays can stop clearance for days. I send the delivery note and tracking update as soon as the container leaves the yard, and I keep the EPC informed about arrival windows.\n\nSales ownership does not end at ex-works. Until the cargo is safely cleared, the customer still sees us as responsible.",
+    "content_cn": "再漂亮的技术标，也可能被物流拖慢。我们确认包装标准、唛头，以及价格是 FOB 还是 CIF。CIF 下由我方安排至卸货港的海运与海上保险；FOB 下买方控制船期，也常控制货代。\n\n清关文件必须与商业发票、装箱单和海关编码一致。GIS 间隔描述错误，可能让清关卡住数日。集装箱离场后我立即发送交货单据与跟踪更新，并让 EPC 了解到达窗口。\n\n销售责任不止于工厂交货。货物安全清关前，客户仍会视我们为责任方。"
+  },
+  {
+    "week": 11,
+    "title": "A Three-Minute Product Introduction",
+    "title_cn": "三分钟产品介绍",
+    "summary": "面试与客户对话可用的高频成段表达。",
+    "focus_terms": ["self-introduction", "high voltage", "GIS", "utility", "reliability", "after-sales", "substation", "overseas", "portfolio", "customer visit"],
+    "content_en": "Let me give a short self-introduction. I am preparing for an overseas sales role in high voltage equipment. Our portfolio focuses on GIS and related primary products for utility substations. In a typical customer visit, I explain how compact design improves land use, why reliability matters for the power grid, and how after-sales teams support installation and training.\n\nInterviewers often ask why Sieyuan and why this industry. My answer is practical: power infrastructure is long-cycle, technical, and relationship-driven. English is the working language with EPC contractors and international utilities, so vocabulary is not optional—it is part of the job.\n\nIf I have three minutes, I do not list every model. I tell one project story, one customer pain point, and one measurable benefit.",
+    "content_cn": "请允许我做一个简短自我介绍。我正在准备高压设备海外销售岗位。我们的产品组合聚焦 GIS 及面向电力公司变电站的相关一次设备。典型客户拜访中，我会说明紧凑设计如何改善用地，为何可靠性对电网重要，以及售后如何支持安装与培训。\n\n面试官常问为什么选择思源、为什么做这个行业。我的回答很务实：电力基础设施周期长、技术性强、重关系。与 EPC 和国际电力公司沟通时英语是工作语言，因此词汇量不是加分项，而是岗位本身的一部分。\n\n若只有三分钟，我不会报型号清单，而是讲一个项目故事、一个客户痛点和一个可量化收益。"
+  },
+  {
+    "week": 12,
+    "title": "Closing the Quarter with a Clear Pipeline",
+    "title_cn": "用清晰的商机池收官本季度",
+    "summary": "综合商务与项目进阶表达，做冲刺复盘。",
+    "focus_terms": ["pipeline", "forecast", "account", "milestone", "follow up", "risk", "commitment", "handover", "win rate", "next step"],
+    "content_en": "In the final week of the plan, I review the pipeline like a project manager. Which strategic account will move this month? Which tender is only a forecast, and which has a real commitment? I mark risks early: drawing approval delay, L/C opening time, or installation interface gaps.\n\nEvery active opportunity needs a next step and an owner. After we close, handover to the project team must be clean—scope, milestones, and customer expectations in one file. Win rate improves when follow-up is disciplined and language is precise.\n\nThree months of vocabulary work should now show up in real sentences: emails, calls, and meeting minutes. The goal was never memorizing lists alone. It was speaking the language of overseas power sales with confidence.",
+    "content_cn": "计划最后一周，我像项目经理一样复盘商机池。哪个战略客户本月会推进？哪个标还只是预测，哪个已有真实承诺？我提前提示风险：图纸批准延误、信用证开立时间或安装接口缺口。\n\n每个活跃机会都需要下一步与责任人。成交后向项目组交接必须干净——范围、里程碑与客户期望放在一份文件里。跟进有纪律、表达精准，赢单率才会提高。\n\n三个月的词汇学习，此时应体现在真实句子里：邮件、电话与会议纪要。目标从来不只是背清单，而是有信心说出海外电力销售的工作语言。"
+  }
+]

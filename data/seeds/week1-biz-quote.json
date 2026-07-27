@@ -1,0 +1,362 @@
+[
+  {
+    "pack": "biz_quote",
+    "term": "quotation",
+    "phonetic": "/kwəʊˈteɪʃn/",
+    "meaning_cn": "报价单",
+    "example_en": "Please find attached our quotation for six bays of 145 kV GIS.",
+    "example_cn": "附件是我方六个间隔 145 千伏 GIS 的报价单。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "RFQ",
+    "phonetic": "",
+    "meaning_cn": "询价请求（Request for Quotation）",
+    "example_en": "We received an RFQ for circuit breakers and disconnectors.",
+    "example_cn": "我们收到了一份关于断路器与隔离开关的询价请求。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "tender",
+    "phonetic": "/ˈtendə/",
+    "meaning_cn": "招标；投标",
+    "example_en": "The tender deadline is 15 September, and late bids will not be accepted.",
+    "example_cn": "招标截止日期为 9 月 15 日，逾期标书不予接受。",
+    "tags": [
+      "tender"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "bid",
+    "phonetic": "/bɪd/",
+    "meaning_cn": "投标；出价",
+    "example_en": "Our bid is fully compliant with the IEC technical specification.",
+    "example_cn": "我方投标完全符合 IEC 技术规范。",
+    "tags": [
+      "tender"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "unit price",
+    "phonetic": "",
+    "meaning_cn": "单价",
+    "example_en": "The unit price includes standard packing but excludes ocean freight.",
+    "example_cn": "单价含标准包装，不含海运费。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "total value",
+    "phonetic": "",
+    "meaning_cn": "总价；合同总金额",
+    "example_en": "The total value of the package is shown on the commercial summary page.",
+    "example_cn": "该标段总价见商务汇总页。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "discount",
+    "phonetic": "/ˈdɪskaʊnt/",
+    "meaning_cn": "折扣",
+    "example_en": "For a framework order, we can offer a volume discount.",
+    "example_cn": "若为框架订单，我们可以提供批量折扣。",
+    "tags": [
+      "negotiate"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "margin",
+    "phonetic": "/ˈmɑːdʒɪn/",
+    "meaning_cn": "利润率；毛利",
+    "example_en": "Please protect our margin when negotiating with the EPC.",
+    "example_cn": "与 EPC 谈判时请注意保护我方利润率。",
+    "tags": [
+      "negotiate"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "lead time",
+    "phonetic": "",
+    "meaning_cn": "交货周期；交期",
+    "example_en": "The standard lead time is 18 to 22 weeks after drawing approval.",
+    "example_cn": "标准交期为图纸批准后 18 至 22 周。",
+    "tags": [
+      "delivery"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "delivery date",
+    "phonetic": "",
+    "meaning_cn": "交货日期",
+    "example_en": "The contractual delivery date is linked to the approved manufacturing schedule.",
+    "example_cn": "合同交货日期与经批准的生产计划挂钩。",
+    "tags": [
+      "delivery"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "validity",
+    "phonetic": "/vəˈlɪdəti/",
+    "meaning_cn": "有效期",
+    "example_en": "This quotation remains valid for 60 days from the issue date.",
+    "example_cn": "本报价自出具之日起 60 天内有效。",
+    "tags": [
+      "quote"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "payment terms",
+    "phonetic": "",
+    "meaning_cn": "付款条件",
+    "example_en": "Our payment terms are 30% advance and 70% against shipping documents.",
+    "example_cn": "我方付款条件为预付 30%，凭装运单据支付 70%。",
+    "tags": [
+      "payment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "deposit",
+    "phonetic": "/dɪˈpɒzɪt/",
+    "meaning_cn": "定金；预付款",
+    "example_en": "Production will start after we receive the deposit.",
+    "example_cn": "收到定金后开始排产。",
+    "tags": [
+      "payment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "balance",
+    "phonetic": "/ˈbæləns/",
+    "meaning_cn": "尾款；余额",
+    "example_en": "The balance is payable before shipment or under an L/C.",
+    "example_cn": "尾款在发运前支付，或通过信用证支付。",
+    "tags": [
+      "payment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "L/C",
+    "phonetic": "",
+    "meaning_cn": "信用证（Letter of Credit）",
+    "example_en": "Please open an irrevocable L/C at sight in our favor.",
+    "example_cn": "请开立以我方为受益人的不可撤销即期信用证。",
+    "tags": [
+      "payment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "T/T",
+    "phonetic": "",
+    "meaning_cn": "电汇（Telegraphic Transfer）",
+    "example_en": "For spare parts, we usually accept T/T in advance.",
+    "example_cn": "备件订单我们通常接受预付电汇。",
+    "tags": [
+      "payment"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "Incoterms",
+    "phonetic": "",
+    "meaning_cn": "国际贸易术语",
+    "example_en": "Please confirm whether the price is based on FOB or CIF Incoterms.",
+    "example_cn": "请确认价格依据 FOB 还是 CIF 贸易术语。",
+    "tags": [
+      "trade"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "FOB",
+    "phonetic": "",
+    "meaning_cn": "船上交货（Free On Board）",
+    "example_en": "Our offer is FOB Shanghai port, excluding destination customs clearance.",
+    "example_cn": "我方报价为上海港 FOB，不含目的地清关。",
+    "tags": [
+      "trade"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "CIF",
+    "phonetic": "",
+    "meaning_cn": "成本加保险费加运费",
+    "example_en": "Under CIF terms, we arrange ocean freight and marine insurance.",
+    "example_cn": "在 CIF 条件下，由我方安排海运与海上保险。",
+    "tags": [
+      "trade"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "DDP",
+    "phonetic": "",
+    "meaning_cn": "完税后交货",
+    "example_en": "DDP delivery may be possible if local import duties are clearly defined.",
+    "example_cn": "若当地进口关税规定明确，可考虑 DDP 交货。",
+    "tags": [
+      "trade"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "EXW",
+    "phonetic": "",
+    "meaning_cn": "工厂交货",
+    "example_en": "EXW factory means the buyer arranges pickup from our plant.",
+    "example_cn": "EXW 工厂交货意味着买方安排从我方工厂提货。",
+    "tags": [
+      "trade"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "warranty",
+    "phonetic": "/ˈwɒrənti/",
+    "meaning_cn": "质保；保修",
+    "example_en": "The standard warranty is 24 months from commissioning or 30 months from shipment.",
+    "example_cn": "标准质保为投运后 24 个月或发运后 30 个月。",
+    "tags": [
+      "aftersales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "after-sales",
+    "phonetic": "",
+    "meaning_cn": "售后服务",
+    "example_en": "Our after-sales team can provide on-site supervision during installation.",
+    "example_cn": "我方售后团队可在安装期间提供现场指导。",
+    "tags": [
+      "aftersales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "spare parts",
+    "phonetic": "",
+    "meaning_cn": "备件",
+    "example_en": "We recommend a two-year spare parts package for remote sites.",
+    "example_cn": "对于偏远站点，我们建议配套两年备件包。",
+    "tags": [
+      "aftersales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "penalty",
+    "phonetic": "/ˈpenəlti/",
+    "meaning_cn": "罚金；违约金",
+    "example_en": "Late delivery may trigger a contractual penalty per week of delay.",
+    "example_cn": "延迟交货可能触发按周计算的合同罚金。",
+    "tags": [
+      "contract"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "purchase order",
+    "phonetic": "",
+    "meaning_cn": "采购订单（PO）",
+    "example_en": "Please issue the purchase order so we can reserve production slots.",
+    "example_cn": "请下达采购订单，以便我们锁定排产档期。",
+    "tags": [
+      "order"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "MOQ",
+    "phonetic": "",
+    "meaning_cn": "最小起订量",
+    "example_en": "For customized CT/VT, the MOQ is usually one set per rating.",
+    "example_cn": "定制 CT/VT 通常每个规格最小起订量为一套。",
+    "tags": [
+      "order"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "concession",
+    "phonetic": "/kənˈseʃn/",
+    "meaning_cn": "让步",
+    "example_en": "We can make a small price concession if the scope remains unchanged.",
+    "example_cn": "若范围不变，我们可以做小幅价格让步。",
+    "tags": [
+      "negotiate"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "win-win",
+    "phonetic": "",
+    "meaning_cn": "双赢",
+    "example_en": "We aim for a win-win solution on price, lead time, and technical scope.",
+    "example_cn": "我们希望在价格、交期与技术范围上达成双赢方案。",
+    "tags": [
+      "negotiate"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_quote",
+    "term": "award the contract",
+    "phonetic": "",
+    "meaning_cn": "授标；授予合同",
+    "example_en": "The utility will award the contract after the technical evaluation.",
+    "example_cn": "电力公司将在技术评标后授标。",
+    "tags": [
+      "tender"
+    ],
+    "week": 1
+  }
+]

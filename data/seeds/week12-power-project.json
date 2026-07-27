@@ -1,0 +1,470 @@
+[
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "hub-and-spoke supply model",
+    "phonetic": "",
+    "meaning_cn": "中心辐射供应模式",
+    "example_en": "\"hub-and-spoke supply model\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「中心辐射供应模式（hub-and-spoke supply model）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "regional staging hub",
+    "phonetic": "",
+    "meaning_cn": "区域 staging 枢纽",
+    "example_en": "The FAT protocol includes a checklist item for \"regional staging hub\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「区域 staging 枢纽（regional staging hub）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "bonded staging area",
+    "phonetic": "",
+    "meaning_cn": "保税 staging 区",
+    "example_en": "After SAT, the utility requested documentation related to \"bonded staging area\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「保税 staging 区（bonded staging area）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "project finance structure",
+    "phonetic": "",
+    "meaning_cn": "项目融资结构",
+    "example_en": "The project manager updated the client on \"project finance structure\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「项目融资结构（project finance structure）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "limited recourse financing",
+    "phonetic": "",
+    "meaning_cn": "有限追索融资",
+    "example_en": "\"limited recourse financing\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「有限追索融资（limited recourse financing）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "non-recourse project finance",
+    "phonetic": "",
+    "meaning_cn": "无追索项目融资",
+    "example_en": "The FAT protocol includes a checklist item for \"non-recourse project finance\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「无追索项目融资（non-recourse project finance）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "sovereign guarantee",
+    "phonetic": "",
+    "meaning_cn": "主权担保",
+    "example_en": "After SAT, the utility requested documentation related to \"sovereign guarantee\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「主权担保（sovereign guarantee）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "partial risk guarantee",
+    "phonetic": "",
+    "meaning_cn": "部分风险担保",
+    "example_en": "The project manager updated the client on \"partial risk guarantee\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「部分风险担保（partial risk guarantee）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "PRG",
+    "phonetic": "",
+    "meaning_cn": "部分风险担保",
+    "example_en": "\"PRG\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「部分风险担保（PRG）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "multilateral development bank",
+    "phonetic": "",
+    "meaning_cn": "多边开发银行",
+    "example_en": "The FAT protocol includes a checklist item for \"multilateral development bank\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「多边开发银行（multilateral development bank）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "MDB financing",
+    "phonetic": "",
+    "meaning_cn": "多边开发银行融资",
+    "example_en": "After SAT, the utility requested documentation related to \"MDB financing\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「多边开发银行融资（MDB financing）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "World Bank procurement",
+    "phonetic": "",
+    "meaning_cn": "世界银行采购",
+    "example_en": "The project manager updated the client on \"World Bank procurement\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「世界银行采购（World Bank procurement）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "ADB procurement guidelines",
+    "phonetic": "",
+    "meaning_cn": "亚行采购指南",
+    "example_en": "\"ADB procurement guidelines\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「亚行采购指南（ADB procurement guidelines）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "AfDB procurement rules",
+    "phonetic": "",
+    "meaning_cn": "非开行采购规则",
+    "example_en": "The FAT protocol includes a checklist item for \"AfDB procurement rules\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「非开行采购规则（AfDB procurement rules）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "IsDB procurement",
+    "phonetic": "",
+    "meaning_cn": "伊斯兰开发银行采购",
+    "example_en": "After SAT, the utility requested documentation related to \"IsDB procurement\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「伊斯兰开发银行采购（IsDB procurement）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "EIB financing",
+    "phonetic": "",
+    "meaning_cn": "欧洲投资银行融资",
+    "example_en": "The project manager updated the client on \"EIB financing\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「欧洲投资银行融资（EIB financing）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "export credit supported deal",
+    "phonetic": "",
+    "meaning_cn": "出口信贷支持交易",
+    "example_en": "\"export credit supported deal\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「出口信贷支持交易（export credit supported deal）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "Untied loan",
+    "phonetic": "",
+    "meaning_cn": "不绑贷",
+    "example_en": "The FAT protocol includes a checklist item for \"Untied loan\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「不绑贷（Untied loan）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "tied aid package",
+    "phonetic": "",
+    "meaning_cn": "绑援方案",
+    "example_en": "After SAT, the utility requested documentation related to \"tied aid package\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「绑援方案（tied aid package）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "mixed credit scheme",
+    "phonetic": "",
+    "meaning_cn": "混合信贷方案",
+    "example_en": "The project manager updated the client on \"mixed credit scheme\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「混合信贷方案（mixed credit scheme）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "concessional loan",
+    "phonetic": "",
+    "meaning_cn": "优惠贷款",
+    "example_en": "\"concessional loan\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「优惠贷款（concessional loan）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "commercial tranche",
+    "phonetic": "",
+    "meaning_cn": "商业贷款部分",
+    "example_en": "The FAT protocol includes a checklist item for \"commercial tranche\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「商业贷款部分（commercial tranche）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "grace period",
+    "phonetic": "",
+    "meaning_cn": "宽限期",
+    "example_en": "After SAT, the utility requested documentation related to \"grace period\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「宽限期（grace period）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "repayment schedule",
+    "phonetic": "",
+    "meaning_cn": "还款计划",
+    "example_en": "The project manager updated the client on \"repayment schedule\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「还款计划（repayment schedule）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "debt service coverage ratio",
+    "phonetic": "",
+    "meaning_cn": "偿债覆盖率",
+    "example_en": "\"debt service coverage ratio\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「偿债覆盖率（debt service coverage ratio）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "DSCR",
+    "phonetic": "",
+    "meaning_cn": "偿债覆盖率",
+    "example_en": "The FAT protocol includes a checklist item for \"DSCR\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「偿债覆盖率（DSCR）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "project IRR",
+    "phonetic": "",
+    "meaning_cn": "项目内部收益率",
+    "example_en": "After SAT, the utility requested documentation related to \"project IRR\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「项目内部收益率（project IRR）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "equity IRR",
+    "phonetic": "",
+    "meaning_cn": "股权内部收益率",
+    "example_en": "The project manager updated the client on \"equity IRR\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「股权内部收益率（equity IRR）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "NPV analysis",
+    "phonetic": "",
+    "meaning_cn": "净现值分析",
+    "example_en": "\"NPV analysis\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「净现值分析（NPV analysis）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "sensitivity analysis",
+    "phonetic": "",
+    "meaning_cn": "敏感性分析",
+    "example_en": "The FAT protocol includes a checklist item for \"sensitivity analysis\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「敏感性分析（sensitivity analysis）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "Monte Carlo simulation",
+    "phonetic": "",
+    "meaning_cn": "蒙特卡洛模拟",
+    "example_en": "After SAT, the utility requested documentation related to \"Monte Carlo simulation\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「蒙特卡洛模拟（Monte Carlo simulation）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "risk-adjusted return",
+    "phonetic": "",
+    "meaning_cn": "风险调整后回报",
+    "example_en": "The project manager updated the client on \"risk-adjusted return\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「风险调整后回报（risk-adjusted return）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "hurdle rate",
+    "phonetic": "",
+    "meaning_cn": "门槛收益率",
+    "example_en": "\"hurdle rate\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「门槛收益率（hurdle rate）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "WACC",
+    "phonetic": "",
+    "meaning_cn": "加权平均资本成本",
+    "example_en": "The FAT protocol includes a checklist item for \"WACC\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「加权平均资本成本（WACC）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "capital structure optimization",
+    "phonetic": "",
+    "meaning_cn": "资本结构优化",
+    "example_en": "After SAT, the utility requested documentation related to \"capital structure optimization\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「资本结构优化（capital structure optimization）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "refinancing option",
+    "phonetic": "",
+    "meaning_cn": "再融资选项",
+    "example_en": "The project manager updated the client on \"refinancing option\" at the weekly execution meeting.",
+    "example_cn": "项目经理在每周执行会上向客户更新了「再融资选项（refinancing option）」进展。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "asset securitization",
+    "phonetic": "",
+    "meaning_cn": "资产证券化",
+    "example_en": "\"asset securitization\" must be completed before energization of the prefabricated substation.",
+    "example_cn": "预制式变电站送电前必须完成「资产证券化（asset securitization）」。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "infrastructure fund",
+    "phonetic": "",
+    "meaning_cn": "基础设施基金",
+    "example_en": "The FAT protocol includes a checklist item for \"infrastructure fund\" with witness sign-off.",
+    "example_cn": "FAT 方案包含「基础设施基金（infrastructure fund）」见证签字检查项。",
+    "tags": [
+      "advanced"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "power_project",
+    "term": "green bond issuance",
+    "phonetic": "",
+    "meaning_cn": "绿色债券发行",
+    "example_en": "After SAT, the utility requested documentation related to \"green bond issuance\" for their O&M team.",
+    "example_cn": "SAT 后，电力公司向运维团队索要与「绿色债券发行（green bond issuance）」有关的资料。",
+    "tags": [
+      "advanced"
+    ]
+  }
+]

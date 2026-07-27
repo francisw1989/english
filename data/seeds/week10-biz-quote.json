@@ -1,0 +1,1958 @@
+[
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "logistics planning",
+    "phonetic": "",
+    "meaning_cn": "物流规划",
+    "example_en": "Your RFQ response should clearly state \"logistics planning\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「物流规划（logistics planning）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shipping schedule",
+    "phonetic": "",
+    "meaning_cn": "发运计划",
+    "example_en": "We included \"shipping schedule\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「发运计划（shipping schedule）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "delivery note",
+    "phonetic": "",
+    "meaning_cn": "交货单",
+    "example_en": "Buyers often ask about \"delivery note\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「交货单（delivery note）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DN",
+    "phonetic": "",
+    "meaning_cn": "交货单",
+    "example_en": "The commercial team confirmed \"DN\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「交货单（DN）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "goods receipt",
+    "phonetic": "",
+    "meaning_cn": "收货",
+    "example_en": "Your RFQ response should clearly state \"goods receipt\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「收货（goods receipt）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "GRN",
+    "phonetic": "",
+    "meaning_cn": "收货单",
+    "example_en": "We included \"GRN\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「收货单（GRN）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "warehouse receipt",
+    "phonetic": "",
+    "meaning_cn": "入库单",
+    "example_en": "Buyers often ask about \"warehouse receipt\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「入库单（warehouse receipt）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "export packing",
+    "phonetic": "",
+    "meaning_cn": "出口包装",
+    "example_en": "The commercial team confirmed \"export packing\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「出口包装（export packing）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "sea-worthy packing",
+    "phonetic": "",
+    "meaning_cn": "海运包装",
+    "example_en": "Your RFQ response should clearly state \"sea-worthy packing\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「海运包装（sea-worthy packing）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "export crate",
+    "phonetic": "",
+    "meaning_cn": "出口木箱",
+    "example_en": "We included \"export crate\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「出口木箱（export crate）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "plywood case",
+    "phonetic": "",
+    "meaning_cn": "胶合板箱",
+    "example_en": "Buyers often ask about \"plywood case\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「胶合板箱（plywood case）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "vapor barrier bag",
+    "phonetic": "",
+    "meaning_cn": "防潮袋",
+    "example_en": "The commercial team confirmed \"vapor barrier bag\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「防潮袋（vapor barrier bag）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "desiccant",
+    "phonetic": "",
+    "meaning_cn": "干燥剂",
+    "example_en": "Your RFQ response should clearly state \"desiccant\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「干燥剂（desiccant）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shock indicator",
+    "phonetic": "",
+    "meaning_cn": "震动指示器",
+    "example_en": "We included \"shock indicator\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「震动指示器（shock indicator）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "tilt indicator",
+    "phonetic": "",
+    "meaning_cn": "倾斜指示器",
+    "example_en": "Buyers often ask about \"tilt indicator\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「倾斜指示器（tilt indicator）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "humidity indicator card",
+    "phonetic": "",
+    "meaning_cn": "湿度指示卡",
+    "example_en": "The commercial team confirmed \"humidity indicator card\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「湿度指示卡（humidity indicator card）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "fumigation certificate",
+    "phonetic": "",
+    "meaning_cn": "熏蒸证书",
+    "example_en": "Your RFQ response should clearly state \"fumigation certificate\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「熏蒸证书（fumigation certificate）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ISPM 15",
+    "phonetic": "",
+    "meaning_cn": "国际植物检疫措施标准",
+    "example_en": "We included \"ISPM 15\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「国际植物检疫措施标准（ISPM 15）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "wood treatment certificate",
+    "phonetic": "",
+    "meaning_cn": "木材处理证书",
+    "example_en": "Buyers often ask about \"wood treatment certificate\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「木材处理证书（wood treatment certificate）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shipping mark",
+    "phonetic": "",
+    "meaning_cn": "唛头",
+    "example_en": "The commercial team confirmed \"shipping mark\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「唛头（shipping mark）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "handling mark",
+    "phonetic": "",
+    "meaning_cn": "操作标志",
+    "example_en": "Your RFQ response should clearly state \"handling mark\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「操作标志（handling mark）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "this side up",
+    "phonetic": "",
+    "meaning_cn": "此面朝上",
+    "example_en": "We included \"this side up\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「此面朝上（this side up）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "keep dry",
+    "phonetic": "",
+    "meaning_cn": "保持干燥",
+    "example_en": "Buyers often ask about \"keep dry\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「保持干燥（keep dry）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "fragile",
+    "phonetic": "",
+    "meaning_cn": "易碎",
+    "example_en": "The commercial team confirmed \"fragile\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「易碎（fragile）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "gross weight",
+    "phonetic": "",
+    "meaning_cn": "毛重",
+    "example_en": "Your RFQ response should clearly state \"gross weight\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「毛重（gross weight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "net weight",
+    "phonetic": "",
+    "meaning_cn": "净重",
+    "example_en": "We included \"net weight\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「净重（net weight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "tare weight",
+    "phonetic": "",
+    "meaning_cn": "皮重",
+    "example_en": "Buyers often ask about \"tare weight\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「皮重（tare weight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "dimension",
+    "phonetic": "",
+    "meaning_cn": "尺寸",
+    "example_en": "The commercial team confirmed \"dimension\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「尺寸（dimension）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CBM",
+    "phonetic": "",
+    "meaning_cn": "立方米",
+    "example_en": "Your RFQ response should clearly state \"CBM\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「立方米（CBM）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "chargeable weight",
+    "phonetic": "",
+    "meaning_cn": "计费重量",
+    "example_en": "We included \"chargeable weight\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「计费重量（chargeable weight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "volumetric weight",
+    "phonetic": "",
+    "meaning_cn": "体积重量",
+    "example_en": "Buyers often ask about \"volumetric weight\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「体积重量（volumetric weight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "container type",
+    "phonetic": "",
+    "meaning_cn": "集装箱类型",
+    "example_en": "The commercial team confirmed \"container type\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「集装箱类型（container type）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "20-foot container",
+    "phonetic": "",
+    "meaning_cn": "20 尺柜",
+    "example_en": "Your RFQ response should clearly state \"20-foot container\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「20 尺柜（20-foot container）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "40-foot container",
+    "phonetic": "",
+    "meaning_cn": "40 尺柜",
+    "example_en": "We included \"40-foot container\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「40 尺柜（40-foot container）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "40HQ",
+    "phonetic": "",
+    "meaning_cn": "40 尺高柜",
+    "example_en": "Buyers often ask about \"40HQ\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「40 尺高柜（40HQ）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "open-top container",
+    "phonetic": "",
+    "meaning_cn": "开顶柜",
+    "example_en": "The commercial team confirmed \"open-top container\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「开顶柜（open-top container）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "flat rack container",
+    "phonetic": "",
+    "meaning_cn": "框架柜",
+    "example_en": "Your RFQ response should clearly state \"flat rack container\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「框架柜（flat rack container）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "break bulk cargo",
+    "phonetic": "",
+    "meaning_cn": "散货",
+    "example_en": "We included \"break bulk cargo\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「散货（break bulk cargo）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "LCL shipment",
+    "phonetic": "",
+    "meaning_cn": "拼箱",
+    "example_en": "Buyers often ask about \"LCL shipment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「拼箱（LCL shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FCL shipment",
+    "phonetic": "",
+    "meaning_cn": "整箱",
+    "example_en": "The commercial team confirmed \"FCL shipment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「整箱（FCL shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "consolidation",
+    "phonetic": "",
+    "meaning_cn": "集拼",
+    "example_en": "Your RFQ response should clearly state \"consolidation\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「集拼（consolidation）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "deconsolidation",
+    "phonetic": "",
+    "meaning_cn": "拆拼",
+    "example_en": "We included \"deconsolidation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「拆拼（deconsolidation）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "freight forwarder",
+    "phonetic": "",
+    "meaning_cn": "货运代理",
+    "example_en": "Buyers often ask about \"freight forwarder\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「货运代理（freight forwarder）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shipping agent",
+    "phonetic": "",
+    "meaning_cn": "船代",
+    "example_en": "The commercial team confirmed \"shipping agent\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「船代（shipping agent）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "customs broker",
+    "phonetic": "",
+    "meaning_cn": "报关行",
+    "example_en": "Your RFQ response should clearly state \"customs broker\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「报关行（customs broker）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "clearing agent",
+    "phonetic": "",
+    "meaning_cn": "清关代理",
+    "example_en": "We included \"clearing agent\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「清关代理（clearing agent）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "port of loading",
+    "phonetic": "",
+    "meaning_cn": "装运港",
+    "example_en": "Buyers often ask about \"port of loading\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「装运港（port of loading）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "POL",
+    "phonetic": "",
+    "meaning_cn": "装运港",
+    "example_en": "The commercial team confirmed \"POL\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「装运港（POL）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "port of discharge",
+    "phonetic": "",
+    "meaning_cn": "卸货港",
+    "example_en": "Your RFQ response should clearly state \"port of discharge\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「卸货港（port of discharge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "POD",
+    "phonetic": "",
+    "meaning_cn": "卸货港",
+    "example_en": "We included \"POD\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「卸货港（POD）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "place of delivery",
+    "phonetic": "",
+    "meaning_cn": "交货地点",
+    "example_en": "Buyers often ask about \"place of delivery\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「交货地点（place of delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "Incoterms delivery point",
+    "phonetic": "",
+    "meaning_cn": "贸易术语交货点",
+    "example_en": "The commercial team confirmed \"Incoterms delivery point\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「贸易术语交货点（Incoterms delivery point）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "Ex Works pickup",
+    "phonetic": "",
+    "meaning_cn": "工厂自提",
+    "example_en": "Your RFQ response should clearly state \"Ex Works pickup\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「工厂自提（Ex Works pickup）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FCA delivery",
+    "phonetic": "",
+    "meaning_cn": "FCA 交货",
+    "example_en": "We included \"FCA delivery\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「FCA 交货（FCA delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CPT carriage",
+    "phonetic": "",
+    "meaning_cn": "CPT 运费",
+    "example_en": "Buyers often ask about \"CPT carriage\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「CPT 运费（CPT carriage）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CIP insurance",
+    "phonetic": "",
+    "meaning_cn": "CIP 保险",
+    "example_en": "The commercial team confirmed \"CIP insurance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「CIP 保险（CIP insurance）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DAP delivery",
+    "phonetic": "",
+    "meaning_cn": "DAP 交货",
+    "example_en": "Your RFQ response should clearly state \"DAP delivery\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「DAP 交货（DAP delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DPU delivery",
+    "phonetic": "",
+    "meaning_cn": "DPU 卸货交货",
+    "example_en": "We included \"DPU delivery\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「DPU 卸货交货（DPU delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DDP clearance",
+    "phonetic": "",
+    "meaning_cn": "DDP 清关",
+    "example_en": "Buyers often ask about \"DDP clearance\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「DDP 清关（DDP clearance）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shipping instruction",
+    "phonetic": "",
+    "meaning_cn": "发运指示",
+    "example_en": "The commercial team confirmed \"shipping instruction\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「发运指示（shipping instruction）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "SI",
+    "phonetic": "",
+    "meaning_cn": "发运指示",
+    "example_en": "Your RFQ response should clearly state \"SI\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「发运指示（SI）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "booking confirmation",
+    "phonetic": "",
+    "meaning_cn": "订舱确认",
+    "example_en": "We included \"booking confirmation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「订舱确认（booking confirmation）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "vessel name",
+    "phonetic": "",
+    "meaning_cn": "船名",
+    "example_en": "Buyers often ask about \"vessel name\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「船名（vessel name）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "voyage number",
+    "phonetic": "",
+    "meaning_cn": "航次",
+    "example_en": "The commercial team confirmed \"voyage number\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「航次（voyage number）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ETD",
+    "phonetic": "",
+    "meaning_cn": "预计离港",
+    "example_en": "Your RFQ response should clearly state \"ETD\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「预计离港（ETD）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ETA",
+    "phonetic": "",
+    "meaning_cn": "预计到港",
+    "example_en": "We included \"ETA\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「预计到港（ETA）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ATD",
+    "phonetic": "",
+    "meaning_cn": "实际离港",
+    "example_en": "Buyers often ask about \"ATD\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「实际离港（ATD）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ATA",
+    "phonetic": "",
+    "meaning_cn": "实际到港",
+    "example_en": "The commercial team confirmed \"ATA\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「实际到港（ATA）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "transit time",
+    "phonetic": "",
+    "meaning_cn": "运输时间",
+    "example_en": "Your RFQ response should clearly state \"transit time\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「运输时间（transit time）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "transshipment port",
+    "phonetic": "",
+    "meaning_cn": "中转港",
+    "example_en": "We included \"transshipment port\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「中转港（transshipment port）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "direct shipment",
+    "phonetic": "",
+    "meaning_cn": "直航",
+    "example_en": "Buyers often ask about \"direct shipment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「直航（direct shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "feeder vessel",
+    "phonetic": "",
+    "meaning_cn": "支线船",
+    "example_en": "The commercial team confirmed \"feeder vessel\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「支线船（feeder vessel）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "mother vessel",
+    "phonetic": "",
+    "meaning_cn": "母船",
+    "example_en": "Your RFQ response should clearly state \"mother vessel\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「母船（mother vessel）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "roll-on roll-off",
+    "phonetic": "",
+    "meaning_cn": "滚装",
+    "example_en": "We included \"roll-on roll-off\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「滚装（roll-on roll-off）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "Ro-Ro",
+    "phonetic": "",
+    "meaning_cn": "滚装",
+    "example_en": "Buyers often ask about \"Ro-Ro\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「滚装（Ro-Ro）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "heavy lift",
+    "phonetic": "",
+    "meaning_cn": "超重吊装",
+    "example_en": "The commercial team confirmed \"heavy lift\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「超重吊装（heavy lift）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "out-of-gauge cargo",
+    "phonetic": "",
+    "meaning_cn": "超限货物",
+    "example_en": "Your RFQ response should clearly state \"out-of-gauge cargo\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「超限货物（out-of-gauge cargo）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "OOG",
+    "phonetic": "",
+    "meaning_cn": "超限货物",
+    "example_en": "We included \"OOG\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「超限货物（OOG）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "special transport permit",
+    "phonetic": "",
+    "meaning_cn": "特种运输许可",
+    "example_en": "Buyers often ask about \"special transport permit\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「特种运输许可（special transport permit）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "escort vehicle",
+    "phonetic": "",
+    "meaning_cn": "护送车辆",
+    "example_en": "The commercial team confirmed \"escort vehicle\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「护送车辆（escort vehicle）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "road survey",
+    "phonetic": "",
+    "meaning_cn": "道路勘测",
+    "example_en": "Your RFQ response should clearly state \"road survey\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「道路勘测（road survey）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "bridge load check",
+    "phonetic": "",
+    "meaning_cn": "桥梁荷载检查",
+    "example_en": "We included \"bridge load check\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「桥梁荷载检查（bridge load check）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "low-bed trailer",
+    "phonetic": "",
+    "meaning_cn": "低平板拖车",
+    "example_en": "Buyers often ask about \"low-bed trailer\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「低平板拖车（low-bed trailer）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "multi-axle trailer",
+    "phonetic": "",
+    "meaning_cn": "多轴拖车",
+    "example_en": "The commercial team confirmed \"multi-axle trailer\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「多轴拖车（multi-axle trailer）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "crane hire",
+    "phonetic": "",
+    "meaning_cn": "吊车租赁",
+    "example_en": "Your RFQ response should clearly state \"crane hire\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「吊车租赁（crane hire）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "air freight",
+    "phonetic": "",
+    "meaning_cn": "空运",
+    "example_en": "We included \"air freight\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「空运（air freight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "charter flight",
+    "phonetic": "",
+    "meaning_cn": "包机",
+    "example_en": "Buyers often ask about \"charter flight\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「包机（charter flight）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "AWB",
+    "phonetic": "",
+    "meaning_cn": "空运单",
+    "example_en": "The commercial team confirmed \"AWB\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「空运单（AWB）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "air waybill",
+    "phonetic": "",
+    "meaning_cn": "空运单",
+    "example_en": "Your RFQ response should clearly state \"air waybill\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「空运单（air waybill）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "express courier",
+    "phonetic": "",
+    "meaning_cn": "快递",
+    "example_en": "We included \"express courier\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「快递（express courier）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DHL shipment",
+    "phonetic": "",
+    "meaning_cn": "DHL 发运",
+    "example_en": "Buyers often ask about \"DHL shipment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「DHL 发运（DHL shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FedEx shipment",
+    "phonetic": "",
+    "meaning_cn": "FedEx 发运",
+    "example_en": "The commercial team confirmed \"FedEx shipment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「FedEx 发运（FedEx shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "tracking number",
+    "phonetic": "",
+    "meaning_cn": "跟踪号",
+    "example_en": "Your RFQ response should clearly state \"tracking number\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「跟踪号（tracking number）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "proof of delivery",
+    "phonetic": "",
+    "meaning_cn": "交付证明",
+    "example_en": "We included \"proof of delivery\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「交付证明（proof of delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "POD signature",
+    "phonetic": "",
+    "meaning_cn": "签收",
+    "example_en": "Buyers often ask about \"POD signature\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「签收（POD signature）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "damage survey",
+    "phonetic": "",
+    "meaning_cn": "货损检验",
+    "example_en": "The commercial team confirmed \"damage survey\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「货损检验（damage survey）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "survey report",
+    "phonetic": "",
+    "meaning_cn": "检验报告",
+    "example_en": "Your RFQ response should clearly state \"survey report\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「检验报告（survey report）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "cargo claim",
+    "phonetic": "",
+    "meaning_cn": "货损索赔",
+    "example_en": "We included \"cargo claim\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「货损索赔（cargo claim）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "insurance claim",
+    "phonetic": "",
+    "meaning_cn": "保险索赔",
+    "example_en": "Buyers often ask about \"insurance claim\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「保险索赔（insurance claim）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "marine insurance",
+    "phonetic": "",
+    "meaning_cn": "海运保险",
+    "example_en": "The commercial team confirmed \"marine insurance\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「海运保险（marine insurance）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "all risks coverage",
+    "phonetic": "",
+    "meaning_cn": "一切险",
+    "example_en": "Your RFQ response should clearly state \"all risks coverage\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「一切险（all risks coverage）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "war risk surcharge",
+    "phonetic": "",
+    "meaning_cn": "战争险附加费",
+    "example_en": "We included \"war risk surcharge\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「战争险附加费（war risk surcharge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "general average",
+    "phonetic": "",
+    "meaning_cn": "共同海损",
+    "example_en": "Buyers often ask about \"general average\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「共同海损（general average）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "salvage charge",
+    "phonetic": "",
+    "meaning_cn": "救助费",
+    "example_en": "The commercial team confirmed \"salvage charge\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「救助费（salvage charge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "demurrage",
+    "phonetic": "",
+    "meaning_cn": "滞港费",
+    "example_en": "Your RFQ response should clearly state \"demurrage\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「滞港费（demurrage）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "detention",
+    "phonetic": "",
+    "meaning_cn": "滞箱费",
+    "example_en": "We included \"detention\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「滞箱费（detention）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "storage charge",
+    "phonetic": "",
+    "meaning_cn": "仓储费",
+    "example_en": "Buyers often ask about \"storage charge\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「仓储费（storage charge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "terminal handling charge",
+    "phonetic": "",
+    "meaning_cn": "码头操作费",
+    "example_en": "The commercial team confirmed \"terminal handling charge\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「码头操作费（terminal handling charge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "THC",
+    "phonetic": "",
+    "meaning_cn": "码头操作费",
+    "example_en": "Your RFQ response should clearly state \"THC\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「码头操作费（THC）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "documentation charge",
+    "phonetic": "",
+    "meaning_cn": "单证费",
+    "example_en": "We included \"documentation charge\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「单证费（documentation charge）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "customs examination",
+    "phonetic": "",
+    "meaning_cn": "海关查验",
+    "example_en": "Buyers often ask about \"customs examination\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「海关查验（customs examination）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "physical inspection",
+    "phonetic": "",
+    "meaning_cn": "实物查验",
+    "example_en": "The commercial team confirmed \"physical inspection\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「实物查验（physical inspection）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "X-ray scanning",
+    "phonetic": "",
+    "meaning_cn": "X 光扫描",
+    "example_en": "Your RFQ response should clearly state \"X-ray scanning\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「X 光扫描（X-ray scanning）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "customs declaration",
+    "phonetic": "",
+    "meaning_cn": "报关单",
+    "example_en": "We included \"customs declaration\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「报关单（customs declaration）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "import declaration",
+    "phonetic": "",
+    "meaning_cn": "进口申报",
+    "example_en": "Buyers often ask about \"import declaration\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「进口申报（import declaration）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "export declaration",
+    "phonetic": "",
+    "meaning_cn": "出口申报",
+    "example_en": "The commercial team confirmed \"export declaration\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「出口申报（export declaration）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "single window",
+    "phonetic": "",
+    "meaning_cn": "单一窗口",
+    "example_en": "Your RFQ response should clearly state \"single window\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「单一窗口（single window）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "customs release",
+    "phonetic": "",
+    "meaning_cn": "海关放行",
+    "example_en": "We included \"customs release\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「海关放行（customs release）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "green channel",
+    "phonetic": "",
+    "meaning_cn": "绿色通道",
+    "example_en": "Buyers often ask about \"green channel\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「绿色通道（green channel）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "red channel",
+    "phonetic": "",
+    "meaning_cn": "红色通道",
+    "example_en": "The commercial team confirmed \"red channel\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「红色通道（red channel）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "duty exemption",
+    "phonetic": "",
+    "meaning_cn": "免税",
+    "example_en": "Your RFQ response should clearly state \"duty exemption\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「免税（duty exemption）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "duty drawback",
+    "phonetic": "",
+    "meaning_cn": "退税",
+    "example_en": "We included \"duty drawback\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「退税（duty drawback）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "temporary admission",
+    "phonetic": "",
+    "meaning_cn": "暂时进境",
+    "example_en": "Buyers often ask about \"temporary admission\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「暂时进境（temporary admission）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "re-export",
+    "phonetic": "",
+    "meaning_cn": "再出口",
+    "example_en": "The commercial team confirmed \"re-export\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「再出口（re-export）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "transit customs",
+    "phonetic": "",
+    "meaning_cn": "转关",
+    "example_en": "Your RFQ response should clearly state \"transit customs\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「转关（transit customs）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "cross-border transport",
+    "phonetic": "",
+    "meaning_cn": "跨境运输",
+    "example_en": "We included \"cross-border transport\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「跨境运输（cross-border transport）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "land border crossing",
+    "phonetic": "",
+    "meaning_cn": "陆路口岸",
+    "example_en": "Buyers often ask about \"land border crossing\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「陆路口岸（land border crossing）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "rail transport",
+    "phonetic": "",
+    "meaning_cn": "铁路运输",
+    "example_en": "The commercial team confirmed \"rail transport\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「铁路运输（rail transport）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "block train",
+    "phonetic": "",
+    "meaning_cn": "班列",
+    "example_en": "Your RFQ response should clearly state \"block train\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「班列（block train）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "China-Europe railway",
+    "phonetic": "",
+    "meaning_cn": "中欧班列",
+    "example_en": "We included \"China-Europe railway\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「中欧班列（China-Europe railway）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "intermodal transport",
+    "phonetic": "",
+    "meaning_cn": "多式联运",
+    "example_en": "Buyers often ask about \"intermodal transport\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「多式联运（intermodal transport）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "door-to-door delivery",
+    "phonetic": "",
+    "meaning_cn": "门到门交货",
+    "example_en": "The commercial team confirmed \"door-to-door delivery\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「门到门交货（door-to-door delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "last mile delivery",
+    "phonetic": "",
+    "meaning_cn": "最后一公里",
+    "example_en": "Your RFQ response should clearly state \"last mile delivery\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「最后一公里（last mile delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "white glove delivery",
+    "phonetic": "",
+    "meaning_cn": "精细交付",
+    "example_en": "We included \"white glove delivery\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「精细交付（white glove delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "site access permit",
+    "phonetic": "",
+    "meaning_cn": "现场通行许可",
+    "example_en": "Buyers often ask about \"site access permit\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「现场通行许可（site access permit）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "delivery appointment",
+    "phonetic": "",
+    "meaning_cn": "交货预约",
+    "example_en": "The commercial team confirmed \"delivery appointment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「交货预约（delivery appointment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "unloading equipment",
+    "phonetic": "",
+    "meaning_cn": "卸货设备",
+    "example_en": "Your RFQ response should clearly state \"unloading equipment\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「卸货设备（unloading equipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "forklift",
+    "phonetic": "",
+    "meaning_cn": "叉车",
+    "example_en": "We included \"forklift\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「叉车（forklift）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "reach stacker",
+    "phonetic": "",
+    "meaning_cn": "正面吊",
+    "example_en": "Buyers often ask about \"reach stacker\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「正面吊（reach stacker）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "delivery discrepancy",
+    "phonetic": "",
+    "meaning_cn": "交货差异",
+    "example_en": "The commercial team confirmed \"delivery discrepancy\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「交货差异（delivery discrepancy）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "short shipment",
+    "phonetic": "",
+    "meaning_cn": "短装",
+    "example_en": "Your RFQ response should clearly state \"short shipment\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「短装（short shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "over shipment",
+    "phonetic": "",
+    "meaning_cn": "溢装",
+    "example_en": "We included \"over shipment\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「溢装（over shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "wrong delivery",
+    "phonetic": "",
+    "meaning_cn": "错发",
+    "example_en": "Buyers often ask about \"wrong delivery\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「错发（wrong delivery）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "return shipment",
+    "phonetic": "",
+    "meaning_cn": "退运",
+    "example_en": "The commercial team confirmed \"return shipment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「退运（return shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "reverse logistics",
+    "phonetic": "",
+    "meaning_cn": "逆向物流",
+    "example_en": "Your RFQ response should clearly state \"reverse logistics\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「逆向物流（reverse logistics）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "spare parts logistics",
+    "phonetic": "",
+    "meaning_cn": "备件物流",
+    "example_en": "We included \"spare parts logistics\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「备件物流（spare parts logistics）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "emergency shipment",
+    "phonetic": "",
+    "meaning_cn": "紧急发运",
+    "example_en": "Buyers often ask about \"emergency shipment\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「紧急发运（emergency shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "AOG shipment",
+    "phonetic": "",
+    "meaning_cn": "飞机停飞急件",
+    "example_en": "The commercial team confirmed \"AOG shipment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「飞机停飞急件（AOG shipment）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "consignment stock",
+    "phonetic": "",
+    "meaning_cn": "寄售库存",
+    "example_en": "Your RFQ response should clearly state \"consignment stock\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「寄售库存（consignment stock）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "VMI",
+    "phonetic": "",
+    "meaning_cn": "供应商管理库存",
+    "example_en": "We included \"VMI\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「供应商管理库存（VMI）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "vendor managed inventory",
+    "phonetic": "",
+    "meaning_cn": "供应商管理库存",
+    "example_en": "Buyers often ask about \"vendor managed inventory\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「供应商管理库存（vendor managed inventory）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "safety stock level",
+    "phonetic": "",
+    "meaning_cn": "安全库存水平",
+    "example_en": "The commercial team confirmed \"safety stock level\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「安全库存水平（safety stock level）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "reorder point",
+    "phonetic": "",
+    "meaning_cn": "再订购点",
+    "example_en": "Your RFQ response should clearly state \"reorder point\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「再订购点（reorder point）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "lead time variability",
+    "phonetic": "",
+    "meaning_cn": "交期波动",
+    "example_en": "We included \"lead time variability\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「交期波动（lead time variability）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "supply chain visibility",
+    "phonetic": "",
+    "meaning_cn": "供应链可视化",
+    "example_en": "Buyers often ask about \"supply chain visibility\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「供应链可视化（supply chain visibility）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shipment tracking portal",
+    "phonetic": "",
+    "meaning_cn": "发运跟踪门户",
+    "example_en": "The commercial team confirmed \"shipment tracking portal\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「发运跟踪门户（shipment tracking portal）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "GPS tracking",
+    "phonetic": "",
+    "meaning_cn": "GPS 跟踪",
+    "example_en": "Your RFQ response should clearly state \"GPS tracking\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「GPS 跟踪（GPS tracking）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "temperature monitoring",
+    "phonetic": "",
+    "meaning_cn": "温度监控",
+    "example_en": "We included \"temperature monitoring\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「温度监控（temperature monitoring）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "cold chain logistics",
+    "phonetic": "",
+    "meaning_cn": "冷链物流",
+    "example_en": "Buyers often ask about \"cold chain logistics\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「冷链物流（cold chain logistics）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "hazmat shipping",
+    "phonetic": "",
+    "meaning_cn": "危险品运输",
+    "example_en": "The commercial team confirmed \"hazmat shipping\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「危险品运输（hazmat shipping）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DG declaration",
+    "phonetic": "",
+    "meaning_cn": "危险品申报",
+    "example_en": "Your RFQ response should clearly state \"DG declaration\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「危险品申报（DG declaration）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "UN number",
+    "phonetic": "",
+    "meaning_cn": "UN 编号",
+    "example_en": "We included \"UN number\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「UN 编号（UN number）」。",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "MSDS shipping",
+    "phonetic": "",
+    "meaning_cn": "MSDS 运输",
+    "example_en": "Buyers often ask about \"MSDS shipping\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「MSDS 运输（MSDS shipping）」。",
+    "tags": [
+      "logistics"
+    ]
+  }
+]

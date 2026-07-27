@@ -1,0 +1,364 @@
+[
+  {
+    "pack": "biz_comms",
+    "term": "inquiry",
+    "phonetic": "/ɪnˈkwaɪəri/",
+    "meaning_cn": "询盘；询价",
+    "example_en": "Thank you for your inquiry about our GIS solutions for the 132 kV substation.",
+    "example_cn": "感谢您就我方 132 千伏变电站 GIS 方案发出的询盘。",
+    "tags": [
+      "email",
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "follow up",
+    "phonetic": "",
+    "meaning_cn": "跟进",
+    "example_en": "I will follow up next Tuesday with the revised technical datasheet.",
+    "example_cn": "我将于下周二跟进并发送修订后的技术数据表。",
+    "tags": [
+      "email",
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "prospect",
+    "phonetic": "/ˈprɒspekt/",
+    "meaning_cn": "潜在客户",
+    "example_en": "This utility is a key prospect for our overseas HV switchgear portfolio.",
+    "example_cn": "这家电力公司是我们海外高压开关设备组合的重要潜在客户。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "reach out",
+    "phonetic": "",
+    "meaning_cn": "主动联系",
+    "example_en": "May I reach out to your project engineer to clarify the single-line diagram?",
+    "example_cn": "我能否联系贵方项目工程师以澄清单线图？",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "schedule a call",
+    "phonetic": "",
+    "meaning_cn": "安排通话",
+    "example_en": "Could we schedule a call this week to align on the tender timeline?",
+    "example_cn": "我们能否本周安排一次通话，对齐招标时间表？",
+    "tags": [
+      "meeting"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "clarify",
+    "phonetic": "/ˈklærəfaɪ/",
+    "meaning_cn": "澄清；说明清楚",
+    "example_en": "Please clarify whether the end user requires SF6-free switchgear.",
+    "example_cn": "请澄清最终用户是否要求无 SF6 开关设备。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "confirm",
+    "phonetic": "/kənˈfɜːm/",
+    "meaning_cn": "确认",
+    "example_en": "Please confirm receipt of our quotation and drawing package.",
+    "example_cn": "请确认已收到我方报价与图纸包。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "align on",
+    "phonetic": "",
+    "meaning_cn": "就…达成一致/对齐",
+    "example_en": "We need to align on scope before we issue the final proposal.",
+    "example_cn": "在发出最终方案前，我们需要就范围对齐。",
+    "tags": [
+      "meeting"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "keep you posted",
+    "phonetic": "",
+    "meaning_cn": "随时向你通报进展",
+    "example_en": "I will keep you posted on the factory test schedule.",
+    "example_cn": "工厂试验安排一有更新，我会随时向您通报。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "get back to you",
+    "phonetic": "",
+    "meaning_cn": "稍后回复你",
+    "example_en": "I will get back to you within 48 hours with the lead time.",
+    "example_cn": "我将在 48 小时内回复您交期。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "decision maker",
+    "phonetic": "",
+    "meaning_cn": "决策人",
+    "example_en": "Who is the decision maker for awarding this substation package?",
+    "example_cn": "谁是该变电站标段授标的决策人？",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "stakeholder",
+    "phonetic": "/ˈsteɪkhəʊldə/",
+    "meaning_cn": "利益相关方",
+    "example_en": "Please invite all technical stakeholders to the design review meeting.",
+    "example_cn": "请邀请所有技术相关方参加设计评审会。",
+    "tags": [
+      "meeting"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "end user",
+    "phonetic": "",
+    "meaning_cn": "最终用户",
+    "example_en": "The end user is a national utility expanding its 220 kV network.",
+    "example_cn": "最终用户是一家正在扩建 220 千伏网络的国家电力公司。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "EPC contractor",
+    "phonetic": "",
+    "meaning_cn": "EPC 总包商",
+    "example_en": "We usually work with the EPC contractor on interface drawings.",
+    "example_cn": "我们通常与 EPC 总包商协作处理接口图纸。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "utility",
+    "phonetic": "/juːˈtɪləti/",
+    "meaning_cn": "电力公司/公用事业公司",
+    "example_en": "Several utilities in Southeast Asia are upgrading aging substations.",
+    "example_cn": "东南亚多家电力公司正在升级老旧变电站。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "distributor",
+    "phonetic": "/dɪˈstrɪbjʊtə/",
+    "meaning_cn": "经销商",
+    "example_en": "Our local distributor can support after-sales service on site.",
+    "example_cn": "我们的本地经销商可提供现场售后服务支持。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "agent",
+    "phonetic": "/ˈeɪdʒənt/",
+    "meaning_cn": "代理商",
+    "example_en": "The regional agent will join the customer visit tomorrow.",
+    "example_cn": "区域代理将于明天一同参加客户拜访。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "account",
+    "phonetic": "/əˈkaʊnt/",
+    "meaning_cn": "客户账户/重点客户",
+    "example_en": "This is a strategic account for our overseas HV business.",
+    "example_cn": "这是我们海外高压业务的战略客户。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "pipeline",
+    "phonetic": "/ˈpaɪplaɪn/",
+    "meaning_cn": "销售漏斗/商机池",
+    "example_en": "We currently have three tender opportunities in the pipeline.",
+    "example_cn": "我们目前销售漏斗中有三个招标机会。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "close the deal",
+    "phonetic": "",
+    "meaning_cn": "成交；拿下订单",
+    "example_en": "To close the deal, we offered an extended warranty of 36 months.",
+    "example_cn": "为促成成交，我们提供了 36 个月延保。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "proposal",
+    "phonetic": "/prəˈpəʊzl/",
+    "meaning_cn": "方案；投标/商务建议书",
+    "example_en": "Our proposal covers engineering, manufacturing, and commissioning support.",
+    "example_cn": "我方方案涵盖工程设计、制造与调试支持。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "reference project",
+    "phonetic": "",
+    "meaning_cn": "业绩/参考项目",
+    "example_en": "We can share reference projects from similar 145 kV GIS installations.",
+    "example_cn": "我们可以分享类似 145 千伏 GIS 安装的参考业绩。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "case study",
+    "phonetic": "",
+    "meaning_cn": "案例研究",
+    "example_en": "This case study shows how compact GIS reduced the substation footprint.",
+    "example_cn": "该案例展示了紧凑型 GIS 如何减小变电站占地。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "pain point",
+    "phonetic": "",
+    "meaning_cn": "痛点",
+    "example_en": "Their main pain point is limited land for a new outdoor switchyard.",
+    "example_cn": "他们的主要痛点是新建户外开关站用地有限。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "meaning_cn": "预算",
+    "example_en": "Is the project budget approved for this fiscal year?",
+    "example_cn": "该项目预算是否已在本财年获批？",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "timeline",
+    "phonetic": "/ˈtaɪmlaɪn/",
+    "meaning_cn": "时间表；进度节点",
+    "example_en": "Please share the project timeline from bid submission to commissioning.",
+    "example_cn": "请分享从递交标书到投运的项目时间表。",
+    "tags": [
+      "sales"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "escalate",
+    "phonetic": "/ˈeskəleɪt/",
+    "meaning_cn": "上报；升级处理",
+    "example_en": "If drawings are delayed, please escalate to the project manager.",
+    "example_cn": "若图纸延误，请上报项目经理。",
+    "tags": [
+      "project"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "update",
+    "phonetic": "/ˈʌpdeɪt/",
+    "meaning_cn": "更新；进展通报",
+    "example_en": "Here is a brief update on production progress for your order.",
+    "example_cn": "以下是贵司订单生产进度的简要更新。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "meaning_cn": "感谢；理解",
+    "example_en": "We appreciate your patience while we finalize the type test report.",
+    "example_cn": "在我们完成型式试验报告期间，感谢您的耐心。",
+    "tags": [
+      "email"
+    ],
+    "week": 1
+  },
+  {
+    "pack": "biz_comms",
+    "term": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "meaning_cn": "方便的",
+    "example_en": "Please let me know a convenient time for a technical discussion.",
+    "example_cn": "请告知便于进行技术交流的时间。",
+    "tags": [
+      "meeting"
+    ],
+    "week": 1
+  }
+]

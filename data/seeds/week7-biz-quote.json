@@ -1,0 +1,590 @@
+[
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "strategic discount",
+    "phonetic": "",
+    "meaning_cn": "战略折扣",
+    "example_en": "Your RFQ response should clearly state \"strategic discount\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「战略折扣（strategic discount）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "volume commitment",
+    "phonetic": "",
+    "meaning_cn": "批量承诺",
+    "example_en": "We included \"volume commitment\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「批量承诺（volume commitment）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "take-or-pay",
+    "phonetic": "",
+    "meaning_cn": "照付不议",
+    "example_en": "Buyers often ask about \"take-or-pay\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「照付不议（take-or-pay）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "minimum order commitment",
+    "phonetic": "",
+    "meaning_cn": "最低订购承诺",
+    "example_en": "The commercial team confirmed \"minimum order commitment\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「最低订购承诺（minimum order commitment）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price lock",
+    "phonetic": "",
+    "meaning_cn": "锁价",
+    "example_en": "Your RFQ response should clearly state \"price lock\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「锁价（price lock）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price escalation cap",
+    "phonetic": "",
+    "meaning_cn": "涨价上限",
+    "example_en": "We included \"price escalation cap\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「涨价上限（price escalation cap）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "most favored customer",
+    "phonetic": "",
+    "meaning_cn": "最惠客户",
+    "example_en": "Buyers often ask about \"most favored customer\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「最惠客户（most favored customer）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "MFC clause",
+    "phonetic": "",
+    "meaning_cn": "最惠客户条款",
+    "example_en": "The commercial team confirmed \"MFC clause\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「最惠客户条款（MFC clause）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "rebate program",
+    "phonetic": "",
+    "meaning_cn": "返利计划",
+    "example_en": "Your RFQ response should clearly state \"rebate program\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「返利计划（rebate program）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "retroactive rebate",
+    "phonetic": "",
+    "meaning_cn": "追溯返利",
+    "example_en": "We included \"retroactive rebate\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「追溯返利（retroactive rebate）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "marketing allowance",
+    "phonetic": "",
+    "meaning_cn": "市场支持费",
+    "example_en": "Buyers often ask about \"marketing allowance\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「市场支持费（marketing allowance）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "agent commission",
+    "phonetic": "",
+    "meaning_cn": "代理佣金",
+    "example_en": "The commercial team confirmed \"agent commission\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「代理佣金（agent commission）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "commission rate",
+    "phonetic": "",
+    "meaning_cn": "佣金率",
+    "example_en": "Your RFQ response should clearly state \"commission rate\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「佣金率（commission rate）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "override commission",
+    "phonetic": "",
+    "meaning_cn": "超额佣金",
+    "example_en": "We included \"override commission\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「超额佣金（override commission）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "finders fee",
+    "phonetic": "",
+    "meaning_cn": "介绍费",
+    "example_en": "Buyers often ask about \"finders fee\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「介绍费（finders fee）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "success fee",
+    "phonetic": "",
+    "meaning_cn": "成功费",
+    "example_en": "The commercial team confirmed \"success fee\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「成功费（success fee）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "penalty waiver",
+    "phonetic": "",
+    "meaning_cn": "违约金豁免",
+    "example_en": "Your RFQ response should clearly state \"penalty waiver\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「违约金豁免（penalty waiver）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "LD negotiation",
+    "phonetic": "",
+    "meaning_cn": "违约金谈判",
+    "example_en": "We included \"LD negotiation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「违约金谈判（LD negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "cap on LD",
+    "phonetic": "",
+    "meaning_cn": "违约金上限谈判",
+    "example_en": "Buyers often ask about \"cap on LD\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「违约金上限谈判（cap on LD）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "LD reduction",
+    "phonetic": "",
+    "meaning_cn": "降低违约金",
+    "example_en": "The commercial team confirmed \"LD reduction\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「降低违约金（LD reduction）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "extended warranty offer",
+    "phonetic": "",
+    "meaning_cn": "延长质保报价",
+    "example_en": "Your RFQ response should clearly state \"extended warranty offer\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「延长质保报价（extended warranty offer）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "free spare parts",
+    "phonetic": "",
+    "meaning_cn": "免费备件",
+    "example_en": "We included \"free spare parts\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「免费备件（free spare parts）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "free training",
+    "phonetic": "",
+    "meaning_cn": "免费培训",
+    "example_en": "Buyers often ask about \"free training\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「免费培训（free training）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "free supervision",
+    "phonetic": "",
+    "meaning_cn": "免费督导",
+    "example_en": "The commercial team confirmed \"free supervision\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「免费督导（free supervision）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "payment term extension",
+    "phonetic": "",
+    "meaning_cn": "延长付款条件",
+    "example_en": "Your RFQ response should clearly state \"payment term extension\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「延长付款条件（payment term extension）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "early payment discount",
+    "phonetic": "",
+    "meaning_cn": "早付折扣",
+    "example_en": "We included \"early payment discount\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「早付折扣（early payment discount）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "2/10 net 30",
+    "phonetic": "",
+    "meaning_cn": "10 天内付 2% 折扣",
+    "example_en": "Buyers often ask about \"2/10 net 30\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「10 天内付 2% 折扣（2/10 net 30）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "LC at sight negotiation",
+    "phonetic": "",
+    "meaning_cn": "即期信用证谈判",
+    "example_en": "The commercial team confirmed \"LC at sight negotiation\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「即期信用证谈判（LC at sight negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "open account request",
+    "phonetic": "",
+    "meaning_cn": "赊账请求",
+    "example_en": "Your RFQ response should clearly state \"open account request\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「赊账请求（open account request）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "credit limit",
+    "phonetic": "",
+    "meaning_cn": "信用额度",
+    "example_en": "We included \"credit limit\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「信用额度（credit limit）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "credit insurance",
+    "phonetic": "",
+    "meaning_cn": "信用保险",
+    "example_en": "Buyers often ask about \"credit insurance\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「信用保险（credit insurance）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "D&B report",
+    "phonetic": "",
+    "meaning_cn": "邓白氏报告",
+    "example_en": "The commercial team confirmed \"D&B report\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「邓白氏报告（D&B report）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "financial guarantee request",
+    "phonetic": "",
+    "meaning_cn": "财务担保要求",
+    "example_en": "Your RFQ response should clearly state \"financial guarantee request\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「财务担保要求（financial guarantee request）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "parent company guarantee",
+    "phonetic": "",
+    "meaning_cn": "母公司担保",
+    "example_en": "We included \"parent company guarantee\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「母公司担保（parent company guarantee）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "PCG",
+    "phonetic": "",
+    "meaning_cn": "母公司担保",
+    "example_en": "Buyers often ask about \"PCG\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「母公司担保（PCG）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "delivery acceleration",
+    "phonetic": "",
+    "meaning_cn": "交期加速",
+    "example_en": "The commercial team confirmed \"delivery acceleration\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「交期加速（delivery acceleration）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "partial early delivery",
+    "phonetic": "",
+    "meaning_cn": "部分提前交货",
+    "example_en": "Your RFQ response should clearly state \"partial early delivery\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「部分提前交货（partial early delivery）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "phased delivery",
+    "phonetic": "",
+    "meaning_cn": "分阶段交货",
+    "example_en": "We included \"phased delivery\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「分阶段交货（phased delivery）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "Incoterms negotiation",
+    "phonetic": "",
+    "meaning_cn": "贸易术语谈判",
+    "example_en": "Buyers often ask about \"Incoterms negotiation\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「贸易术语谈判（Incoterms negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "DDP pushback",
+    "phonetic": "",
+    "meaning_cn": "拒绝 DDP",
+    "example_en": "The commercial team confirmed \"DDP pushback\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「拒绝 DDP（DDP pushback）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "FOB preference",
+    "phonetic": "",
+    "meaning_cn": "偏好 FOB",
+    "example_en": "Your RFQ response should clearly state \"FOB preference\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「偏好 FOB（FOB preference）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "freight negotiation",
+    "phonetic": "",
+    "meaning_cn": "运费谈判",
+    "example_en": "We included \"freight negotiation\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「运费谈判（freight negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "insurance negotiation",
+    "phonetic": "",
+    "meaning_cn": "保险谈判",
+    "example_en": "Buyers often ask about \"insurance negotiation\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「保险谈判（insurance negotiation）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "packing requirement pushback",
+    "phonetic": "",
+    "meaning_cn": "包装要求协商",
+    "example_en": "The commercial team confirmed \"packing requirement pushback\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「包装要求协商（packing requirement pushback）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "inspection cost sharing",
+    "phonetic": "",
+    "meaning_cn": "检验费用分摊",
+    "example_en": "Your RFQ response should clearly state \"inspection cost sharing\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「检验费用分摊（inspection cost sharing）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "third-party inspection cost",
+    "phonetic": "",
+    "meaning_cn": "第三方检验费",
+    "example_en": "We included \"third-party inspection cost\" in the offer letter for the 220 kV switchgear package.",
+    "example_cn": "我们在 220 千伏开关设备报价函中写明了「第三方检验费（third-party inspection cost）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "SGS inspection fee",
+    "phonetic": "",
+    "meaning_cn": "SGS 检验费",
+    "example_en": "Buyers often ask about \"SGS inspection fee\" when comparing bids from EPC contractors.",
+    "example_cn": "EPC 承包商比价时，采购方常会询问「SGS 检验费（SGS inspection fee）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "Bureau Veritas fee",
+    "phonetic": "",
+    "meaning_cn": "必维检验费",
+    "example_en": "The commercial team confirmed \"Bureau Veritas fee\" before releasing the revised GIS quotation.",
+    "example_cn": "商务团队在发布修订后的 GIS 报价前确认了「必维检验费（Bureau Veritas fee）」。",
+    "tags": [
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "TUV inspection",
+    "phonetic": "",
+    "meaning_cn": "TUV 检验",
+    "example_en": "Your RFQ response should clearly state \"TUV inspection\" in the payment section.",
+    "example_cn": "询价回复的付款章节应明确写出「TUV 检验（TUV inspection）」。",
+    "tags": [
+      "negotiation"
+    ]
+  }
+]
