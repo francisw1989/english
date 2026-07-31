@@ -35,9 +35,15 @@ function highlightTerms(text, terms) {
   );
 }
 
+const KIND_LABEL = {
+  article: '短文',
+  dialogue: '客户对话',
+};
+
 export default function ReadingPage() {
-  const { week } = useParams();
+  const { id } = useParams();
   const [data, setData] = useState(null);
+  const [siblings, setSiblings] = useState([]);
   const [error, setError] = useState('');
   const [showCn, setShowCn] = useState(true);
   const [highlight, setHighlight] = useState(true);
@@ -45,10 +51,14 @@ export default function ReadingPage() {
 
   useEffect(() => {
     setData(null);
-    api(`/readings/${week}`)
-      .then((d) => setData(d.reading))
+    setError('');
+    api(`/readings/${id}`)
+      .then((d) => {
+        setData(d.reading);
+        setSiblings(d.siblings || []);
+      })
       .catch((err) => setError(err.message));
-  }, [week]);
+  }, [id]);
 
   const paragraphsEn = useMemo(
     () => (data?.content_en || '').split(/\n\n+/).filter(Boolean),
@@ -62,7 +72,7 @@ export default function ReadingPage() {
   async function complete(memorized) {
     setBusy(true);
     try {
-      const result = await api(`/readings/${week}/complete`, {
+      const result = await api(`/readings/${data.id}/complete`, {
         method: 'POST',
         body: JSON.stringify({ memorized }),
       });
@@ -75,6 +85,13 @@ export default function ReadingPage() {
             }
           : prev
       );
+      setSiblings((prev) =>
+        prev.map((s) =>
+          s.id === data.id
+            ? { ...s, read: true, memorized: result.memorized || s.memorized }
+            : s
+        )
+      );
     } catch (err) {
       setError(err.message);
     } finally {
@@ -83,17 +100,40 @@ export default function ReadingPage() {
   }
 
   if (error) return <p className="error">{error}</p>;
-  if (!data) return <p className="muted">加载本周短文…</p>;
+  if (!data) return <p className="muted">加载阅读内容…</p>;
+
+  const isDialogue = data.kind === 'dialogue';
+  const nextSibling = siblings.find((s) => s.id !== data.id);
 
   return (
-    <div className="page reading-page">
+    <div className={`page reading-page ${isDialogue ? 'is-dialogue' : ''}`}>
       <header className="page-head">
-        <p className="eyebrow">Week {data.week} Reading</p>
+        <p className="eyebrow">
+          Week {data.week} · {KIND_LABEL[data.kind] || '阅读'}
+        </p>
         <h1>{data.title}</h1>
         <p>
           {data.title_cn} · {data.summary}
         </p>
       </header>
+
+      {siblings.length > 1 ? (
+        <nav className="reading-siblings" aria-label="本周阅读">
+          {siblings.map((s) => (
+            <Link
+              key={s.id}
+              className={`reading-sibling ${s.id === data.id ? 'active' : ''}`}
+              to={`/reading/${s.id}`}
+            >
+              <span className="sibling-kind">{KIND_LABEL[s.kind] || s.kind}</span>
+              <strong>{s.title_cn}</strong>
+              <small>
+                {s.memorized ? '已记忆' : s.read ? '已读' : '未读'}
+              </small>
+            </Link>
+          ))}
+        </nav>
+      ) : null}
 
       <div className="reading-toolbar">
         <label>
@@ -102,7 +142,7 @@ export default function ReadingPage() {
             checked={highlight}
             onChange={(e) => setHighlight(e.target.checked)}
           />
-          高亮本周关键词
+          高亮关键词
         </label>
         <label>
           <input
@@ -119,9 +159,9 @@ export default function ReadingPage() {
       </div>
 
       <section className="focus-terms">
-        <h2>本周融会关键词（点击可朗读）</h2>
+        <h2>{isDialogue ? '对话关键词（点击可朗读）' : '本周融会关键词（点击可朗读）'}</h2>
         <div className="term-chips">
-          {data.focus_terms.map((t) => (
+          {(data.focus_terms || []).map((t) => (
             <button
               key={t}
               type="button"
@@ -153,7 +193,9 @@ export default function ReadingPage() {
 
       <section className="reading-actions">
         <p className="muted">
-          建议：先关中文朗读一遍，再打开对照核对；能不看稿复述大意即可点「已记忆」。
+          {isDialogue
+            ? '建议：先扮演销售方跟读，再关中文复述买方问题与你的回应。'
+            : '建议：先关中文朗读一遍，再打开对照核对；能不看稿复述大意即可点「已记忆」。'}
         </p>
         <div className="cta-row">
           <button
@@ -172,8 +214,12 @@ export default function ReadingPage() {
           >
             {data.memorized ? '已标记记忆' : '已记忆大意'}
           </button>
-          {Number(week) < 12 ? (
-            <Link className="btn ghost" to={`/reading/${Number(week) + 1}`}>
+          {nextSibling ? (
+            <Link className="btn ghost" to={`/reading/${nextSibling.id}`}>
+              同周另一篇
+            </Link>
+          ) : data.week < 12 ? (
+            <Link className="btn ghost" to={`/reading/week-${data.week + 1}`}>
               下一周短文
             </Link>
           ) : null}

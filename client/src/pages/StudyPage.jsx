@@ -67,7 +67,13 @@ export default function StudyPage({ mode }) {
     <div className="page">
       <header className="page-head">
         <h1>{mode === 'learn' ? '学新词' : '复习'}</h1>
-        <p>{meta || (mode === 'learn' ? '扩大岗位有效词量' : '巩固已学，避免遗忘')}</p>
+        <p>
+          {meta
+            ? `${meta} · 例句用「看 / 背 / 写」练整句`
+            : mode === 'learn'
+              ? '认词翻面评分；例句用「看 / 背 / 写」练整句'
+              : '到期复习；例句用「看 / 背 / 写」巩固表达'}
+        </p>
       </header>
 
       {error ? <p className="error">{error}</p> : null}

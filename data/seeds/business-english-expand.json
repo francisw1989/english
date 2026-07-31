@@ -1,0 +1,4734 @@
+[
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "chair the meeting",
+    "phonetic": "",
+    "meaning_cn": "主持会议",
+    "example_en": "I will chair the meeting on Thursday to review the GIS tender submission timeline.",
+    "example_cn": "我将在周四主持会议，审议GIS投标提交时间表。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "call a meeting",
+    "phonetic": "",
+    "meaning_cn": "召开会议",
+    "example_en": "Can we call a meeting with procurement to clarify the utility asset data requirements?",
+    "example_cn": "我们能否与采购部门召开会议，澄清公用事业资产数据要求？",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "adjourn",
+    "phonetic": "",
+    "meaning_cn": "休会；延期",
+    "example_en": "Let's adjourn the session and reconvene once the legal team reviews the contract clause.",
+    "example_cn": "我们先休会，待法务团队审阅合同条款后再继续。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "take the minutes",
+    "phonetic": "",
+    "meaning_cn": "做会议记录",
+    "example_en": "Could you take the minutes and capture the action items from today's pipeline review?",
+    "example_cn": "能否请你做会议记录，并记下今天商机复盘会的行动项？",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "AOB",
+    "phonetic": "",
+    "meaning_cn": "其他事项（Any Other Business）",
+    "example_en": "Please leave ten minutes at the end for AOB before we close the call.",
+    "example_cn": "请在结束通话前预留十分钟讨论其他事项（AOB）。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "apologies for absence",
+    "phonetic": "",
+    "meaning_cn": "请假缺席说明",
+    "example_en": "Apologies for absence from our technical director, who is attending a utility conference this week.",
+    "example_cn": "技术总监本周参加公用事业行业会议，特此说明请假缺席。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "move on to",
+    "phonetic": "",
+    "meaning_cn": "进入（下一议题）",
+    "example_en": "Let's move on to the commercial terms once we finish the technical evaluation matrix.",
+    "example_cn": "完成技术评估矩阵后，我们进入商务条款议题。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "wrap up",
+    "phonetic": "",
+    "meaning_cn": "总结收尾",
+    "example_en": "I'll wrap up with a summary of next steps and owners for each deliverable.",
+    "example_cn": "我来做个收尾，汇总各交付物的下一步行动和负责人。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "on the same page",
+    "phonetic": "",
+    "meaning_cn": "达成一致理解",
+    "example_en": "We need to get procurement and engineering on the same page before the bid deadline.",
+    "example_cn": "投标截止前，我们需要让采购与工程团队达成一致理解。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "raise a point",
+    "phonetic": "",
+    "meaning_cn": "提出观点",
+    "example_en": "May I raise a point about the GIS data format in the tender specification?",
+    "example_cn": "关于招标文件中的GIS数据格式，我想提一点意见。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "come to a consensus",
+    "phonetic": "",
+    "meaning_cn": "达成共识",
+    "example_en": "The steering committee must come to a consensus on the preferred vendor shortlist.",
+    "example_cn": "指导委员会必须在入围供应商名单上达成共识。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "agree to disagree",
+    "phonetic": "",
+    "meaning_cn": "求同存异",
+    "example_en": "On pricing strategy we may have to agree to disagree and escalate to leadership.",
+    "example_cn": "在定价策略上我们可能只能求同存异，并上报管理层。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "brainstorm",
+    "phonetic": "",
+    "meaning_cn": "头脑风暴",
+    "example_en": "Let's brainstorm ways to differentiate our outage management solution in the pitch.",
+    "example_cn": "我们来头脑风暴一下，如何在推介中突出停电管理方案的差异化。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "round-table discussion",
+    "phonetic": "",
+    "meaning_cn": "圆桌讨论",
+    "example_en": "We scheduled a round-table discussion with regional utilities next month.",
+    "example_cn": "我们已安排下月与区域公用事业公司举行圆桌讨论。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "teleconference",
+    "phonetic": "",
+    "meaning_cn": "电话会议",
+    "example_en": "The teleconference with the Middle East client starts at 3 p.m. GMT.",
+    "example_cn": "与中东客户的电话会议将于格林威治时间下午3点开始。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "videoconference",
+    "phonetic": "",
+    "meaning_cn": "视频会议",
+    "example_en": "Please join the videoconference link to walk through the SCADA integration demo.",
+    "example_cn": "请通过视频会议链接加入，演示SCADA集成方案。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "dial in",
+    "phonetic": "",
+    "meaning_cn": "拨入（会议）",
+    "example_en": "Remote engineers can dial in using the bridge number on the calendar invite.",
+    "example_cn": "远程工程师可通过日历邀请中的桥接号码拨入会议。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "mute yourself",
+    "phonetic": "",
+    "meaning_cn": "静音",
+    "example_en": "Please mute yourself when you are not speaking to reduce background noise.",
+    "example_cn": "发言以外的时间请静音，以减少背景噪音。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "screen share",
+    "phonetic": "",
+    "meaning_cn": "共享屏幕",
+    "example_en": "I'll screen share the KPI dashboard during the quarterly business review.",
+    "example_cn": "季度业务回顾中我将共享屏幕展示KPI看板。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "recap",
+    "phonetic": "",
+    "meaning_cn": "扼要重述",
+    "example_en": "To recap, the client requested a revised SLA before contract signature.",
+    "example_cn": "扼要重述一下，客户在签约前要求修订服务水平协议。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "action plan",
+    "phonetic": "",
+    "meaning_cn": "行动计划",
+    "example_en": "We drafted an action plan to close the remaining gaps in the RFP response.",
+    "example_cn": "我们已拟定行动计划，以补齐招标文件回应中的遗留缺口。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "assign ownership",
+    "phonetic": "",
+    "meaning_cn": "指定责任人",
+    "example_en": "Let's assign ownership for each open issue before we send the follow-up email.",
+    "example_cn": "发送跟进邮件前，我们先为每个未决问题指定责任人。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "deadline",
+    "phonetic": "",
+    "meaning_cn": "截止日期",
+    "example_en": "The tender submission deadline is Friday at 5 p.m. local time.",
+    "example_cn": "投标提交截止时间为本周五当地时间下午5点。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "extension",
+    "phonetic": "",
+    "meaning_cn": "延期（期限）",
+    "example_en": "We requested a one-week extension because the GIS layer files arrived late.",
+    "example_cn": "因GIS图层文件迟至，我们申请延长期限一周。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "tentative",
+    "phonetic": "",
+    "meaning_cn": "暂定的",
+    "example_en": "This delivery date is tentative until the factory confirms production capacity.",
+    "example_cn": "在工厂确认产能之前，该交付日期仅为暂定。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "firm up",
+    "phonetic": "",
+    "meaning_cn": "敲定；落实",
+    "example_en": "We need to firm up the implementation schedule before the kickoff call.",
+    "example_cn": "启动电话会前，我们需要敲定实施进度表。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "pencil in",
+    "phonetic": "",
+    "meaning_cn": "暂定安排",
+    "example_en": "Can we pencil in a site visit for the second week of next month?",
+    "example_cn": "能否暂定安排在下月第二周进行现场考察？",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "availability",
+    "phonetic": "",
+    "meaning_cn": "可参加时间/档期",
+    "example_en": "Please share your availability for a technical deep dive with the utility team.",
+    "example_cn": "请告知您与公用事业团队进行技术深度研讨的可参加时间。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "time zone",
+    "phonetic": "",
+    "meaning_cn": "时区",
+    "example_en": "Note the time zone difference when scheduling calls with our European partners.",
+    "example_cn": "与欧洲伙伴安排通话时请注意时区差异。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "as per",
+    "phonetic": "",
+    "meaning_cn": "根据；按照",
+    "example_en": "As per our agreement, the revised quotation will be sent by close of business today.",
+    "example_cn": "根据我们的约定，修订版报价将于今日下班前发出。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "kindly note",
+    "phonetic": "",
+    "meaning_cn": "请注意",
+    "example_en": "Kindly note that the pricing in the attachment excludes import duties.",
+    "example_cn": "请注意，附件中的报价不含进口关税。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please be informed",
+    "phonetic": "",
+    "meaning_cn": "敬请知悉",
+    "example_en": "Please be informed that the tender opening has been postponed to next Tuesday.",
+    "example_cn": "敬请知悉，开标已推迟至下周二。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "for your kind attention",
+    "phonetic": "",
+    "meaning_cn": "提请您关注",
+    "example_en": "For your kind attention, the compliance certificate expires at the end of this month.",
+    "example_cn": "提请您关注，合规证书将于本月底到期。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "look forward to hearing from you",
+    "phonetic": "",
+    "meaning_cn": "期待您的回复",
+    "example_en": "I have attached the draft contract and look forward to hearing from you.",
+    "example_cn": "随信附上合同草案，期待您的回复。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "at your convenience",
+    "phonetic": "",
+    "meaning_cn": "在您方便时",
+    "example_en": "Please review the proposal at your convenience and share any comments.",
+    "example_cn": "请在您方便时审阅方案并反馈意见。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "as a matter of urgency",
+    "phonetic": "",
+    "meaning_cn": "紧急事项",
+    "example_en": "We need the signed NDA as a matter of urgency before sharing the source code.",
+    "example_cn": "分享源代码前，我们需要紧急取得已签署的保密协议。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "please disregard",
+    "phonetic": "",
+    "meaning_cn": "请忽略",
+    "example_en": "Please disregard my earlier email; the correct tender reference number is attached.",
+    "example_cn": "请忽略我之前的邮件，正确的招标编号见附件。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "revised version",
+    "phonetic": "",
+    "meaning_cn": "修订版",
+    "example_en": "I am sending a revised version of the technical proposal with updated GIS schemas.",
+    "example_cn": "现发送更新了GIS模式的技术方案修订版。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "clean copy",
+    "phonetic": "",
+    "meaning_cn": "清稿；干净版本",
+    "example_en": "Once you approve the tracked changes, I will circulate a clean copy to the client.",
+    "example_cn": "您批准修订痕迹后，我会向客户传阅清稿版本。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "tracked changes",
+    "phonetic": "",
+    "meaning_cn": "修订痕迹",
+    "example_en": "Please review the contract with tracked changes and return comments by Friday.",
+    "example_cn": "请审阅带修订痕迹的合同，并于周五前返回意见。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "in due course",
+    "phonetic": "",
+    "meaning_cn": "届时；适时",
+    "example_en": "The audit report will be shared with stakeholders in due course.",
+    "example_cn": "审计报告将在适当时候分享给相关利益方。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "hereinafter",
+    "phonetic": "",
+    "meaning_cn": "以下；在下文",
+    "example_en": "ABC Power Solutions, hereinafter referred to as the Supplier, agrees to the terms below.",
+    "example_cn": "ABC电力解决方案公司（以下称为供应商）同意以下条款。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "pursuant to",
+    "phonetic": "",
+    "meaning_cn": "依据；按照",
+    "example_en": "Pursuant to clause 4.2, payment is due within thirty days of delivery.",
+    "example_cn": "依据第4.2条，款项应在交付后三十日内支付。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "revert",
+    "phonetic": "",
+    "meaning_cn": "回复（商务邮件）",
+    "example_en": "Please revert with your approval once legal completes the final review.",
+    "example_cn": "法务完成终稿审阅后，请回复告知审批结果。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "come back with",
+    "phonetic": "",
+    "meaning_cn": "带着…回复",
+    "example_en": "Our solutions architect will come back with a revised integration timeline tomorrow.",
+    "example_cn": "我们的解决方案架构师明天会带着修订后的集成时间表回复。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "copy in",
+    "phonetic": "",
+    "meaning_cn": "抄送某人",
+    "example_en": "Please copy in our project manager on all tender-related correspondence.",
+    "example_cn": "所有与招标相关的往来邮件请抄送项目经理。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "soft copy",
+    "phonetic": "",
+    "meaning_cn": "电子版",
+    "example_en": "Kindly submit a soft copy of the bid bond via the procurement portal.",
+    "example_cn": "请通过采购门户提交投标保证金的电子版。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "hard copy",
+    "phonetic": "",
+    "meaning_cn": "纸质版",
+    "example_en": "The RFP requires one hard copy of the financial statements sealed in an envelope.",
+    "example_cn": "招标文件要求将一份纸质财务报表密封在信封内提交。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "attachment",
+    "phonetic": "",
+    "meaning_cn": "附件",
+    "example_en": "The attachment contains the geospatial data samples requested in your RFQ.",
+    "example_cn": "附件包含贵方询价单所要求的地理空间数据样例。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "zip file",
+    "phonetic": "",
+    "meaning_cn": "压缩文件",
+    "example_en": "I uploaded a zip file with the CAD drawings and metadata for your review.",
+    "example_cn": "我已上传包含CAD图纸和元数据的压缩文件供您审阅。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "catch up",
+    "phonetic": "",
+    "meaning_cn": "同步近况；赶上",
+    "example_en": "Let's catch up after the trade show to discuss qualified leads from the event.",
+    "example_cn": "展会结束后我们同步一下，讨论现场获得的合格线索。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "touch base with",
+    "phonetic": "",
+    "meaning_cn": "与…简单联系",
+    "example_en": "I'll touch base with the channel partner about the Middle East rollout plan.",
+    "example_cn": "我会与渠道伙伴简单联系，沟通中东市场铺开计划。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "run it by",
+    "phonetic": "",
+    "meaning_cn": "征求…意见",
+    "example_en": "I'd like to run it by our legal team before we commit to the exclusivity clause.",
+    "example_cn": "在承诺排他条款之前，我想先征求法务团队的意见。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "keep in the loop",
+    "phonetic": "",
+    "meaning_cn": "让…知情",
+    "example_en": "Please keep the regional sales director in the loop on all account updates.",
+    "example_cn": "所有客户动态请让区域销售总监随时知情。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "drop me a line",
+    "phonetic": "",
+    "meaning_cn": "给我写封短信/邮件",
+    "example_en": "Drop me a line once you confirm the utility's budget approval status.",
+    "example_cn": "确认公用事业方预算审批状态后，请给我写封邮件。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "get the ball rolling",
+    "phonetic": "",
+    "meaning_cn": "启动；开个头",
+    "example_en": "Signing the LOI will help us get the ball rolling on the pilot deployment.",
+    "example_cn": "签署意向书有助于启动试点部署工作。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "go the extra mile",
+    "phonetic": "",
+    "meaning_cn": "多付出一步",
+    "example_en": "Our field team went the extra mile to complete the site survey ahead of schedule.",
+    "example_cn": "现场团队多付出一步，提前完成了现场勘测。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "manage expectations",
+    "phonetic": "",
+    "meaning_cn": "管理预期",
+    "example_en": "We need to manage expectations on go-live dates given the custom GIS migration.",
+    "example_cn": "鉴于定制GIS迁移，我们需要管理好上线日期的预期。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "set expectations",
+    "phonetic": "",
+    "meaning_cn": "设定预期",
+    "example_en": "At the kickoff, we will set expectations for milestones and communication cadence.",
+    "example_cn": "启动会上我们将设定里程碑和沟通节奏的预期。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "under the weather",
+    "phonetic": "",
+    "meaning_cn": "身体不适",
+    "example_en": "I'm under the weather today, so James will lead the client demo on my behalf.",
+    "example_cn": "我今天身体不适，James将代我主持客户演示。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "bandwidth",
+    "phonetic": "",
+    "meaning_cn": "精力/可用时间（比喻）",
+    "example_en": "I don't have the bandwidth this week to rewrite the entire executive summary.",
+    "example_cn": "本周我没有足够精力重写整份执行摘要。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "ping someone",
+    "phonetic": "",
+    "meaning_cn": "提醒/联系某人",
+    "example_en": "Could you ping someone on the procurement team about the missing bid document?",
+    "example_cn": "能否提醒采购团队某位同事，询问缺失的投标文件？",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "synergy",
+    "phonetic": "",
+    "meaning_cn": "协同效应",
+    "example_en": "The partnership creates synergy between our GIS platform and their meter data analytics.",
+    "example_cn": "这次合作在我们GIS平台与对方电表数据分析之间形成协同效应。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "takeaway",
+    "phonetic": "",
+    "meaning_cn": "会议要点/收获",
+    "example_en": "My main takeaway from the debrief is that price sensitivity remains high.",
+    "example_cn": "复盘会我的主要收获是客户对价格仍然非常敏感。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "parking lot",
+    "phonetic": "",
+    "meaning_cn": "（会议）暂存议题",
+    "example_en": "Let's put the API licensing question in the parking lot and revisit it offline.",
+    "example_cn": "API授权问题先暂存，会后再单独讨论。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "icebreaker",
+    "phonetic": "",
+    "meaning_cn": "破冰活动",
+    "example_en": "We opened with a brief icebreaker before diving into the tender requirements.",
+    "example_cn": "讨论招标要求前，我们先做了简短的破冰活动。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "small talk",
+    "phonetic": "",
+    "meaning_cn": "寒暄",
+    "example_en": "A little small talk about local grid modernization helped build rapport with the client.",
+    "example_cn": "关于本地电网现代化的一点寒暄，有助于与客户建立融洽关系。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "rapport building",
+    "phonetic": "",
+    "meaning_cn": "建立融洽关系",
+    "example_en": "Consistent rapport building with the technical buyer accelerated the evaluation process.",
+    "example_cn": "持续与技术买方建立融洽关系，加快了评估流程。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "courtesy call",
+    "phonetic": "",
+    "meaning_cn": "礼节性拜访/电话",
+    "example_en": "I made a courtesy call to thank the client for shortlisting us in the tender.",
+    "example_cn": "我打了个礼节性电话，感谢客户将我们列入招标入围名单。",
+    "tags": [
+      "biz",
+      "comms"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "courtesy copy",
+    "phonetic": "",
+    "meaning_cn": "礼貌抄送（CC）",
+    "example_en": "Send a courtesy copy of the proposal to the client's assistant for their records.",
+    "example_cn": "请将方案礼貌抄送给客户助理留档。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "for internal use only",
+    "phonetic": "",
+    "meaning_cn": "仅供内部使用",
+    "example_en": "This pricing model is for internal use only and must not be shared externally.",
+    "example_cn": "此定价模型仅供内部使用，不得对外分享。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "do not distribute",
+    "phonetic": "",
+    "meaning_cn": "请勿外传",
+    "example_en": "The draft roadmap is marked do not distribute until the board approves it.",
+    "example_cn": "路线图草案标注请勿外传，待董事会批准后再发布。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "B2B",
+    "phonetic": "",
+    "meaning_cn": "企业对企业",
+    "example_en": "Our B2B sales model focuses on long-cycle utility and government contracts.",
+    "example_cn": "我们的B2B销售模式侧重长周期的公用事业和政府合同。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "B2C",
+    "phonetic": "",
+    "meaning_cn": "企业对消费者",
+    "example_en": "Unlike B2C campaigns, our B2B outreach targets procurement and engineering leaders.",
+    "example_cn": "与B2C营销不同，我们的B2B触达面向采购和工程负责人。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "ICP",
+    "phonetic": "",
+    "meaning_cn": "理想客户画像（Ideal Customer Profile）",
+    "example_en": "Our ICP includes mid-size utilities investing in advanced metering infrastructure.",
+    "example_cn": "我们的理想客户画像是投资先进计量基础设施的中型公用事业公司。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "buyer persona",
+    "phonetic": "",
+    "meaning_cn": "买方画像",
+    "example_en": "We updated the buyer persona for the head of grid operations in North America.",
+    "example_cn": "我们更新了北美电网运营负责人的买方画像。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "sales funnel",
+    "phonetic": "",
+    "meaning_cn": "销售漏斗",
+    "example_en": "Three qualified opportunities moved to the proposal stage in our sales funnel this month.",
+    "example_cn": "本月有三条合格商机进入销售漏斗的方案阶段。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "sales cycle",
+    "phonetic": "",
+    "meaning_cn": "销售周期",
+    "example_en": "Enterprise utility deals typically extend the sales cycle to twelve months or more.",
+    "example_cn": "企业级公用事业项目通常将销售周期延长至十二个月或更久。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "sales cadence",
+    "phonetic": "",
+    "meaning_cn": "销售触达节奏",
+    "example_en": "We adjusted our sales cadence to include a technical check-in every two weeks.",
+    "example_cn": "我们调整了销售触达节奏，改为每两周进行一次技术跟进。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "outbound",
+    "phonetic": "",
+    "meaning_cn": "外呼/主动开拓",
+    "example_en": "Our outbound team is targeting utilities upgrading their distribution management systems.",
+    "example_cn": "外呼团队正在开拓升级配电管理系统的公用事业客户。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "inbound",
+    "phonetic": "",
+    "meaning_cn": "获客流入/被动线索",
+    "example_en": "Inbound leads from the white paper download converted at a higher rate last quarter.",
+    "example_cn": "上季度白皮书下载带来的被动线索转化率更高。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "cold email",
+    "phonetic": "",
+    "meaning_cn": "陌生开发邮件",
+    "example_en": "I sent a cold email introducing our GIS asset inspection solution to the tender manager.",
+    "example_cn": "我向招标经理发送了一封陌生开发邮件，介绍我们的GIS资产巡检方案。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "warm lead",
+    "phonetic": "",
+    "meaning_cn": "暖线索",
+    "example_en": "The webinar attendee is a warm lead who already uses a competing SCADA platform.",
+    "example_cn": "这位研讨会参与者是暖线索，已在用竞品SCADA平台。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "hot lead",
+    "phonetic": "",
+    "meaning_cn": "热线索",
+    "example_en": "The RFP invitation makes this account a hot lead for our regional team.",
+    "example_cn": "收到招标邀请使该客户成为我们区域团队的热线索。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "lead qualification",
+    "phonetic": "",
+    "meaning_cn": "线索筛选",
+    "example_en": "Lead qualification confirmed budget authority and a Q3 decision timeline.",
+    "example_cn": "线索筛选确认了预算权限和第三季度决策时间表。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "MQL",
+    "phonetic": "",
+    "meaning_cn": "市场合格线索",
+    "example_en": "The utility director who downloaded our case study is now an MQL in Salesforce.",
+    "example_cn": "下载我们案例研究的公用事业总监现已成为Salesforce中的市场合格线索。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "SQL",
+    "phonetic": "",
+    "meaning_cn": "销售合格线索",
+    "example_en": "After discovery, the opportunity was promoted from MQL to SQL in the CRM.",
+    "example_cn": "需求挖掘后，该商机在CRM中从市场合格线索升级为销售合格线索。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "discovery",
+    "phonetic": "",
+    "meaning_cn": "需求挖掘",
+    "example_en": "During discovery we learned their priority is reducing outage restoration time.",
+    "example_cn": "需求挖掘中我们了解到，他们的首要目标是缩短停电恢复时间。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "demo",
+    "phonetic": "",
+    "meaning_cn": "产品演示",
+    "example_en": "We scheduled a live demo of the outage map module for next Wednesday.",
+    "example_cn": "我们已安排下周三进行停电地图模块的现场演示。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "churn",
+    "phonetic": "",
+    "meaning_cn": "客户流失",
+    "example_en": "Poor post-sale support increased churn among small municipal utility clients.",
+    "example_cn": "售后支持不足导致小型市政公用事业客户流失上升。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "retention",
+    "phonetic": "",
+    "meaning_cn": "客户留存",
+    "example_en": "Our retention strategy includes quarterly business reviews with key accounts.",
+    "example_cn": "我们的客户留存策略包括与大客户进行季度业务回顾。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "key account management",
+    "phonetic": "",
+    "meaning_cn": "大客户管理",
+    "example_en": "Key account management ensures dedicated support for our top three utility clients.",
+    "example_cn": "大客户管理为排名前三的公用事业客户提供专属支持。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "account mapping",
+    "phonetic": "",
+    "meaning_cn": "客户关系图梳理",
+    "example_en": "Account mapping revealed a new influencer in the client's digital transformation office.",
+    "example_cn": "客户关系图梳理发现客户数字化转型办公室有一位新的影响决策者。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "objection handling",
+    "phonetic": "",
+    "meaning_cn": "异议处理",
+    "example_en": "Strong objection handling turned their concern about data sovereignty into a pilot offer.",
+    "example_cn": "有效的异议处理将他们对数据主权的顾虑转化为试点方案。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "feature dumping",
+    "phonetic": "",
+    "meaning_cn": "堆砌功能（贬）",
+    "example_en": "Avoid feature dumping in the demo and focus on the client's stated pain points.",
+    "example_cn": "演示中避免堆砌功能，应聚焦客户已表达的痛点。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "quota",
+    "phonetic": "",
+    "meaning_cn": "销售配额",
+    "example_en": "She exceeded her quarterly quota by closing two major grid modernization deals.",
+    "example_cn": "她通过签下两笔大型电网现代化项目超额完成季度销售配额。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "forecast",
+    "phonetic": "",
+    "meaning_cn": "销售预测",
+    "example_en": "The sales forecast assumes three tenders will convert before year-end.",
+    "example_cn": "销售预测假设年底前有三项招标能够转化。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "pipeline review",
+    "phonetic": "",
+    "meaning_cn": "商机复盘会",
+    "example_en": "In tomorrow's pipeline review we will prioritize deals closing this quarter.",
+    "example_cn": "明天的商机复盘会将本季度有望成交的项目优先排序。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "stage",
+    "phonetic": "",
+    "meaning_cn": "销售阶段",
+    "example_en": "This opportunity moved to the negotiation stage after the technical score was published.",
+    "example_cn": "技术评分公布后，该商机进入谈判阶段。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "closed-won",
+    "phonetic": "",
+    "meaning_cn": "赢单",
+    "example_en": "We marked the Southeast Asia contract as closed-won after receiving the purchase order.",
+    "example_cn": "收到采购订单后，我们将东南亚合同标记为赢单。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "closed-lost",
+    "phonetic": "",
+    "meaning_cn": "丢单",
+    "example_en": "The deal was closed-lost because the incumbent vendor matched our pricing.",
+    "example_cn": "因在位供应商匹配了我们的报价，该项目标记为丢单。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "win rate",
+    "phonetic": "",
+    "meaning_cn": "赢单率",
+    "example_en": "Our win rate improved after we invested in better tender response templates.",
+    "example_cn": "改进投标回应模板后，我们的赢单率有所提升。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "differentiation",
+    "phonetic": "",
+    "meaning_cn": "差异化",
+    "example_en": "Our differentiation lies in native GIS integration and faster deployment timelines.",
+    "example_cn": "我们的差异化在于原生GIS集成和更短的部署周期。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "go-to-market",
+    "phonetic": "",
+    "meaning_cn": "上市策略（GTM）",
+    "example_en": "The go-to-market plan targets utilities in markets opening to private competition.",
+    "example_cn": "上市策略面向开放民营竞争的公用事业市场。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "channel partner",
+    "phonetic": "",
+    "meaning_cn": "渠道伙伴",
+    "example_en": "We signed a channel partner in Brazil to support local tender compliance.",
+    "example_cn": "我们在巴西签约渠道伙伴，以支持本地招标合规。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "reseller",
+    "phonetic": "",
+    "meaning_cn": "分销商/转售商",
+    "example_en": "The reseller will handle first-line support for smaller municipal accounts.",
+    "example_cn": "分销商将为较小的市政客户承担一线支持。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "system integrator",
+    "phonetic": "",
+    "meaning_cn": "系统集成商",
+    "example_en": "The system integrator will connect our platform to the client's legacy billing system.",
+    "example_cn": "系统集成商将把我们的平台与客户遗留计费系统对接。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "influencer",
+    "phonetic": "",
+    "meaning_cn": "影响决策者",
+    "example_en": "The grid planning manager is a key influencer though not the economic buyer.",
+    "example_cn": "电网规划经理是关键影响决策者，但不是经济买方。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "blocker",
+    "phonetic": "",
+    "meaning_cn": "阻碍者",
+    "example_en": "The IT security officer became a blocker until we provided the penetration test report.",
+    "example_cn": "在我们提供渗透测试报告前，IT安全负责人成为阻碍者。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "economic buyer",
+    "phonetic": "",
+    "meaning_cn": "经济买方",
+    "example_en": "We need a meeting with the economic buyer to confirm capex approval.",
+    "example_cn": "我们需要与经济买方会面，确认资本支出审批。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "technical buyer",
+    "phonetic": "",
+    "meaning_cn": "技术买方",
+    "example_en": "The technical buyer requested a proof of concept on live feeder data.",
+    "example_cn": "技术买方要求在真实馈线数据上进行概念验证。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "user buyer",
+    "phonetic": "",
+    "meaning_cn": "用户买方",
+    "example_en": "Field dispatchers, as the user buyer, care most about mobile app reliability.",
+    "example_cn": "作为用户买方，现场调度员最关心移动应用的可靠性。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "procurement",
+    "phonetic": "",
+    "meaning_cn": "采购",
+    "example_en": "Procurement asked us to resubmit the bid with itemized pricing by line.",
+    "example_cn": "采购部门要求我们就分项报价重新提交投标文件。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "vendor",
+    "phonetic": "",
+    "meaning_cn": "供应商",
+    "example_en": "The utility invited each vendor to present their outage analytics capabilities.",
+    "example_cn": "公用事业公司邀请各供应商展示其停电分析能力。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "shortlist",
+    "phonetic": "",
+    "meaning_cn": "入围名单",
+    "example_en": "We made the shortlist of three vendors for the AMI rollout tender.",
+    "example_cn": "我们入围了AMI推广招标的三家供应商名单。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "beauty parade",
+    "phonetic": "",
+    "meaning_cn": "供应商比选展示",
+    "example_en": "The beauty parade next week will include live product demos from all finalists.",
+    "example_cn": "下周的供应商比选展示将包括所有入围方的现场产品演示。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "pitch",
+    "phonetic": "",
+    "meaning_cn": "推介；路演",
+    "example_en": "Our pitch emphasized ROI from reduced truck rolls and faster fault location.",
+    "example_cn": "我们的推介重点强调减少出车次数和加快故障定位的投资回报。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "pitch deck",
+    "phonetic": "",
+    "meaning_cn": "推介幻灯片",
+    "example_en": "I updated the pitch deck with customer testimonials from two European utilities.",
+    "example_cn": "我已用两家欧洲公用事业公司的客户评价更新推介幻灯片。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "leave-behind",
+    "phonetic": "",
+    "meaning_cn": "会后留下的材料",
+    "example_en": "Please bring a leave-behind one-pager summarizing our implementation methodology.",
+    "example_cn": "请带上会后留下的一页纸材料，概述我们的实施方法。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "next steps",
+    "phonetic": "",
+    "meaning_cn": "下一步行动",
+    "example_en": "Our next steps are to finalize pricing and schedule the technical workshop.",
+    "example_cn": "我们的下一步是敲定报价并安排技术研讨会。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "call to action",
+    "phonetic": "",
+    "meaning_cn": "行动号召（CTA）",
+    "example_en": "End the proposal with a clear call to action to book a discovery workshop.",
+    "example_cn": "在方案末尾加入明确的行动号召，邀请客户预约需求挖掘研讨会。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "value add",
+    "phonetic": "",
+    "meaning_cn": "附加价值",
+    "example_en": "Free GIS data cleansing during rollout is a strong value add for this deal.",
+    "example_cn": "推广期间免费提供GIS数据清洗是本单的重要附加价值。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "risk mitigation",
+    "phonetic": "",
+    "meaning_cn": "风险缓释",
+    "example_en": "We proposed phased delivery as a risk mitigation strategy for the integration.",
+    "example_cn": "我们提出分阶段交付作为集成项目的风险缓释策略。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "due diligence",
+    "phonetic": "",
+    "meaning_cn": "尽职调查",
+    "example_en": "The client's due diligence included reference calls with three existing utility customers.",
+    "example_cn": "客户的尽职调查包括与三家现有公用事业客户的参考通话。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "compliance check",
+    "phonetic": "",
+    "meaning_cn": "合规审查",
+    "example_en": "Legal completed a compliance check on export controls before we shared the firmware.",
+    "example_cn": "分享固件前，法务完成了出口管制的合规审查。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "non-disclosure agreement",
+    "phonetic": "",
+    "meaning_cn": "保密协议（NDA）",
+    "example_en": "Please sign the non-disclosure agreement before we share the detailed architecture diagrams.",
+    "example_cn": "分享详细架构图前，请签署保密协议。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "letter of intent",
+    "phonetic": "",
+    "meaning_cn": "意向书（LOI）",
+    "example_en": "Both parties signed a letter of intent to proceed with the pilot in Q4.",
+    "example_cn": "双方签署意向书，同意在第四季度推进试点。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "service level agreement",
+    "phonetic": "",
+    "meaning_cn": "服务水平协议（SLA）",
+    "example_en": "The service level agreement guarantees 99.9% uptime for the hosted platform.",
+    "example_cn": "服务水平协议保证托管平台99.9%的可用性。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "terms and conditions",
+    "phonetic": "",
+    "meaning_cn": "条款与条件",
+    "example_en": "Review the terms and conditions carefully before accepting the framework agreement.",
+    "example_cn": "接受框架协议前请仔细审阅条款与条件。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "small print",
+    "phonetic": "",
+    "meaning_cn": "细则/附则",
+    "example_en": "The small print limits liability for third-party map data inaccuracies.",
+    "example_cn": "细则条款限制了对第三方地图数据不准确的责任。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "boilerplate",
+    "phonetic": "",
+    "meaning_cn": "标准条款文本",
+    "example_en": "We reused standard boilerplate clauses for confidentiality and governing law.",
+    "example_cn": "我们沿用了保密和适用法律方面的标准条款文本。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "bargaining",
+    "phonetic": "",
+    "meaning_cn": "讨价还价",
+    "example_en": "Please check \"bargaining\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「讨价还价」（bargaining）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "trade-off",
+    "phonetic": "",
+    "meaning_cn": "权衡取舍",
+    "example_en": "Please check \"trade-off\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「权衡取舍」（trade-off）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "counter-proposal",
+    "phonetic": "",
+    "meaning_cn": "反建议",
+    "example_en": "Please check \"counter-proposal\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「反建议」（counter-proposal）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "counteroffer",
+    "phonetic": "",
+    "meaning_cn": "还价",
+    "example_en": "Please check \"counteroffer\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「还价」（counteroffer）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "opening offer",
+    "phonetic": "",
+    "meaning_cn": "开价",
+    "example_en": "Please check \"opening offer\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「开价」（opening offer）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "bottom line",
+    "phonetic": "",
+    "meaning_cn": "底线",
+    "example_en": "Please check \"bottom line\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「底线」（bottom line）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "walk-away point",
+    "phonetic": "",
+    "meaning_cn": "谈判破裂点",
+    "example_en": "Please check \"walk-away point\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「谈判破裂点」（walk-away point）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "leverage",
+    "phonetic": "",
+    "meaning_cn": "筹码；杠杆",
+    "example_en": "Please check \"leverage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「筹码；杠杆」（leverage）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "stalemate",
+    "phonetic": "",
+    "meaning_cn": "僵局",
+    "example_en": "Please check \"stalemate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「僵局」（stalemate）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "impasse",
+    "phonetic": "",
+    "meaning_cn": "僵局",
+    "example_en": "Please check \"impasse\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「僵局」（impasse）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "mediator",
+    "phonetic": "",
+    "meaning_cn": "调解人",
+    "example_en": "Please check \"mediator\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「调解人」（mediator）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "common ground",
+    "phonetic": "",
+    "meaning_cn": "共同点",
+    "example_en": "Please check \"common ground\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「共同点」（common ground）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "mutual benefit",
+    "phonetic": "",
+    "meaning_cn": "互利",
+    "example_en": "Please check \"mutual benefit\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「互利」（mutual benefit）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "goodwill",
+    "phonetic": "",
+    "meaning_cn": "善意；商誉",
+    "example_en": "Please check \"goodwill\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「善意；商誉」（goodwill）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "in good faith",
+    "phonetic": "",
+    "meaning_cn": "善意地",
+    "example_en": "Please check \"in good faith\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「善意地」（in good faith）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "hardball",
+    "phonetic": "",
+    "meaning_cn": "强硬手段",
+    "example_en": "Please check \"hardball\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「强硬手段」（hardball）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "soft skills",
+    "phonetic": "",
+    "meaning_cn": "软技能",
+    "example_en": "Please check \"soft skills\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「软技能」（soft skills）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "probe",
+    "phonetic": "",
+    "meaning_cn": "试探询问",
+    "example_en": "Please check \"probe\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「试探询问」（probe）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "concede",
+    "phonetic": "",
+    "meaning_cn": "让步",
+    "example_en": "Please check \"concede\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「让步」（concede）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "meet halfway",
+    "phonetic": "",
+    "meaning_cn": "各让一步",
+    "example_en": "Please check \"meet halfway\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「各让一步」（meet halfway）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "sweetener",
+    "phonetic": "",
+    "meaning_cn": "额外优惠",
+    "example_en": "Please check \"sweetener\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「额外优惠」（sweetener）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "bundle",
+    "phonetic": "",
+    "meaning_cn": "捆绑销售",
+    "example_en": "Please check \"bundle\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「捆绑销售」（bundle）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "non-binding",
+    "phonetic": "",
+    "meaning_cn": "无约束力的",
+    "example_en": "Please check \"non-binding\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「无约束力的」（non-binding）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "subject to contract",
+    "phonetic": "",
+    "meaning_cn": "以合同为准",
+    "example_en": "Please check \"subject to contract\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「以合同为准」（subject to contract）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "without prejudice",
+    "phonetic": "",
+    "meaning_cn": "不影响权利（法律用语）",
+    "example_en": "Please check \"without prejudice\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「不影响权利（法律用语）」（without prejudice）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "as is",
+    "phonetic": "",
+    "meaning_cn": "按现状",
+    "example_en": "Please check \"as is\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「按现状」（as is）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "best and final offer",
+    "phonetic": "",
+    "meaning_cn": "最终最优报价",
+    "example_en": "Please check \"best and final offer\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「最终最优报价」（best and final offer）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "exclusive",
+    "phonetic": "",
+    "meaning_cn": "独家的",
+    "example_en": "Please check \"exclusive\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「独家的」（exclusive）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "exclusivity",
+    "phonetic": "",
+    "meaning_cn": "独家权",
+    "example_en": "Please check \"exclusivity\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「独家权」（exclusivity）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "right of first refusal",
+    "phonetic": "",
+    "meaning_cn": "优先购买权",
+    "example_en": "Please check \"right of first refusal\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「优先购买权」（right of first refusal）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price list",
+    "phonetic": "",
+    "meaning_cn": "价目表",
+    "example_en": "Please check \"price list\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「价目表」（price list）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "list price",
+    "phonetic": "",
+    "meaning_cn": "目录价",
+    "example_en": "Please check \"list price\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「目录价」（list price）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "net price",
+    "phonetic": "",
+    "meaning_cn": "净价",
+    "example_en": "Please check \"net price\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「净价」（net price）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "gross price",
+    "phonetic": "",
+    "meaning_cn": "毛价",
+    "example_en": "Please check \"gross price\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「毛价」（gross price）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "trade discount",
+    "phonetic": "",
+    "meaning_cn": "商业折扣",
+    "example_en": "Please check \"trade discount\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「商业折扣」（trade discount）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "quantity discount",
+    "phonetic": "",
+    "meaning_cn": "数量折扣",
+    "example_en": "Please check \"quantity discount\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「数量折扣」（quantity discount）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "cash discount",
+    "phonetic": "",
+    "meaning_cn": "现金折扣",
+    "example_en": "Please check \"cash discount\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「现金折扣」（cash discount）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "volume rebate",
+    "phonetic": "",
+    "meaning_cn": "销量返利",
+    "example_en": "Please check \"volume rebate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「销量返利」（volume rebate）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price escalation",
+    "phonetic": "",
+    "meaning_cn": "价格上浮条款",
+    "example_en": "Please check \"price escalation\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「价格上浮条款」（price escalation）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price freeze",
+    "phonetic": "",
+    "meaning_cn": "价格冻结",
+    "example_en": "Please check \"price freeze\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「价格冻结」（price freeze）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "currency fluctuation",
+    "phonetic": "",
+    "meaning_cn": "汇率波动",
+    "example_en": "Please check \"currency fluctuation\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「汇率波动」（currency fluctuation）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "hedging",
+    "phonetic": "",
+    "meaning_cn": "套期保值",
+    "example_en": "Please check \"hedging\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「套期保值」（hedging）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "force majeure",
+    "phonetic": "",
+    "meaning_cn": "不可抗力",
+    "example_en": "Please check \"force majeure\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「不可抗力」（force majeure）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "indemnity",
+    "phonetic": "",
+    "meaning_cn": "赔偿；补偿",
+    "example_en": "Please check \"indemnity\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「赔偿；补偿」（indemnity）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "liability",
+    "phonetic": "",
+    "meaning_cn": "责任；负债",
+    "example_en": "Please check \"liability\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「责任；负债」（liability）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "breach of contract",
+    "phonetic": "",
+    "meaning_cn": "违约",
+    "example_en": "Please check \"breach of contract\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「违约」（breach of contract）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "remedy",
+    "phonetic": "",
+    "meaning_cn": "救济措施",
+    "example_en": "Please check \"remedy\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「救济措施」（remedy）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "arbitration",
+    "phonetic": "",
+    "meaning_cn": "仲裁",
+    "example_en": "Please check \"arbitration\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「仲裁」（arbitration）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "jurisdiction",
+    "phonetic": "",
+    "meaning_cn": "司法管辖",
+    "example_en": "Please check \"jurisdiction\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「司法管辖」（jurisdiction）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "appendix",
+    "phonetic": "",
+    "meaning_cn": "附件（文件）",
+    "example_en": "Please check \"appendix\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「附件（文件）」（appendix）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "schedule",
+    "phonetic": "",
+    "meaning_cn": "附表；进度表",
+    "example_en": "Please check \"schedule\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「附表；进度表」（schedule）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "exhibit",
+    "phonetic": "",
+    "meaning_cn": "附件展件",
+    "example_en": "Please check \"exhibit\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「附件展件」（exhibit）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "counterpart",
+    "phonetic": "",
+    "meaning_cn": "一式文本",
+    "example_en": "Please check \"counterpart\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「一式文本」（counterpart）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "execute a contract",
+    "phonetic": "",
+    "meaning_cn": "签署合同",
+    "example_en": "Please check \"execute a contract\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「签署合同」（execute a contract）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "countersign",
+    "phonetic": "",
+    "meaning_cn": "会签",
+    "example_en": "Please check \"countersign\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「会签」（countersign）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "come into force",
+    "phonetic": "",
+    "meaning_cn": "生效",
+    "example_en": "Please check \"come into force\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「生效」（come into force）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "terminate",
+    "phonetic": "",
+    "meaning_cn": "终止",
+    "example_en": "Please check \"terminate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「终止」（terminate）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "renewal",
+    "phonetic": "",
+    "meaning_cn": "续约",
+    "example_en": "Please check \"renewal\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「续约」（renewal）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "change request",
+    "phonetic": "",
+    "meaning_cn": "变更请求",
+    "example_en": "Please check \"change request\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「变更请求」（change request）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "scope creep",
+    "phonetic": "",
+    "meaning_cn": "范围蔓延",
+    "example_en": "Please check \"scope creep\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「范围蔓延」（scope creep）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "out of scope",
+    "phonetic": "",
+    "meaning_cn": "超出范围",
+    "example_en": "Please check \"out of scope\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「超出范围」（out of scope）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "in scope",
+    "phonetic": "",
+    "meaning_cn": "在范围内",
+    "example_en": "Please check \"in scope\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「在范围内」（in scope）。",
+    "tags": [
+      "biz",
+      "negotiate"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "certificate of quality",
+    "phonetic": "",
+    "meaning_cn": "质量证书",
+    "example_en": "Please check \"certificate of quality\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「质量证书」（certificate of quality）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "inspection certificate",
+    "phonetic": "",
+    "meaning_cn": "检验证书",
+    "example_en": "Please check \"inspection certificate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「检验证书」（inspection certificate）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "insurance policy",
+    "phonetic": "",
+    "meaning_cn": "保险单",
+    "example_en": "Please check \"insurance policy\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「保险单」（insurance policy）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "insurance certificate",
+    "phonetic": "",
+    "meaning_cn": "保险凭证",
+    "example_en": "Please check \"insurance certificate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「保险凭证」（insurance certificate）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "consular invoice",
+    "phonetic": "",
+    "meaning_cn": "领事发票",
+    "example_en": "Please check \"consular invoice\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「领事发票」（consular invoice）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "import license",
+    "phonetic": "",
+    "meaning_cn": "进口许可证",
+    "example_en": "Please check \"import license\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「进口许可证」（import license）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "letter of credit",
+    "phonetic": "",
+    "meaning_cn": "信用证",
+    "example_en": "Please check \"letter of credit\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「信用证」（letter of credit）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "irrevocable",
+    "phonetic": "",
+    "meaning_cn": "不可撤销的",
+    "example_en": "Please check \"irrevocable\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「不可撤销的」（irrevocable）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "confirmed L/C",
+    "phonetic": "",
+    "meaning_cn": "保兑信用证",
+    "example_en": "Please check \"confirmed L/C\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「保兑信用证」（confirmed L/C）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "sight L/C",
+    "phonetic": "",
+    "meaning_cn": "即期信用证",
+    "example_en": "Please check \"sight L/C\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「即期信用证」（sight L/C）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "usance L/C",
+    "phonetic": "",
+    "meaning_cn": "远期信用证",
+    "example_en": "Please check \"usance L/C\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「远期信用证」（usance L/C）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "open account",
+    "phonetic": "",
+    "meaning_cn": "赊销",
+    "example_en": "Please check \"open account\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「赊销」（open account）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "down payment",
+    "phonetic": "",
+    "meaning_cn": "首付款",
+    "example_en": "Please check \"down payment\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「首付款」（down payment）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bank guarantee",
+    "phonetic": "",
+    "meaning_cn": "银行保函",
+    "example_en": "Please check \"bank guarantee\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「银行保函」（bank guarantee）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bid bond",
+    "phonetic": "",
+    "meaning_cn": "投标保函",
+    "example_en": "Please check \"bid bond\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「投标保函」（bid bond）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "standby L/C",
+    "phonetic": "",
+    "meaning_cn": "备用信用证",
+    "example_en": "Please check \"standby L/C\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「备用信用证」（standby L/C）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bill of exchange",
+    "phonetic": "",
+    "meaning_cn": "汇票",
+    "example_en": "Please check \"bill of exchange\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「汇票」（bill of exchange）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "endorsement",
+    "phonetic": "",
+    "meaning_cn": "背书",
+    "example_en": "Please check \"endorsement\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「背书」（endorsement）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "negotiable",
+    "phonetic": "",
+    "meaning_cn": "可转让的",
+    "example_en": "Please check \"negotiable\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「可转让的」（negotiable）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "beneficiary",
+    "phonetic": "",
+    "meaning_cn": "受益人",
+    "example_en": "Please check \"beneficiary\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「受益人」（beneficiary）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "applicant",
+    "phonetic": "",
+    "meaning_cn": "开证申请人",
+    "example_en": "Please check \"applicant\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「开证申请人」（applicant）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "issuing bank",
+    "phonetic": "",
+    "meaning_cn": "开证行",
+    "example_en": "Please check \"issuing bank\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「开证行」（issuing bank）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "advising bank",
+    "phonetic": "",
+    "meaning_cn": "通知行",
+    "example_en": "Please check \"advising bank\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「通知行」（advising bank）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "discrepancy",
+    "phonetic": "",
+    "meaning_cn": "单据不符点",
+    "example_en": "Please check \"discrepancy\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「单据不符点」（discrepancy）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "presentation of documents",
+    "phonetic": "",
+    "meaning_cn": "交单",
+    "example_en": "Please check \"presentation of documents\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「交单」（presentation of documents）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "remittance",
+    "phonetic": "",
+    "meaning_cn": "汇款",
+    "example_en": "Please check \"remittance\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「汇款」（remittance）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "SWIFT",
+    "phonetic": "",
+    "meaning_cn": "环球银行金融电信协会电文",
+    "example_en": "Please check \"SWIFT\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「环球银行金融电信协会电文」（SWIFT）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "bank charges",
+    "phonetic": "",
+    "meaning_cn": "银行费用",
+    "example_en": "Please check \"bank charges\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「银行费用」（bank charges）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "hard currency",
+    "phonetic": "",
+    "meaning_cn": "硬通货",
+    "example_en": "Please check \"hard currency\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「硬通货」（hard currency）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "soft currency",
+    "phonetic": "",
+    "meaning_cn": "软通货",
+    "example_en": "Please check \"soft currency\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「软通货」（soft currency）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "invoice value",
+    "phonetic": "",
+    "meaning_cn": "发票金额",
+    "example_en": "Please check \"invoice value\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「发票金额」（invoice value）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "tariff",
+    "phonetic": "",
+    "meaning_cn": "关税税则",
+    "example_en": "Please check \"tariff\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「关税税则」（tariff）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "credit note",
+    "phonetic": "",
+    "meaning_cn": "贷项通知单/红字发票",
+    "example_en": "Please check \"credit note\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「贷项通知单/红字发票」（credit note）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "debit note",
+    "phonetic": "",
+    "meaning_cn": "借项通知单",
+    "example_en": "Please check \"debit note\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「借项通知单」（debit note）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "statement of account",
+    "phonetic": "",
+    "meaning_cn": "对账单",
+    "example_en": "Please check \"statement of account\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「对账单」（statement of account）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "overdue",
+    "phonetic": "",
+    "meaning_cn": "逾期",
+    "example_en": "Please check \"overdue\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「逾期」（overdue）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "arrears",
+    "phonetic": "",
+    "meaning_cn": "欠款",
+    "example_en": "Please check \"arrears\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「欠款」（arrears）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "creditworthiness",
+    "phonetic": "",
+    "meaning_cn": "信用资质",
+    "example_en": "Please check \"creditworthiness\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「信用资质」（creditworthiness）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "trade finance",
+    "phonetic": "",
+    "meaning_cn": "贸易融资",
+    "example_en": "Please check \"trade finance\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「贸易融资」（trade finance）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "factoring",
+    "phonetic": "",
+    "meaning_cn": "保理",
+    "example_en": "Please check \"factoring\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「保理」（factoring）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "forfeiting",
+    "phonetic": "",
+    "meaning_cn": "福费廷",
+    "example_en": "Please check \"forfeiting\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「福费廷」（forfeiting）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "export credit insurance",
+    "phonetic": "",
+    "meaning_cn": "出口信用保险",
+    "example_en": "Please check \"export credit insurance\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「出口信用保险」（export credit insurance）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "sanction",
+    "phonetic": "",
+    "meaning_cn": "制裁",
+    "example_en": "Please check \"sanction\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「制裁」（sanction）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "embargo",
+    "phonetic": "",
+    "meaning_cn": "禁运",
+    "example_en": "Please check \"embargo\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「禁运」（embargo）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "export control",
+    "phonetic": "",
+    "meaning_cn": "出口管制",
+    "example_en": "Please check \"export control\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「出口管制」（export control）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "dual-use",
+    "phonetic": "",
+    "meaning_cn": "两用物项",
+    "example_en": "Please check \"dual-use\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「两用物项」（dual-use）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "know your customer",
+    "phonetic": "",
+    "meaning_cn": "了解你的客户（KYC）",
+    "example_en": "Please check \"know your customer\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「了解你的客户（KYC）」（know your customer）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "anti-money laundering",
+    "phonetic": "",
+    "meaning_cn": "反洗钱（AML）",
+    "example_en": "Please check \"anti-money laundering\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「反洗钱（AML）」（anti-money laundering）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "compliance officer",
+    "phonetic": "",
+    "meaning_cn": "合规官",
+    "example_en": "Please check \"compliance officer\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「合规官」（compliance officer）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "audit trail",
+    "phonetic": "",
+    "meaning_cn": "审计轨迹",
+    "example_en": "Please check \"audit trail\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「审计轨迹」（audit trail）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "consignment",
+    "phonetic": "",
+    "meaning_cn": "托运货物",
+    "example_en": "Please check \"consignment\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「托运货物」（consignment）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "consignee",
+    "phonetic": "",
+    "meaning_cn": "收货人",
+    "example_en": "Please check \"consignee\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「收货人」（consignee）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "consignor",
+    "phonetic": "",
+    "meaning_cn": "发货人",
+    "example_en": "Please check \"consignor\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「发货人」（consignor）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "carrier",
+    "phonetic": "",
+    "meaning_cn": "承运人",
+    "example_en": "Please check \"carrier\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「承运人」（carrier）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "vessel",
+    "phonetic": "",
+    "meaning_cn": "船舶",
+    "example_en": "Please check \"vessel\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「船舶」（vessel）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "voyage",
+    "phonetic": "",
+    "meaning_cn": "航次",
+    "example_en": "Please check \"voyage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「航次」（voyage）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "container",
+    "phonetic": "",
+    "meaning_cn": "集装箱",
+    "example_en": "Please check \"container\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「集装箱」（container）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FCL",
+    "phonetic": "",
+    "meaning_cn": "整箱运输",
+    "example_en": "Please check \"FCL\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「整箱运输」（FCL）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "LCL",
+    "phonetic": "",
+    "meaning_cn": "拼箱运输",
+    "example_en": "Please check \"LCL\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「拼箱运输」（LCL）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "TEU",
+    "phonetic": "",
+    "meaning_cn": "标准箱（二十尺）",
+    "example_en": "Please check \"TEU\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「标准箱（二十尺）」（TEU）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "pallet",
+    "phonetic": "",
+    "meaning_cn": "托盘",
+    "example_en": "Please check \"pallet\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「托盘」（pallet）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "crate",
+    "phonetic": "",
+    "meaning_cn": "板条箱",
+    "example_en": "Please check \"crate\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「板条箱」（crate）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "wooden case",
+    "phonetic": "",
+    "meaning_cn": "木箱",
+    "example_en": "Please check \"wooden case\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「木箱」（wooden case）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "seal",
+    "phonetic": "",
+    "meaning_cn": "铅封",
+    "example_en": "Please check \"seal\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「铅封」（seal）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "stowage",
+    "phonetic": "",
+    "meaning_cn": "配载",
+    "example_en": "Please check \"stowage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「配载」（stowage）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "transshipment",
+    "phonetic": "",
+    "meaning_cn": "转运",
+    "example_en": "Please check \"transshipment\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「转运」（transshipment）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "ocean freight",
+    "phonetic": "",
+    "meaning_cn": "海运费",
+    "example_en": "Please check \"ocean freight\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「海运费」（ocean freight）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "inland haulage",
+    "phonetic": "",
+    "meaning_cn": "内陆运输",
+    "example_en": "Please check \"inland haulage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「内陆运输」（inland haulage）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "door-to-door",
+    "phonetic": "",
+    "meaning_cn": "门到门",
+    "example_en": "Please check \"door-to-door\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「门到门」（door-to-door）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "door-to-port",
+    "phonetic": "",
+    "meaning_cn": "门到港",
+    "example_en": "Please check \"door-to-port\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「门到港」（door-to-port）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "port-to-port",
+    "phonetic": "",
+    "meaning_cn": "港到港",
+    "example_en": "Please check \"port-to-port\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「港到港」（port-to-port）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "customs clearance",
+    "phonetic": "",
+    "meaning_cn": "清关",
+    "example_en": "Please check \"customs clearance\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「清关」（customs clearance）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "origin",
+    "phonetic": "",
+    "meaning_cn": "原产地",
+    "example_en": "Please check \"origin\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「原产地」（origin）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "destination",
+    "phonetic": "",
+    "meaning_cn": "目的地",
+    "example_en": "Please check \"destination\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「目的地」（destination）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "delivery order",
+    "phonetic": "",
+    "meaning_cn": "提货单（D/O）",
+    "example_en": "Please check \"delivery order\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「提货单（D/O）」（delivery order）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "cargo insurance",
+    "phonetic": "",
+    "meaning_cn": "货物保险",
+    "example_en": "Please check \"cargo insurance\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「货物保险」（cargo insurance）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "all risks",
+    "phonetic": "",
+    "meaning_cn": "一切险",
+    "example_en": "Please check \"all risks\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「一切险」（all risks）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "war risk",
+    "phonetic": "",
+    "meaning_cn": "战争险",
+    "example_en": "Please check \"war risk\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「战争险」（war risk）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "claim",
+    "phonetic": "",
+    "meaning_cn": "索赔",
+    "example_en": "Please check \"claim\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「索赔」（claim）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "damage",
+    "phonetic": "",
+    "meaning_cn": "货损",
+    "example_en": "Please check \"damage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「货损」（damage）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "shortage",
+    "phonetic": "",
+    "meaning_cn": "短少",
+    "example_en": "Please check \"shortage\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「短少」（shortage）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CIP",
+    "phonetic": "",
+    "meaning_cn": "运费和保险费付至",
+    "example_en": "Please check \"CIP\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「运费和保险费付至」（CIP）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CPT",
+    "phonetic": "",
+    "meaning_cn": "运费付至",
+    "example_en": "Please check \"CPT\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「运费付至」（CPT）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "DAP",
+    "phonetic": "",
+    "meaning_cn": "目的地交货",
+    "example_en": "Please check \"DAP\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「目的地交货」（DAP）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FCA",
+    "phonetic": "",
+    "meaning_cn": "货交承运人",
+    "example_en": "Please check \"FCA\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「货交承运人」（FCA）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FAS",
+    "phonetic": "",
+    "meaning_cn": "船边交货",
+    "example_en": "Please check \"FAS\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「船边交货」（FAS）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "CFR",
+    "phonetic": "",
+    "meaning_cn": "成本加运费",
+    "example_en": "Please check \"CFR\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「成本加运费」（CFR）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "multimodal transport",
+    "phonetic": "",
+    "meaning_cn": "多式联运",
+    "example_en": "Please check \"multimodal transport\" carefully before we finalize the commercial terms with the customer.",
+    "example_cn": "在与客户敲定商务条款前，请仔细核对「多式联运」（multimodal transport）。",
+    "tags": [
+      "biz",
+      "logistics"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "agenda item",
+    "phonetic": "",
+    "meaning_cn": "议程事项",
+    "example_en": "The next agenda item covers migration risks for the legacy SCADA interface.",
+    "example_cn": "下一项议程事项讨论遗留SCADA接口的迁移风险。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "slide deck",
+    "phonetic": "",
+    "meaning_cn": "幻灯片组",
+    "example_en": "I trimmed the slide deck to twenty slides for the executive briefing.",
+    "example_cn": "我将幻灯片组精简至二十页，用于高管简报。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "bullet point",
+    "phonetic": "",
+    "meaning_cn": "要点条目",
+    "example_en": "Each bullet point on slide five highlights a quantified customer benefit.",
+    "example_cn": "第五页幻灯片的每个要点条目都突出一项量化的客户收益。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "key message",
+    "phonetic": "",
+    "meaning_cn": "关键信息",
+    "example_en": "Our key message is that the platform pays for itself within eighteen months.",
+    "example_cn": "我们的关键信息是：该平台可在十八个月内收回成本。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "signposting",
+    "phonetic": "",
+    "meaning_cn": "话语指引（演讲）",
+    "example_en": "Good signposting helped the audience follow the three-part implementation roadmap.",
+    "example_cn": "清晰的话语指引帮助听众跟上三阶段实施路线图。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "to sum up",
+    "phonetic": "",
+    "meaning_cn": "总而言之",
+    "example_en": "To sum up, we offer faster deployment, lower TCO, and proven utility references.",
+    "example_cn": "总而言之，我们提供更快部署、更低总拥有成本和经证实的公用事业案例。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "in a nutshell",
+    "phonetic": "",
+    "meaning_cn": "简言之",
+    "example_en": "In a nutshell, the client wants better visibility into underground asset condition.",
+    "example_cn": "简言之，客户希望更清楚地掌握地下资产状况。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "moving on",
+    "phonetic": "",
+    "meaning_cn": "接下来",
+    "example_en": "Moving on, let's review the commercial assumptions in the financial model.",
+    "example_cn": "接下来，我们审阅财务模型中的商务假设。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "as you can see",
+    "phonetic": "",
+    "meaning_cn": "如图所示",
+    "example_en": "As you can see on the map, outage duration dropped after the rollout.",
+    "example_cn": "如图所示，系统上线后停电时长明显下降。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "let me elaborate",
+    "phonetic": "",
+    "meaning_cn": "请允许我展开说明",
+    "example_en": "Let me elaborate on how our API supports real-time feeder switching data.",
+    "example_cn": "请允许我展开说明我们的API如何支持实时馈线切换数据。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "bear with me",
+    "phonetic": "",
+    "meaning_cn": "请稍等/请包涵",
+    "example_en": "Bear with me while I pull up the latest version of the tender compliance matrix.",
+    "example_cn": "请稍等，我正在打开最新版的招标合规矩阵。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "any questions so far",
+    "phonetic": "",
+    "meaning_cn": "目前有问题吗",
+    "example_en": "Any questions so far before we move to the pricing section?",
+    "example_cn": "进入报价部分之前，目前有问题吗？",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "that is a fair point",
+    "phonetic": "",
+    "meaning_cn": "这是个合理观点",
+    "example_en": "That is a fair point about local content rules in the tender evaluation.",
+    "example_cn": "关于招标评估中的本地化要求，这是个合理观点。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "with all due respect",
+    "phonetic": "",
+    "meaning_cn": "恕我直言",
+    "example_en": "With all due respect, their timeline assumes data migration we have not yet scoped.",
+    "example_cn": "恕我直言，他们的时间表假设了尚未界定范围的数据迁移。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "off the top of my head",
+    "phonetic": "",
+    "meaning_cn": "凭记忆粗说",
+    "example_en": "Off the top of my head, the pilot could start within six weeks of contract signing.",
+    "example_cn": "凭记忆粗说，签约后六周内可以启动试点。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "to be frank",
+    "phonetic": "",
+    "meaning_cn": "坦率地说",
+    "example_en": "To be frank, their budget ceiling makes the full module bundle unlikely.",
+    "example_cn": "坦率地说，他们的预算上限使完整模块组合难以实现。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "between you and me",
+    "phonetic": "",
+    "meaning_cn": "私下说",
+    "example_en": "Between you and me, the incumbent vendor is struggling with performance issues.",
+    "example_cn": "私下说，在位供应商正面临性能问题。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "keep me posted",
+    "phonetic": "",
+    "meaning_cn": "随时告知我",
+    "example_en": "Please keep me posted on any changes to the tender submission requirements.",
+    "example_cn": "投标要求如有变动，请随时告知我。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "I appreciate your patience",
+    "phonetic": "",
+    "meaning_cn": "感谢您的耐心",
+    "example_en": "I appreciate your patience while we resolve the licensing question with our partner.",
+    "example_cn": "在我们与合作伙伴解决授权问题时，感谢您的耐心。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "thank you for your time",
+    "phonetic": "",
+    "meaning_cn": "感谢您抽出时间",
+    "example_en": "Thank you for your time today; we will send the revised proposal by Friday.",
+    "example_cn": "感谢您今天抽出时间，我们将于周五发送修订方案。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "looking forward to our cooperation",
+    "phonetic": "",
+    "meaning_cn": "期待合作",
+    "example_en": "Looking forward to our cooperation on the regional smart grid initiative.",
+    "example_cn": "期待我们在区域智能电网倡议上的合作。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "please do not hesitate to contact me",
+    "phonetic": "",
+    "meaning_cn": "请随时联系我",
+    "example_en": "Please do not hesitate to contact me if you need clarification on the SLA terms.",
+    "example_cn": "如对服务水平协议条款需要澄清，请随时联系我。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "pending",
+    "phonetic": "",
+    "meaning_cn": "待定；未决",
+    "example_en": "Final award remains pending until the utility board meets next month.",
+    "example_cn": "最终授标仍待定，需待公用事业董事会下月开会决定。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "forthcoming",
+    "phonetic": "",
+    "meaning_cn": "即将到来的",
+    "example_en": "The forthcoming regulatory changes may affect how we price maintenance services.",
+    "example_cn": "即将到来的监管变化可能影响我们的维护服务定价。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "upcoming",
+    "phonetic": "",
+    "meaning_cn": "即将举行的",
+    "example_en": "Our upcoming webinar will cover GIS best practices for distribution utilities.",
+    "example_cn": "我们即将举行的网络研讨会将介绍配电公用事业的GIS最佳实践。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "overarching",
+    "phonetic": "",
+    "meaning_cn": "总体的；统领的",
+    "example_en": "The overarching goal is to unify asset data across transmission and distribution.",
+    "example_cn": "总体目标是统一输配电资产数据。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "streamline",
+    "phonetic": "",
+    "meaning_cn": "精简优化",
+    "example_en": "We streamlined the tender response process by reusing approved technical annexes.",
+    "example_cn": "我们通过复用已批准的技术附件精简了投标回应流程。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "prioritize",
+    "phonetic": "",
+    "meaning_cn": "优先排序",
+    "example_en": "Let's prioritize integrations that unblock the client's Q1 go-live date.",
+    "example_cn": "我们优先排序能保障客户第一季度上线的集成项。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "escalate an issue",
+    "phonetic": "",
+    "meaning_cn": "上报问题",
+    "example_en": "We had to escalate an issue when the client changed the data format mid-tender.",
+    "example_cn": "客户在招标中途更改数据格式，我们不得不上报问题。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "mitigate",
+    "phonetic": "",
+    "meaning_cn": "减轻；缓解",
+    "example_en": "Dual hosting mitigates the risk of downtime during peak storm season.",
+    "example_cn": "双机托管可减轻风暴高峰季停机的风险。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "facilitate",
+    "phonetic": "",
+    "meaning_cn": "促成；协助",
+    "example_en": "Our customer success team will facilitate workshops between IT and field operations.",
+    "example_cn": "客户成功团队将促成IT与现场运营之间的研讨会。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "liaise with",
+    "phonetic": "",
+    "meaning_cn": "与…联络协调",
+    "example_en": "Please liaise with the local distributor on customs clearance for the hardware shipment.",
+    "example_cn": "请与本地经销商联络协调硬件发货的清关事宜。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "coordinate with",
+    "phonetic": "",
+    "meaning_cn": "与…协调",
+    "example_en": "We need to coordinate with the GIS team before publishing the asset layer updates.",
+    "example_cn": "发布资产图层更新前，我们需要与GIS团队协调。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "align with",
+    "phonetic": "",
+    "meaning_cn": "与…对齐",
+    "example_en": "Our roadmap must align with the client's five-year grid digitization plan.",
+    "example_cn": "我们的路线图须与客户的五年电网数字化计划对齐。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "kick off",
+    "phonetic": "",
+    "meaning_cn": "启动",
+    "example_en": "We will kick off the implementation project immediately after contract execution.",
+    "example_cn": "合同签署后我们将立即启动实施项目。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "roll out",
+    "phonetic": "",
+    "meaning_cn": "推出；铺开",
+    "example_en": "The utility plans to roll out mobile inspection to all districts by December.",
+    "example_cn": "公用事业公司计划到十二月向所有区域推出移动巡检。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "phase in",
+    "phonetic": "",
+    "meaning_cn": "分阶段引入",
+    "example_en": "We will phase in advanced analytics modules after the core platform stabilizes.",
+    "example_cn": "核心平台稳定后，我们将分阶段引入高级分析模块。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "phase out",
+    "phonetic": "",
+    "meaning_cn": "逐步淘汰",
+    "example_en": "The client will phase out the legacy outage phone line over two years.",
+    "example_cn": "客户将在两年内逐步淘汰遗留的停电电话热线。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "handover",
+    "phonetic": "",
+    "meaning_cn": "交接",
+    "example_en": "The handover to the client's operations team is scheduled for March 15.",
+    "example_cn": "向客户运营团队的交接定于3月15日。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "sign-off",
+    "phonetic": "",
+    "meaning_cn": "签批确认",
+    "example_en": "We are awaiting sign-off from the technical buyer on the integration design.",
+    "example_cn": "我们正在等待技术买方对集成设计的签批确认。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "green light",
+    "phonetic": "",
+    "meaning_cn": "批准放行",
+    "example_en": "Leadership gave us the green light to pursue the Latin America framework tender.",
+    "example_cn": "管理层批准我们参与拉丁美洲框架招标。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "red flag",
+    "phonetic": "",
+    "meaning_cn": "警示信号",
+    "example_en": "Missing cybersecurity documentation in the RFP is a red flag for our bid team.",
+    "example_cn": "招标文件缺少网络安全文档，对我们投标团队是警示信号。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "bottleneck",
+    "phonetic": "",
+    "meaning_cn": "瓶颈",
+    "example_en": "Data cleansing has become the bottleneck delaying the GIS migration go-live.",
+    "example_cn": "数据清洗已成为拖延GIS迁移上线的瓶颈。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "workaround",
+    "phonetic": "",
+    "meaning_cn": "变通办法",
+    "example_en": "As a workaround, we export CSV files until the API integration is complete.",
+    "example_cn": "作为变通办法，在API集成完成前我们先导出CSV文件。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "KPI",
+    "phonetic": "",
+    "meaning_cn": "关键绩效指标",
+    "example_en": "Customer satisfaction is a core KPI tracked in our quarterly business reviews.",
+    "example_cn": "客户满意度是季度业务回顾中跟踪的核心KPI。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "milestone review",
+    "phonetic": "",
+    "meaning_cn": "里程碑评审",
+    "example_en": "The milestone review confirmed that UAT will start on schedule next week.",
+    "example_cn": "里程碑评审确认用户验收测试将按计划于下周开始。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "status update",
+    "phonetic": "",
+    "meaning_cn": "进度更新",
+    "example_en": "I'll send a brief status update on the tender response by end of day.",
+    "example_cn": "我会在今天下班前发送投标回应的简要进度更新。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "weekly report",
+    "phonetic": "",
+    "meaning_cn": "周报",
+    "example_en": "My weekly report lists all active opportunities and their current sales stage.",
+    "example_cn": "我的周报列出所有活跃商机及其当前销售阶段。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "monthly report",
+    "phonetic": "",
+    "meaning_cn": "月报",
+    "example_en": "The monthly report shows we are at 78% of quota with one week remaining.",
+    "example_cn": "月报显示距月末还有一周，我们已完成配额的78%。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "executive summary",
+    "phonetic": "",
+    "meaning_cn": "执行摘要",
+    "example_en": "The executive summary highlights three reasons the utility should select our platform.",
+    "example_cn": "执行摘要强调公用事业公司应选择我们平台的三个理由。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "white paper",
+    "phonetic": "",
+    "meaning_cn": "白皮书",
+    "example_en": "Our white paper on grid resilience generated over two hundred inbound leads.",
+    "example_cn": "我们关于电网韧性的白皮书带来了两百多条被动线索。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "testimonial",
+    "phonetic": "",
+    "meaning_cn": "客户评价",
+    "example_en": "We included a testimonial from a major European DSO in the pitch deck.",
+    "example_cn": "我们在推介幻灯片中加入了欧洲大型配电系统运营商的客户评价。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "stakeholder engagement",
+    "phonetic": "",
+    "meaning_cn": "利益相关方沟通",
+    "example_en": "Early stakeholder engagement prevented surprises during the final contract negotiation.",
+    "example_cn": "及早的利益相关方沟通避免了最终合同谈判中的意外。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "change management",
+    "phonetic": "",
+    "meaning_cn": "变革管理",
+    "example_en": "Change management training helped field crews adopt the new mobile workflow.",
+    "example_cn": "变革管理培训帮助现场班组适应新的移动工作流程。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "continuous improvement",
+    "phonetic": "",
+    "meaning_cn": "持续改进",
+    "example_en": "We built continuous improvement into the SLA with quarterly performance reviews.",
+    "example_cn": "我们在服务水平协议中纳入持续改进，并每季度进行绩效评审。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "post-mortem",
+    "phonetic": "",
+    "meaning_cn": "事后复盘",
+    "example_en": "The post-mortem showed our pricing was competitive but the demo lacked GIS context.",
+    "example_cn": "事后复盘显示我们的报价有竞争力，但演示缺少GIS场景。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "root cause",
+    "phonetic": "",
+    "meaning_cn": "根本原因",
+    "example_en": "The root cause of the integration delay was incomplete feeder connectivity data.",
+    "example_cn": "集成延误的根本原因是馈线连接数据不完整。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "customer satisfaction",
+    "phonetic": "",
+    "meaning_cn": "客户满意度",
+    "example_en": "Customer satisfaction scores rose after we added a dedicated success manager.",
+    "example_cn": "配备专属客户成功经理后，客户满意度得分上升。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "voice of customer",
+    "phonetic": "",
+    "meaning_cn": "客户之声",
+    "example_en": "Voice of customer interviews revealed demand for offline map access in rural areas.",
+    "example_cn": "客户之声访谈显示农村地区需要离线地图访问。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "pain point analysis",
+    "phonetic": "",
+    "meaning_cn": "痛点分析",
+    "example_en": "Pain point analysis showed manual outage reporting costs them hours each storm.",
+    "example_cn": "痛点分析表明，每次风暴期间人工上报停电要耗费数小时。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "decision criteria",
+    "phonetic": "",
+    "meaning_cn": "决策标准",
+    "example_en": "The RFP lists interoperability with ESRI as a key decision criteria.",
+    "example_cn": "招标文件将与ESRI的互操作性列为关键决策标准。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "evaluation matrix",
+    "phonetic": "",
+    "meaning_cn": "评估矩阵",
+    "example_en": "We scored highest on reliability in the client's evaluation matrix.",
+    "example_cn": "在客户的评估矩阵中，我们在可靠性项得分最高。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "vendor selection",
+    "phonetic": "",
+    "meaning_cn": "供应商选择",
+    "example_en": "Vendor selection will conclude after site visits and reference checks.",
+    "example_cn": "现场考察和参考核实完成后将确定供应商选择结果。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "award ceremony",
+    "phonetic": "",
+    "meaning_cn": "颁奖仪式（也指授标场合口语）",
+    "example_en": "The award ceremony for the smart meter tender is planned for next Friday.",
+    "example_cn": "智能电表招标的授标仪式计划于下周五举行。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "kickoff call",
+    "phonetic": "",
+    "meaning_cn": "启动电话会",
+    "example_en": "The kickoff call with the client is set for Monday at 9 a.m. their time.",
+    "example_cn": "与客户的启动电话会定于周一上午9点（客户当地时间）。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "debrief",
+    "phonetic": "",
+    "meaning_cn": "复盘会",
+    "example_en": "Let's hold a debrief tomorrow to capture lessons from yesterday's beauty parade.",
+    "example_cn": "明天开复盘会，总结昨天供应商比选展示的得失。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "one-pager",
+    "phonetic": "",
+    "meaning_cn": "一页纸材料",
+    "example_en": "I attached a one-pager summarizing our implementation timeline and team structure.",
+    "example_cn": "我附上了一份一页纸材料，概述实施时间表和团队结构。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "FAQ",
+    "phonetic": "",
+    "meaning_cn": "常见问题",
+    "example_en": "The FAQ on our website answers common questions about tender compliance documentation.",
+    "example_cn": "网站上的FAQ解答了有关招标合规文件的常见问题。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "talk track",
+    "phonetic": "",
+    "meaning_cn": "话术脚本",
+    "example_en": "Update the talk track to address the new cybersecurity requirements in the RFP.",
+    "example_cn": "请更新话术脚本，回应招标文件中的新网络安全要求。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "closing remarks",
+    "phonetic": "",
+    "meaning_cn": "结束语",
+    "example_en": "In my closing remarks I thanked the panel and confirmed our submission timeline.",
+    "example_cn": "结束语中我向评委会致谢，并确认了我们的提交时间表。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "opening remarks",
+    "phonetic": "",
+    "meaning_cn": "开场白",
+    "example_en": "My opening remarks introduced our team and outlined the agenda for today.",
+    "example_cn": "开场白中我介绍了团队并概述了今日议程。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "Q&A",
+    "phonetic": "",
+    "meaning_cn": "问答环节",
+    "example_en": "We reserved fifteen minutes for Q&A after the technical presentation.",
+    "example_cn": "技术演示后我们预留了十五分钟的问答环节。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "follow-up email",
+    "phonetic": "",
+    "meaning_cn": "跟进邮件",
+    "example_en": "I'll send a follow-up email summarizing action items from today's workshop.",
+    "example_cn": "我会发一封跟进邮件，汇总今天研讨会的行动项。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "meeting notes",
+    "phonetic": "",
+    "meaning_cn": "会议笔记",
+    "example_en": "The meeting notes capture the agreed pricing model and next review date.",
+    "example_cn": "会议笔记记录了已商定的定价模式和下次评审日期。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "shared drive",
+    "phonetic": "",
+    "meaning_cn": "共享网盘",
+    "example_en": "All tender documents are stored on the shared drive under the client folder.",
+    "example_cn": "所有招标文件存放在共享网盘的客户文件夹中。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "final draft",
+    "phonetic": "",
+    "meaning_cn": "终稿",
+    "example_en": "Please approve the final draft of the proposal before we submit it to procurement.",
+    "example_cn": "提交采购前请批准方案终稿。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "working draft",
+    "phonetic": "",
+    "meaning_cn": "工作稿",
+    "example_en": "This is a working draft of the SLA; legal comments are still pending.",
+    "example_cn": "这是服务水平协议的工作稿，法务意见仍待定。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "for discussion only",
+    "phonetic": "",
+    "meaning_cn": "仅供讨论",
+    "example_en": "The attached pricing sheet is for discussion only and is not a formal offer.",
+    "example_cn": "所附报价单仅供讨论，不构成正式报价。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "for approval",
+    "phonetic": "",
+    "meaning_cn": "呈请批准",
+    "example_en": "I am circulating the contract revision for approval by the economic buyer.",
+    "example_cn": "现传阅合同修订稿，呈请经济买方批准。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "as agreed",
+    "phonetic": "",
+    "meaning_cn": "如先前约定",
+    "example_en": "As agreed, we will deliver the training materials two weeks before go-live.",
+    "example_cn": "如先前约定，我们将在上线前两周交付培训材料。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "kindly advise",
+    "phonetic": "",
+    "meaning_cn": "请告知",
+    "example_en": "Kindly advise whether the utility requires a local support partner in the bid.",
+    "example_cn": "请告知公用事业方是否要求投标方配备本地支持伙伴。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "much obliged",
+    "phonetic": "",
+    "meaning_cn": "非常感谢",
+    "example_en": "Much obliged for forwarding the updated tender clarifications so quickly.",
+    "example_cn": "非常感谢您这么快转发更新的招标澄清文件。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "with thanks",
+    "phonetic": "",
+    "meaning_cn": "谨致谢意",
+    "example_en": "With thanks for your support throughout the evaluation process.",
+    "example_cn": "谨致谢意，感谢您在评估全程中的支持。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  }
+]

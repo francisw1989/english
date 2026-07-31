@@ -25,7 +25,8 @@ router.post('/register', (req, res) => {
     .run(username, password_hash);
 
   db.prepare(
-    'INSERT INTO user_settings (user_id, daily_new_limit, daily_review_limit, target_words) VALUES (?, 30, 200, 2000)'
+    `INSERT INTO user_settings (user_id, daily_new_limit, daily_review_limit, target_words, active_theme_id)
+     VALUES (?, 30, 200, 2000, (SELECT id FROM themes WHERE code = 'power_sales' LIMIT 1))`
   ).run(info.lastInsertRowid);
 
   const token = jwt.sign(

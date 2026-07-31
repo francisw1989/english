@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { api } from '../api';
 
 export default function PacksPage() {
@@ -17,14 +18,20 @@ export default function PacksPage() {
     <div className="page">
       <header className="page-head">
         <h1>词包进度</h1>
-        <p>按海外销售场景覆盖商务与电力词量。</p>
+        <p>
+          当前学习主题下的词包。点击可进入统一词库查看该包单词；顶栏可切换主题。
+        </p>
       </header>
 
       <div className="pack-list">
         {packs.map((p) => {
           const pct = p.total ? Math.round((p.learned / p.total) * 100) : 0;
           return (
-            <article key={p.id} className="pack-item">
+            <Link
+              key={p.id}
+              to={`/words?pack=${encodeURIComponent(p.code)}`}
+              className="pack-item pack-item-link"
+            >
               <div className="pack-top">
                 <div>
                   <h2>{p.name}</h2>
@@ -41,8 +48,9 @@ export default function PacksPage() {
                 <span>已学 {p.learned}</span>
                 <span>掌握 {p.mastered || 0}</span>
                 <span>{pct}%</span>
+                <span className="pack-open-hint">查看词库 →</span>
               </div>
-            </article>
+            </Link>
           );
         })}
       </div>

@@ -1,0 +1,44 @@
+[
+  {
+    "week": 1,
+    "pack": "biz_comms",
+    "term": "installations",
+    "phonetic": "/ˌɪnstəˈleɪʃnz/",
+    "meaning_cn": "设施；装机工程（复数）",
+    "example_en": "GIS is widely chosen for urban installations where land is limited and reliability is critical.",
+    "example_cn": "在用地紧张且对可靠性要求高的城区设施中，GIS 被广泛选用。",
+    "tags": [
+      "manual",
+      "power",
+      "gis"
+    ]
+  },
+  {
+    "week": 1,
+    "pack": "biz_comms",
+    "term": "finalize",
+    "phonetic": "/ˈfaɪnəlaɪz/",
+    "meaning_cn": "敲定；最终确定（协议/条款/细节）",
+    "example_en": "Let's finalize the commercial terms before we issue the purchase order.",
+    "example_cn": "我们先敲定商务条款，再开采购订单。",
+    "tags": [
+      "manual",
+      "sales",
+      "contract"
+    ]
+  },
+  {
+    "week": 1,
+    "pack": "biz_comms",
+    "term": "compliant",
+    "phonetic": "/kəmˈplaɪənt/",
+    "meaning_cn": "符合的；合规的（符合标准/规定）",
+    "example_en": "Our switchgear panels are fully compliant with IEC 61439.",
+    "example_cn": "我方开关柜完全符合 IEC 61439 标准。",
+    "tags": [
+      "manual",
+      "power",
+      "standards"
+    ]
+  }
+]

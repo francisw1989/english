@@ -37,6 +37,9 @@ export default function TodayPage() {
       <header className="page-head">
         <h1>今日词量</h1>
         <p>
+          {data.activeTheme?.name
+            ? `当前主题：${data.activeTheme.name}。`
+            : ''}
           {week
             ? `当前第 ${week.week} 周 · ${week.title}。先学新词扩量，再清复习稳住已学内容。`
             : '先学新词扩量，再清复习稳住已学内容。'}
@@ -103,9 +106,12 @@ export default function TodayPage() {
         <Link className="btn" to="/review">
           开始复习{data.dueCount > 0 ? `（${data.dueCount}）` : ''}
         </Link>
+        <Link className="btn" to="/exam">
+          考试检测
+        </Link>
         {week ? (
-          <Link className="btn" to={`/reading/${week.week}`}>
-            本周短文
+          <Link className="btn" to={`/reading/week-${week.week}`}>
+            本周阅读
           </Link>
         ) : null}
         <Link className="btn ghost" to="/plan">

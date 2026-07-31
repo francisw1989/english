@@ -1,0 +1,1393 @@
+[
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "deep dive",
+    "phonetic": "",
+    "meaning_cn": "深入分析；深度研讨",
+    "example_en": "Let's schedule a deep dive next week on GIS data quality and migration risks.",
+    "example_cn": "我们下周安排一次深度研讨，讨论GIS数据质量与迁移风险。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "hit the ground running",
+    "phonetic": "",
+    "meaning_cn": "一上手就能高效开展工作",
+    "example_en": "The new account manager can hit the ground running thanks to thorough onboarding.",
+    "example_cn": "得益于完善的入职融入，新客户经理一上手就能高效开展工作。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "buy-in",
+    "phonetic": "",
+    "meaning_cn": "认同与支持",
+    "example_en": "We need buy-in from operations before rolling out the new dispatch console.",
+    "example_cn": "推出新调度控制台前，我们需要运营团队的认同与支持。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "deliverable",
+    "phonetic": "",
+    "meaning_cn": "交付物",
+    "example_en": "The first deliverable is a validated asset inventory ready for GIS import.",
+    "example_cn": "第一项交付物是可供GIS导入的已验证资产清单。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "wrap-up",
+    "phonetic": "",
+    "meaning_cn": "收尾；总结",
+    "example_en": "During the wrap-up we confirmed owners and deadlines for all action items.",
+    "example_cn": "收尾环节我们确认了所有行动项的负责人和截止日期。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "offline discussion",
+    "phonetic": "",
+    "meaning_cn": "会后线下讨论",
+    "example_en": "Let's take the licensing details to an offline discussion after this session.",
+    "example_cn": "授权细节放到会后线下讨论，本次先不展开。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "action owner",
+    "phonetic": "",
+    "meaning_cn": "行动项负责人",
+    "example_en": "Each action owner must update the tracker before Friday's status call.",
+    "example_cn": "各行动项负责人须在周五进度电话会前更新跟踪表。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "hard stop",
+    "phonetic": "",
+    "meaning_cn": "硬性截止时间",
+    "example_en": "We have a hard stop at 4 p.m. because the client team joins another call.",
+    "example_cn": "我们4点必须结束，因为客户团队还要参加另一场会议。",
+    "tags": [
+      "biz",
+      "meeting"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "hard skills",
+    "phonetic": "",
+    "meaning_cn": "硬技能",
+    "example_en": "The role requires hard skills in GIS, SQL, and enterprise sales methodology.",
+    "example_cn": "该岗位需要GIS、SQL和企业销售方法论方面的硬技能。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "cross-functional",
+    "phonetic": "",
+    "meaning_cn": "跨职能的",
+    "example_en": "A cross-functional team from sales, legal, and engineering prepared the tender response.",
+    "example_cn": "销售、法务和工程组成的跨职能团队准备了投标回应。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "silo",
+    "phonetic": "",
+    "meaning_cn": "信息孤岛；各自为政",
+    "example_en": "Breaking down the silo between IT and field crews improved outage response times.",
+    "example_cn": "打破IT与现场班组之间的信息孤岛后，停电响应时间得到改善。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "transparency",
+    "phonetic": "",
+    "meaning_cn": "透明度",
+    "example_en": "Greater transparency on pricing helped rebuild trust after the delayed rollout.",
+    "example_cn": "推广延迟后，报价透明度提高有助于重建信任。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "for your perusal",
+    "phonetic": "",
+    "meaning_cn": "供您查阅",
+    "example_en": "Attached for your perusal is the draft framework agreement and pricing schedule.",
+    "example_cn": "随函附上框架协定草案和价目表，供您查阅。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_comms",
+    "term": "with immediate effect",
+    "phonetic": "",
+    "meaning_cn": "立即生效",
+    "example_en": "The revised discount policy applies with immediate effect to all new quotes.",
+    "example_cn": "修订后的折扣政策立即生效，适用于所有新报价。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "hereby",
+    "phonetic": "",
+    "meaning_cn": "特此",
+    "example_en": "When discussing commercial terms with buyers, clarify \"hereby\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「特此」（hereby）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "aforesaid",
+    "phonetic": "",
+    "meaning_cn": "前述的",
+    "example_en": "When discussing commercial terms with buyers, clarify \"aforesaid\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「前述的」（aforesaid）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_comms",
+    "term": "go-ahead",
+    "phonetic": "",
+    "meaning_cn": "批准；许可开工",
+    "example_en": "We received the go-ahead from procurement to start the paid proof of concept.",
+    "example_cn": "我们已获得采购部门的批准，可以启动付费概念验证。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "heads-up",
+    "phonetic": "",
+    "meaning_cn": "提前提醒",
+    "example_en": "Just a heads-up that the client may request a last-minute pricing revision.",
+    "example_cn": "提前提醒一下，客户可能会要求最后一刻修改报价。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "FYSA",
+    "phonetic": "",
+    "meaning_cn": "供知晓（For Your Situational Awareness）",
+    "example_en": "FYSA, the tender deadline moved to next Monday per the client's portal update.",
+    "example_cn": "供知晓：根据客户门户更新，投标截止日已改至下周一。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "TL;DR",
+    "phonetic": "",
+    "meaning_cn": "太长不读；摘要",
+    "example_en": "TL;DR: we won technical scoring but must improve commercial terms to close.",
+    "example_cn": "太长不读版摘要：我们技术评分领先，但须在商务条款上改进才能成交。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 3,
+    "pack": "biz_comms",
+    "term": "OOO",
+    "phonetic": "",
+    "meaning_cn": "外出（Out of Office）",
+    "example_en": "I am OOO until Thursday; please contact Maria for urgent tender questions.",
+    "example_cn": "本人外出至周四，紧急招标事宜请联系Maria。",
+    "tags": [
+      "biz",
+      "email"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "deal-breaker",
+    "phonetic": "",
+    "meaning_cn": "交易否决条件",
+    "example_en": "When discussing commercial terms with buyers, clarify \"deal-breaker\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「交易否决条件」（deal-breaker）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "zero-sum",
+    "phonetic": "",
+    "meaning_cn": "零和的",
+    "example_en": "When discussing commercial terms with buyers, clarify \"zero-sum\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「零和的」（zero-sum）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "LOI",
+    "phonetic": "",
+    "meaning_cn": "意向书（Letter of Intent）",
+    "example_en": "When discussing commercial terms with buyers, clarify \"LOI\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「意向书（Letter of Intent）」（LOI）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "heads of terms",
+    "phonetic": "",
+    "meaning_cn": "条款纲要",
+    "example_en": "When discussing commercial terms with buyers, clarify \"heads of terms\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「条款纲要」（heads of terms）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "BAFO",
+    "phonetic": "",
+    "meaning_cn": "最终最优报价",
+    "example_en": "When discussing commercial terms with buyers, clarify \"BAFO\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「最终最优报价」（BAFO）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "walk away",
+    "phonetic": "",
+    "meaning_cn": "放弃交易；抽身",
+    "example_en": "When discussing commercial terms with buyers, clarify \"walk away\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「放弃交易；抽身」（walk away）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "close the gap",
+    "phonetic": "",
+    "meaning_cn": "缩小差距",
+    "example_en": "When discussing commercial terms with buyers, clarify \"close the gap\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「缩小差距」（close the gap）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "loss leader",
+    "phonetic": "",
+    "meaning_cn": "亏本引流产品",
+    "example_en": "When discussing commercial terms with buyers, clarify \"loss leader\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「亏本引流产品」（loss leader）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "sales velocity",
+    "phonetic": "",
+    "meaning_cn": "销售速度",
+    "example_en": "When discussing commercial terms with buyers, clarify \"sales velocity\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「销售速度」（sales velocity）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "competitive displacement",
+    "phonetic": "",
+    "meaning_cn": "竞品替换",
+    "example_en": "When discussing commercial terms with buyers, clarify \"competitive displacement\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「竞品替换」（competitive displacement）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "reference customer",
+    "phonetic": "",
+    "meaning_cn": "标杆客户",
+    "example_en": "When discussing commercial terms with buyers, clarify \"reference customer\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「标杆客户」（reference customer）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "ROI calculator",
+    "phonetic": "",
+    "meaning_cn": "投资回报测算",
+    "example_en": "When discussing commercial terms with buyers, clarify \"ROI calculator\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「投资回报测算」（ROI calculator）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "RFP response",
+    "phonetic": "",
+    "meaning_cn": "标书/方案应答",
+    "example_en": "When discussing commercial terms with buyers, clarify \"RFP response\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「标书/方案应答」（RFP response）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "single source",
+    "phonetic": "",
+    "meaning_cn": "单一来源",
+    "example_en": "When discussing commercial terms with buyers, clarify \"single source\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「单一来源」（single source）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "dual sourcing",
+    "phonetic": "",
+    "meaning_cn": "双源采购",
+    "example_en": "When discussing commercial terms with buyers, clarify \"dual sourcing\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「双源采购」（dual sourcing）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "sales order",
+    "phonetic": "",
+    "meaning_cn": "销售订单",
+    "example_en": "When discussing commercial terms with buyers, clarify \"sales order\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「销售订单」（sales order）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "order acknowledgment",
+    "phonetic": "",
+    "meaning_cn": "订单确认",
+    "example_en": "When discussing commercial terms with buyers, clarify \"order acknowledgment\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「订单确认」（order acknowledgment）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "backorder",
+    "phonetic": "",
+    "meaning_cn": "延期交货订单",
+    "example_en": "When discussing commercial terms with buyers, clarify \"backorder\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「延期交货订单」（backorder）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "stockout",
+    "phonetic": "",
+    "meaning_cn": "缺货",
+    "example_en": "When discussing commercial terms with buyers, clarify \"stockout\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「缺货」（stockout）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "fill rate",
+    "phonetic": "",
+    "meaning_cn": "满足率；交货满足率",
+    "example_en": "When discussing commercial terms with buyers, clarify \"fill rate\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「满足率；交货满足率」（fill rate）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "on-time delivery",
+    "phonetic": "",
+    "meaning_cn": "准时交货",
+    "example_en": "When discussing commercial terms with buyers, clarify \"on-time delivery\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「准时交货」（on-time delivery）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "KPI dashboard",
+    "phonetic": "",
+    "meaning_cn": "KPI 看板",
+    "example_en": "The KPI dashboard shows deployment progress and open support tickets by region.",
+    "example_cn": "KPI看板按区域显示部署进度和未结支持工单。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "OKR",
+    "phonetic": "",
+    "meaning_cn": "目标与关键结果",
+    "example_en": "Our Q3 OKR is to increase qualified pipeline value by twenty percent.",
+    "example_cn": "我们第三季度的OKR是将合格管道价值提升20%。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "north star metric",
+    "phonetic": "",
+    "meaning_cn": "北极星指标",
+    "example_en": "Reduced mean time to restore power is our north star metric for utility clients.",
+    "example_cn": "缩短平均恢复供电时间是我们面向公用事业客户的北极星指标。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "spiff",
+    "phonetic": "",
+    "meaning_cn": "短期销售激励",
+    "example_en": "When discussing commercial terms with buyers, clarify \"spiff\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「短期销售激励」（spiff）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "working capital",
+    "phonetic": "",
+    "meaning_cn": "营运资金",
+    "example_en": "When discussing commercial terms with buyers, clarify \"working capital\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「营运资金」（working capital）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "cash conversion cycle",
+    "phonetic": "",
+    "meaning_cn": "现金周转周期",
+    "example_en": "When discussing commercial terms with buyers, clarify \"cash conversion cycle\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「现金周转周期」（cash conversion cycle）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "DSO",
+    "phonetic": "",
+    "meaning_cn": "应收账款周转天数",
+    "example_en": "When discussing commercial terms with buyers, clarify \"DSO\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「应收账款周转天数」（DSO）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "aging report",
+    "phonetic": "",
+    "meaning_cn": "账龄报告",
+    "example_en": "When discussing commercial terms with buyers, clarify \"aging report\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「账龄报告」（aging report）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "solvent",
+    "phonetic": "",
+    "meaning_cn": "有偿付能力的",
+    "example_en": "When discussing commercial terms with buyers, clarify \"solvent\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「有偿付能力的」（solvent）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "insolvent",
+    "phonetic": "",
+    "meaning_cn": "无力偿债的",
+    "example_en": "When discussing commercial terms with buyers, clarify \"insolvent\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「无力偿债的」（insolvent）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "accrual",
+    "phonetic": "",
+    "meaning_cn": "权责发生制计提",
+    "example_en": "When discussing commercial terms with buyers, clarify \"accrual\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「权责发生制计提」（accrual）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "amortization",
+    "phonetic": "",
+    "meaning_cn": "摊销",
+    "example_en": "When discussing commercial terms with buyers, clarify \"amortization\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「摊销」（amortization）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "depreciation",
+    "phonetic": "",
+    "meaning_cn": "折旧",
+    "example_en": "When discussing commercial terms with buyers, clarify \"depreciation\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「折旧」（depreciation）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "break-even point",
+    "phonetic": "",
+    "meaning_cn": "盈亏平衡点",
+    "example_en": "When discussing commercial terms with buyers, clarify \"break-even point\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「盈亏平衡点」（break-even point）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "unit economics",
+    "phonetic": "",
+    "meaning_cn": "单位经济模型",
+    "example_en": "When discussing commercial terms with buyers, clarify \"unit economics\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「单位经济模型」（unit economics）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "pricing power",
+    "phonetic": "",
+    "meaning_cn": "定价权",
+    "example_en": "When discussing commercial terms with buyers, clarify \"pricing power\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「定价权」（pricing power）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "price erosion",
+    "phonetic": "",
+    "meaning_cn": "价格侵蚀",
+    "example_en": "When discussing commercial terms with buyers, clarify \"price erosion\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「价格侵蚀」（price erosion）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "street price",
+    "phonetic": "",
+    "meaning_cn": "市场成交价",
+    "example_en": "When discussing commercial terms with buyers, clarify \"street price\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「市场成交价」（street price）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 7,
+    "pack": "biz_quote",
+    "term": "ceiling price",
+    "phonetic": "",
+    "meaning_cn": "最高限价",
+    "example_en": "When discussing commercial terms with buyers, clarify \"ceiling price\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「最高限价」（ceiling price）。",
+    "tags": [
+      "biz",
+      "negotiation"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "indexation",
+    "phonetic": "",
+    "meaning_cn": "指数挂钩调价",
+    "example_en": "When discussing commercial terms with buyers, clarify \"indexation\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「指数挂钩调价」（indexation）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "spot rate",
+    "phonetic": "",
+    "meaning_cn": "即期汇率",
+    "example_en": "When discussing commercial terms with buyers, clarify \"spot rate\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「即期汇率」（spot rate）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "clean L/C",
+    "phonetic": "",
+    "meaning_cn": "清洁信用证",
+    "example_en": "When discussing commercial terms with buyers, clarify \"clean L/C\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「清洁信用证」（clean L/C）。",
+    "tags": [
+      "biz",
+      "finance"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "import duty",
+    "phonetic": "",
+    "meaning_cn": "进口关税",
+    "example_en": "When discussing commercial terms with buyers, clarify \"import duty\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「进口关税」（import duty）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "anti-dumping duty",
+    "phonetic": "",
+    "meaning_cn": "反倾销税",
+    "example_en": "When discussing commercial terms with buyers, clarify \"anti-dumping duty\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「反倾销税」（anti-dumping duty）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "countervailing duty",
+    "phonetic": "",
+    "meaning_cn": "反补贴税",
+    "example_en": "When discussing commercial terms with buyers, clarify \"countervailing duty\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「反补贴税」（countervailing duty）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "WPA",
+    "phonetic": "",
+    "meaning_cn": "水渍险",
+    "example_en": "When discussing commercial terms with buyers, clarify \"WPA\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「水渍险」（WPA）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "FPA",
+    "phonetic": "",
+    "meaning_cn": "平安险",
+    "example_en": "When discussing commercial terms with buyers, clarify \"FPA\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「平安险」（FPA）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "particular average",
+    "phonetic": "",
+    "meaning_cn": "单独海损",
+    "example_en": "When discussing commercial terms with buyers, clarify \"particular average\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「单独海损」（particular average）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "dead freight",
+    "phonetic": "",
+    "meaning_cn": "空舱费",
+    "example_en": "When discussing commercial terms with buyers, clarify \"dead freight\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「空舱费」（dead freight）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "laytime",
+    "phonetic": "",
+    "meaning_cn": "装卸货时间",
+    "example_en": "When discussing commercial terms with buyers, clarify \"laytime\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「装卸货时间」（laytime）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "charter party",
+    "phonetic": "",
+    "meaning_cn": "租船合同",
+    "example_en": "When discussing commercial terms with buyers, clarify \"charter party\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「租船合同」（charter party）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "reefer",
+    "phonetic": "",
+    "meaning_cn": "冷藏集装箱",
+    "example_en": "When discussing commercial terms with buyers, clarify \"reefer\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「冷藏集装箱」（reefer）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "dangerous goods",
+    "phonetic": "",
+    "meaning_cn": "危险品",
+    "example_en": "When discussing commercial terms with buyers, clarify \"dangerous goods\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「危险品」（dangerous goods）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "weight list",
+    "phonetic": "",
+    "meaning_cn": "重量单",
+    "example_en": "When discussing commercial terms with buyers, clarify \"weight list\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「重量单」（weight list）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "notify party",
+    "phonetic": "",
+    "meaning_cn": "通知方",
+    "example_en": "When discussing commercial terms with buyers, clarify \"notify party\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「通知方」（notify party）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "freight prepaid",
+    "phonetic": "",
+    "meaning_cn": "运费预付",
+    "example_en": "When discussing commercial terms with buyers, clarify \"freight prepaid\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「运费预付」（freight prepaid）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "freight collect",
+    "phonetic": "",
+    "meaning_cn": "运费到付",
+    "example_en": "When discussing commercial terms with buyers, clarify \"freight collect\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「运费到付」（freight collect）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "NVOCC",
+    "phonetic": "",
+    "meaning_cn": "无船承运人",
+    "example_en": "When discussing commercial terms with buyers, clarify \"NVOCC\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「无船承运人」（NVOCC）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 10,
+    "pack": "biz_quote",
+    "term": "sea waybill",
+    "phonetic": "",
+    "meaning_cn": "海运单",
+    "example_en": "When discussing commercial terms with buyers, clarify \"sea waybill\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「海运单」（sea waybill）。",
+    "tags": [
+      "biz",
+      "trade"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "storyline",
+    "phonetic": "",
+    "meaning_cn": "叙事主线",
+    "example_en": "We tightened the storyline so the pitch flows from problem to proof to partnership.",
+    "example_cn": "我们收紧叙事主线，使推介从问题、证据到合作层层递进。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "handout",
+    "phonetic": "",
+    "meaning_cn": "讲义；分发材料",
+    "example_en": "Please print a handout with the integration architecture diagram for the workshop.",
+    "example_cn": "请为研讨会打印含集成架构图的讲义。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "visual aid",
+    "phonetic": "",
+    "meaning_cn": "视觉辅助",
+    "example_en": "The outage heat map served as a powerful visual aid during the executive briefing.",
+    "example_cn": "停电热力图在高管简报中是很有说服力的视觉辅助。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "drill down",
+    "phonetic": "",
+    "meaning_cn": "下钻分析",
+    "example_en": "Let's drill down into feeder-level reliability data during the technical session.",
+    "example_cn": "技术环节我们下钻分析馈线级可靠性数据。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "high-level overview",
+    "phonetic": "",
+    "meaning_cn": "高层概览",
+    "example_en": "I'll start with a high-level overview before we open the detailed annexes.",
+    "example_cn": "打开详细附件前，我先做高层概览。",
+    "tags": [
+      "biz",
+      "presentation"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "GTM",
+    "phonetic": "",
+    "meaning_cn": "上市策略（Go-to-Market）",
+    "example_en": "When discussing commercial terms with buyers, clarify \"GTM\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「上市策略（Go-to-Market）」（GTM）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "value chain",
+    "phonetic": "",
+    "meaning_cn": "价值链",
+    "example_en": "When discussing commercial terms with buyers, clarify \"value chain\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「价值链」（value chain）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "competitive landscape",
+    "phonetic": "",
+    "meaning_cn": "竞争格局",
+    "example_en": "When discussing commercial terms with buyers, clarify \"competitive landscape\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「竞争格局」（competitive landscape）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "addressable market",
+    "phonetic": "",
+    "meaning_cn": "可触达市场",
+    "example_en": "When discussing commercial terms with buyers, clarify \"addressable market\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「可触达市场」（addressable market）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "TAM",
+    "phonetic": "",
+    "meaning_cn": "整体可触达市场",
+    "example_en": "When discussing commercial terms with buyers, clarify \"TAM\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「整体可触达市场」（TAM）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "use case",
+    "phonetic": "",
+    "meaning_cn": "使用场景",
+    "example_en": "When discussing commercial terms with buyers, clarify \"use case\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「使用场景」（use case）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "moat",
+    "phonetic": "",
+    "meaning_cn": "护城河；竞争壁垒",
+    "example_en": "When discussing commercial terms with buyers, clarify \"moat\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「护城河；竞争壁垒」（moat）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 6,
+    "pack": "biz_quote",
+    "term": "barrier to entry",
+    "phonetic": "",
+    "meaning_cn": "进入壁垒",
+    "example_en": "When discussing commercial terms with buyers, clarify \"barrier to entry\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「进入壁垒」（barrier to entry）。",
+    "tags": [
+      "biz",
+      "sales"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "career path",
+    "phonetic": "",
+    "meaning_cn": "职业路径",
+    "example_en": "The career path from SDR to enterprise account executive is clearly documented.",
+    "example_cn": "从SDR到企业客户经理的职业路径有清晰说明。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "onboarding",
+    "phonetic": "",
+    "meaning_cn": "入职融入",
+    "example_en": "Structured onboarding helped new hires understand our utility sector sales playbook.",
+    "example_cn": "结构化入职融入帮助新员工理解我们的公用事业销售打法。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "offboarding",
+    "phonetic": "",
+    "meaning_cn": "离职交接",
+    "example_en": "Offboarding includes transferring account notes and open tender tasks to the successor.",
+    "example_cn": "离职交接包括将客户笔记和未结招标任务移交给继任者。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "mentorship",
+    "phonetic": "",
+    "meaning_cn": "辅导；导师制",
+    "example_en": "Senior reps provide mentorship on objection handling during complex utility deals.",
+    "example_cn": "资深代表在复杂公用事业项目中提供异议处理方面的辅导。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "upskilling",
+    "phonetic": "",
+    "meaning_cn": "技能提升",
+    "example_en": "The team is upskilling on GIS fundamentals before the next major tender season.",
+    "example_cn": "团队在下一轮大型招标季前进行GIS基础技能提升。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "reskilling",
+    "phonetic": "",
+    "meaning_cn": "转岗再培训",
+    "example_en": "Reskilling inside sales reps for field account roles reduced hiring costs.",
+    "example_cn": "对内部销售代表进行转岗再培训以担任现场客户经理，降低了招聘成本。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "remote work",
+    "phonetic": "",
+    "meaning_cn": "远程办公",
+    "example_en": "Remote work allows our pre-sales engineers to support tenders across three time zones.",
+    "example_cn": "远程办公使我们的售前工程师能跨三个时区支持投标。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "hybrid work",
+    "phonetic": "",
+    "meaning_cn": "混合办公",
+    "example_en": "Our hybrid work policy combines two office days with client site visits.",
+    "example_cn": "我们的混合办公政策是每周两天到办公室，其余时间客户现场拜访。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "results-oriented",
+    "phonetic": "",
+    "meaning_cn": "结果导向的",
+    "example_en": "We foster a results-oriented culture focused on closed-won revenue and client outcomes.",
+    "example_cn": "我们营造结果导向的文化，聚焦赢单收入与客户成果。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "client-facing",
+    "phonetic": "",
+    "meaning_cn": "面向客户的",
+    "example_en": "All client-facing materials must be reviewed by marketing before external use.",
+    "example_cn": "所有面向客户的材料对外使用前须经市场部门审阅。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 12,
+    "pack": "biz_comms",
+    "term": "standard operating procedure",
+    "phonetic": "",
+    "meaning_cn": "标准作业程序",
+    "example_en": "Follow the standard operating procedure when uploading confidential files to the shared drive.",
+    "example_cn": "向共享网盘上传机密文件时请遵循标准作业程序。",
+    "tags": [
+      "biz",
+      "workplace"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "code of conduct",
+    "phonetic": "",
+    "meaning_cn": "行为准则",
+    "example_en": "When discussing commercial terms with buyers, clarify \"code of conduct\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「行为准则」（code of conduct）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  },
+  {
+    "week": 9,
+    "pack": "biz_quote",
+    "term": "whistleblowing",
+    "phonetic": "",
+    "meaning_cn": "举报",
+    "example_en": "When discussing commercial terms with buyers, clarify \"whistleblowing\" before you confirm the offer.",
+    "example_cn": "与买方谈商务条款时，确认报价前请先澄清「举报」（whistleblowing）。",
+    "tags": [
+      "biz",
+      "legal"
+    ]
+  }
+]

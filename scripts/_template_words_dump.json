@@ -1,0 +1,1514 @@
+[
+  {
+    "id": 4135,
+    "term": "chair the meeting",
+    "meaning_cn": "主持会议",
+    "week": 3
+  },
+  {
+    "id": 4136,
+    "term": "call a meeting",
+    "meaning_cn": "召开会议",
+    "week": 3
+  },
+  {
+    "id": 4137,
+    "term": "adjourn",
+    "meaning_cn": "休会；延期",
+    "week": 3
+  },
+  {
+    "id": 4138,
+    "term": "take the minutes",
+    "meaning_cn": "做会议记录",
+    "week": 3
+  },
+  {
+    "id": 4139,
+    "term": "AOB",
+    "meaning_cn": "其他事项（Any Other Business）",
+    "week": 3
+  },
+  {
+    "id": 4140,
+    "term": "apologies for absence",
+    "meaning_cn": "请假缺席说明",
+    "week": 3
+  },
+  {
+    "id": 4141,
+    "term": "move on to",
+    "meaning_cn": "进入（下一议题）",
+    "week": 3
+  },
+  {
+    "id": 4142,
+    "term": "wrap up",
+    "meaning_cn": "总结收尾",
+    "week": 3
+  },
+  {
+    "id": 4143,
+    "term": "on the same page",
+    "meaning_cn": "达成一致理解",
+    "week": 3
+  },
+  {
+    "id": 4144,
+    "term": "raise a point",
+    "meaning_cn": "提出观点",
+    "week": 3
+  },
+  {
+    "id": 4145,
+    "term": "come to a consensus",
+    "meaning_cn": "达成共识",
+    "week": 3
+  },
+  {
+    "id": 4146,
+    "term": "agree to disagree",
+    "meaning_cn": "求同存异",
+    "week": 3
+  },
+  {
+    "id": 4147,
+    "term": "brainstorm",
+    "meaning_cn": "头脑风暴",
+    "week": 3
+  },
+  {
+    "id": 4148,
+    "term": "round-table discussion",
+    "meaning_cn": "圆桌讨论",
+    "week": 3
+  },
+  {
+    "id": 4149,
+    "term": "teleconference",
+    "meaning_cn": "电话会议",
+    "week": 3
+  },
+  {
+    "id": 4150,
+    "term": "videoconference",
+    "meaning_cn": "视频会议",
+    "week": 3
+  },
+  {
+    "id": 4151,
+    "term": "dial in",
+    "meaning_cn": "拨入（会议）",
+    "week": 3
+  },
+  {
+    "id": 4152,
+    "term": "mute yourself",
+    "meaning_cn": "静音",
+    "week": 3
+  },
+  {
+    "id": 4153,
+    "term": "screen share",
+    "meaning_cn": "共享屏幕",
+    "week": 3
+  },
+  {
+    "id": 4154,
+    "term": "recap",
+    "meaning_cn": "扼要重述",
+    "week": 3
+  },
+  {
+    "id": 4155,
+    "term": "action plan",
+    "meaning_cn": "行动计划",
+    "week": 3
+  },
+  {
+    "id": 4156,
+    "term": "assign ownership",
+    "meaning_cn": "指定责任人",
+    "week": 3
+  },
+  {
+    "id": 4157,
+    "term": "deadline",
+    "meaning_cn": "截止日期",
+    "week": 3
+  },
+  {
+    "id": 4158,
+    "term": "extension",
+    "meaning_cn": "延期（期限）",
+    "week": 3
+  },
+  {
+    "id": 4159,
+    "term": "tentative",
+    "meaning_cn": "暂定的",
+    "week": 3
+  },
+  {
+    "id": 4160,
+    "term": "firm up",
+    "meaning_cn": "敲定；落实",
+    "week": 3
+  },
+  {
+    "id": 4161,
+    "term": "pencil in",
+    "meaning_cn": "暂定安排",
+    "week": 3
+  },
+  {
+    "id": 4162,
+    "term": "availability",
+    "meaning_cn": "可参加时间/档期",
+    "week": 3
+  },
+  {
+    "id": 4163,
+    "term": "time zone",
+    "meaning_cn": "时区",
+    "week": 3
+  },
+  {
+    "id": 4164,
+    "term": "as per",
+    "meaning_cn": "根据；按照",
+    "week": 3
+  },
+  {
+    "id": 4165,
+    "term": "kindly note",
+    "meaning_cn": "请注意",
+    "week": 3
+  },
+  {
+    "id": 4166,
+    "term": "please be informed",
+    "meaning_cn": "敬请知悉",
+    "week": 3
+  },
+  {
+    "id": 4167,
+    "term": "for your kind attention",
+    "meaning_cn": "提请您关注",
+    "week": 3
+  },
+  {
+    "id": 4168,
+    "term": "look forward to hearing from you",
+    "meaning_cn": "期待您的回复",
+    "week": 3
+  },
+  {
+    "id": 4169,
+    "term": "at your convenience",
+    "meaning_cn": "在您方便时",
+    "week": 3
+  },
+  {
+    "id": 4170,
+    "term": "as a matter of urgency",
+    "meaning_cn": "紧急事项",
+    "week": 3
+  },
+  {
+    "id": 4171,
+    "term": "please disregard",
+    "meaning_cn": "请忽略",
+    "week": 3
+  },
+  {
+    "id": 4172,
+    "term": "revised version",
+    "meaning_cn": "修订版",
+    "week": 3
+  },
+  {
+    "id": 4173,
+    "term": "clean copy",
+    "meaning_cn": "清稿；干净版本",
+    "week": 3
+  },
+  {
+    "id": 4174,
+    "term": "tracked changes",
+    "meaning_cn": "修订痕迹",
+    "week": 3
+  },
+  {
+    "id": 4175,
+    "term": "in due course",
+    "meaning_cn": "届时；适时",
+    "week": 3
+  },
+  {
+    "id": 4176,
+    "term": "hereinafter",
+    "meaning_cn": "以下；在下文",
+    "week": 3
+  },
+  {
+    "id": 4177,
+    "term": "pursuant to",
+    "meaning_cn": "依据；按照",
+    "week": 3
+  },
+  {
+    "id": 4178,
+    "term": "revert",
+    "meaning_cn": "回复（商务邮件）",
+    "week": 3
+  },
+  {
+    "id": 4179,
+    "term": "come back with",
+    "meaning_cn": "带着…回复",
+    "week": 3
+  },
+  {
+    "id": 4180,
+    "term": "copy in",
+    "meaning_cn": "抄送某人",
+    "week": 3
+  },
+  {
+    "id": 4181,
+    "term": "soft copy",
+    "meaning_cn": "电子版",
+    "week": 3
+  },
+  {
+    "id": 4182,
+    "term": "hard copy",
+    "meaning_cn": "纸质版",
+    "week": 3
+  },
+  {
+    "id": 4183,
+    "term": "attachment",
+    "meaning_cn": "附件",
+    "week": 3
+  },
+  {
+    "id": 4184,
+    "term": "zip file",
+    "meaning_cn": "压缩文件",
+    "week": 3
+  },
+  {
+    "id": 4185,
+    "term": "catch up",
+    "meaning_cn": "同步近况；赶上",
+    "week": 3
+  },
+  {
+    "id": 4186,
+    "term": "touch base with",
+    "meaning_cn": "与…简单联系",
+    "week": 3
+  },
+  {
+    "id": 4187,
+    "term": "run it by",
+    "meaning_cn": "征求…意见",
+    "week": 3
+  },
+  {
+    "id": 4188,
+    "term": "keep in the loop",
+    "meaning_cn": "让…知情",
+    "week": 3
+  },
+  {
+    "id": 4189,
+    "term": "drop me a line",
+    "meaning_cn": "给我写封短信/邮件",
+    "week": 3
+  },
+  {
+    "id": 4190,
+    "term": "get the ball rolling",
+    "meaning_cn": "启动；开个头",
+    "week": 3
+  },
+  {
+    "id": 4191,
+    "term": "go the extra mile",
+    "meaning_cn": "多付出一步",
+    "week": 3
+  },
+  {
+    "id": 4192,
+    "term": "manage expectations",
+    "meaning_cn": "管理预期",
+    "week": 3
+  },
+  {
+    "id": 4193,
+    "term": "set expectations",
+    "meaning_cn": "设定预期",
+    "week": 3
+  },
+  {
+    "id": 4194,
+    "term": "under the weather",
+    "meaning_cn": "身体不适",
+    "week": 3
+  },
+  {
+    "id": 4195,
+    "term": "bandwidth",
+    "meaning_cn": "精力/可用时间（比喻）",
+    "week": 3
+  },
+  {
+    "id": 4196,
+    "term": "ping someone",
+    "meaning_cn": "提醒/联系某人",
+    "week": 3
+  },
+  {
+    "id": 4197,
+    "term": "synergy",
+    "meaning_cn": "协同效应",
+    "week": 3
+  },
+  {
+    "id": 4198,
+    "term": "takeaway",
+    "meaning_cn": "会议要点/收获",
+    "week": 3
+  },
+  {
+    "id": 4199,
+    "term": "parking lot",
+    "meaning_cn": "（会议）暂存议题",
+    "week": 3
+  },
+  {
+    "id": 4200,
+    "term": "icebreaker",
+    "meaning_cn": "破冰活动",
+    "week": 3
+  },
+  {
+    "id": 4201,
+    "term": "small talk",
+    "meaning_cn": "寒暄",
+    "week": 3
+  },
+  {
+    "id": 4202,
+    "term": "rapport building",
+    "meaning_cn": "建立融洽关系",
+    "week": 3
+  },
+  {
+    "id": 4203,
+    "term": "courtesy call",
+    "meaning_cn": "礼节性拜访/电话",
+    "week": 3
+  },
+  {
+    "id": 4204,
+    "term": "courtesy copy",
+    "meaning_cn": "礼貌抄送（CC）",
+    "week": 3
+  },
+  {
+    "id": 4205,
+    "term": "for internal use only",
+    "meaning_cn": "仅供内部使用",
+    "week": 3
+  },
+  {
+    "id": 4206,
+    "term": "do not distribute",
+    "meaning_cn": "请勿外传",
+    "week": 3
+  },
+  {
+    "id": 4207,
+    "term": "B2B",
+    "meaning_cn": "企业对企业",
+    "week": 6
+  },
+  {
+    "id": 4208,
+    "term": "B2C",
+    "meaning_cn": "企业对消费者",
+    "week": 6
+  },
+  {
+    "id": 4209,
+    "term": "ICP",
+    "meaning_cn": "理想客户画像（Ideal Customer Profile）",
+    "week": 6
+  },
+  {
+    "id": 4210,
+    "term": "buyer persona",
+    "meaning_cn": "买方画像",
+    "week": 6
+  },
+  {
+    "id": 4211,
+    "term": "sales funnel",
+    "meaning_cn": "销售漏斗",
+    "week": 6
+  },
+  {
+    "id": 4212,
+    "term": "sales cycle",
+    "meaning_cn": "销售周期",
+    "week": 6
+  },
+  {
+    "id": 4213,
+    "term": "sales cadence",
+    "meaning_cn": "销售触达节奏",
+    "week": 6
+  },
+  {
+    "id": 4214,
+    "term": "outbound",
+    "meaning_cn": "外呼/主动开拓",
+    "week": 6
+  },
+  {
+    "id": 4215,
+    "term": "inbound",
+    "meaning_cn": "获客流入/被动线索",
+    "week": 6
+  },
+  {
+    "id": 4216,
+    "term": "cold email",
+    "meaning_cn": "陌生开发邮件",
+    "week": 6
+  },
+  {
+    "id": 4217,
+    "term": "warm lead",
+    "meaning_cn": "暖线索",
+    "week": 6
+  },
+  {
+    "id": 4218,
+    "term": "hot lead",
+    "meaning_cn": "热线索",
+    "week": 6
+  },
+  {
+    "id": 4219,
+    "term": "lead qualification",
+    "meaning_cn": "线索筛选",
+    "week": 6
+  },
+  {
+    "id": 4220,
+    "term": "MQL",
+    "meaning_cn": "市场合格线索",
+    "week": 6
+  },
+  {
+    "id": 4221,
+    "term": "SQL",
+    "meaning_cn": "销售合格线索",
+    "week": 6
+  },
+  {
+    "id": 4222,
+    "term": "discovery",
+    "meaning_cn": "需求挖掘",
+    "week": 6
+  },
+  {
+    "id": 4223,
+    "term": "demo",
+    "meaning_cn": "产品演示",
+    "week": 6
+  },
+  {
+    "id": 4224,
+    "term": "churn",
+    "meaning_cn": "客户流失",
+    "week": 6
+  },
+  {
+    "id": 4225,
+    "term": "retention",
+    "meaning_cn": "客户留存",
+    "week": 6
+  },
+  {
+    "id": 4226,
+    "term": "key account management",
+    "meaning_cn": "大客户管理",
+    "week": 6
+  },
+  {
+    "id": 4227,
+    "term": "account mapping",
+    "meaning_cn": "客户关系图梳理",
+    "week": 6
+  },
+  {
+    "id": 4228,
+    "term": "objection handling",
+    "meaning_cn": "异议处理",
+    "week": 6
+  },
+  {
+    "id": 4229,
+    "term": "feature dumping",
+    "meaning_cn": "堆砌功能（贬）",
+    "week": 6
+  },
+  {
+    "id": 4230,
+    "term": "quota",
+    "meaning_cn": "销售配额",
+    "week": 6
+  },
+  {
+    "id": 4231,
+    "term": "forecast",
+    "meaning_cn": "销售预测",
+    "week": 6
+  },
+  {
+    "id": 4232,
+    "term": "pipeline review",
+    "meaning_cn": "商机复盘会",
+    "week": 6
+  },
+  {
+    "id": 4233,
+    "term": "stage",
+    "meaning_cn": "销售阶段",
+    "week": 6
+  },
+  {
+    "id": 4234,
+    "term": "closed-won",
+    "meaning_cn": "赢单",
+    "week": 6
+  },
+  {
+    "id": 4235,
+    "term": "closed-lost",
+    "meaning_cn": "丢单",
+    "week": 6
+  },
+  {
+    "id": 4236,
+    "term": "win rate",
+    "meaning_cn": "赢单率",
+    "week": 6
+  },
+  {
+    "id": 4237,
+    "term": "differentiation",
+    "meaning_cn": "差异化",
+    "week": 6
+  },
+  {
+    "id": 4238,
+    "term": "go-to-market",
+    "meaning_cn": "上市策略（GTM）",
+    "week": 6
+  },
+  {
+    "id": 4239,
+    "term": "channel partner",
+    "meaning_cn": "渠道伙伴",
+    "week": 6
+  },
+  {
+    "id": 4240,
+    "term": "reseller",
+    "meaning_cn": "分销商/转售商",
+    "week": 6
+  },
+  {
+    "id": 4241,
+    "term": "system integrator",
+    "meaning_cn": "系统集成商",
+    "week": 6
+  },
+  {
+    "id": 4242,
+    "term": "influencer",
+    "meaning_cn": "影响决策者",
+    "week": 6
+  },
+  {
+    "id": 4243,
+    "term": "blocker",
+    "meaning_cn": "阻碍者",
+    "week": 6
+  },
+  {
+    "id": 4244,
+    "term": "economic buyer",
+    "meaning_cn": "经济买方",
+    "week": 6
+  },
+  {
+    "id": 4245,
+    "term": "technical buyer",
+    "meaning_cn": "技术买方",
+    "week": 6
+  },
+  {
+    "id": 4246,
+    "term": "user buyer",
+    "meaning_cn": "用户买方",
+    "week": 6
+  },
+  {
+    "id": 4247,
+    "term": "procurement",
+    "meaning_cn": "采购",
+    "week": 6
+  },
+  {
+    "id": 4248,
+    "term": "vendor",
+    "meaning_cn": "供应商",
+    "week": 6
+  },
+  {
+    "id": 4249,
+    "term": "shortlist",
+    "meaning_cn": "入围名单",
+    "week": 6
+  },
+  {
+    "id": 4250,
+    "term": "beauty parade",
+    "meaning_cn": "供应商比选展示",
+    "week": 6
+  },
+  {
+    "id": 4251,
+    "term": "pitch",
+    "meaning_cn": "推介；路演",
+    "week": 6
+  },
+  {
+    "id": 4252,
+    "term": "pitch deck",
+    "meaning_cn": "推介幻灯片",
+    "week": 6
+  },
+  {
+    "id": 4253,
+    "term": "leave-behind",
+    "meaning_cn": "会后留下的材料",
+    "week": 6
+  },
+  {
+    "id": 4254,
+    "term": "next steps",
+    "meaning_cn": "下一步行动",
+    "week": 6
+  },
+  {
+    "id": 4255,
+    "term": "call to action",
+    "meaning_cn": "行动号召（CTA）",
+    "week": 6
+  },
+  {
+    "id": 4256,
+    "term": "value add",
+    "meaning_cn": "附加价值",
+    "week": 6
+  },
+  {
+    "id": 4257,
+    "term": "risk mitigation",
+    "meaning_cn": "风险缓释",
+    "week": 6
+  },
+  {
+    "id": 4258,
+    "term": "due diligence",
+    "meaning_cn": "尽职调查",
+    "week": 6
+  },
+  {
+    "id": 4259,
+    "term": "compliance check",
+    "meaning_cn": "合规审查",
+    "week": 6
+  },
+  {
+    "id": 4260,
+    "term": "non-disclosure agreement",
+    "meaning_cn": "保密协议（NDA）",
+    "week": 6
+  },
+  {
+    "id": 4261,
+    "term": "letter of intent",
+    "meaning_cn": "意向书（LOI）",
+    "week": 6
+  },
+  {
+    "id": 4262,
+    "term": "service level agreement",
+    "meaning_cn": "服务水平协议（SLA）",
+    "week": 6
+  },
+  {
+    "id": 4263,
+    "term": "terms and conditions",
+    "meaning_cn": "条款与条件",
+    "week": 6
+  },
+  {
+    "id": 4264,
+    "term": "small print",
+    "meaning_cn": "细则/附则",
+    "week": 6
+  },
+  {
+    "id": 4265,
+    "term": "boilerplate",
+    "meaning_cn": "标准条款文本",
+    "week": 6
+  },
+  {
+    "id": 4416,
+    "term": "agenda item",
+    "meaning_cn": "议程事项",
+    "week": 12
+  },
+  {
+    "id": 4417,
+    "term": "slide deck",
+    "meaning_cn": "幻灯片组",
+    "week": 12
+  },
+  {
+    "id": 4418,
+    "term": "bullet point",
+    "meaning_cn": "要点条目",
+    "week": 12
+  },
+  {
+    "id": 4419,
+    "term": "key message",
+    "meaning_cn": "关键信息",
+    "week": 12
+  },
+  {
+    "id": 4420,
+    "term": "signposting",
+    "meaning_cn": "话语指引（演讲）",
+    "week": 12
+  },
+  {
+    "id": 4421,
+    "term": "to sum up",
+    "meaning_cn": "总而言之",
+    "week": 12
+  },
+  {
+    "id": 4422,
+    "term": "in a nutshell",
+    "meaning_cn": "简言之",
+    "week": 12
+  },
+  {
+    "id": 4423,
+    "term": "moving on",
+    "meaning_cn": "接下来",
+    "week": 12
+  },
+  {
+    "id": 4424,
+    "term": "as you can see",
+    "meaning_cn": "如图所示",
+    "week": 12
+  },
+  {
+    "id": 4425,
+    "term": "let me elaborate",
+    "meaning_cn": "请允许我展开说明",
+    "week": 12
+  },
+  {
+    "id": 4426,
+    "term": "bear with me",
+    "meaning_cn": "请稍等/请包涵",
+    "week": 12
+  },
+  {
+    "id": 4427,
+    "term": "any questions so far",
+    "meaning_cn": "目前有问题吗",
+    "week": 12
+  },
+  {
+    "id": 4428,
+    "term": "that is a fair point",
+    "meaning_cn": "这是个合理观点",
+    "week": 12
+  },
+  {
+    "id": 4429,
+    "term": "with all due respect",
+    "meaning_cn": "恕我直言",
+    "week": 12
+  },
+  {
+    "id": 4430,
+    "term": "off the top of my head",
+    "meaning_cn": "凭记忆粗说",
+    "week": 12
+  },
+  {
+    "id": 4431,
+    "term": "to be frank",
+    "meaning_cn": "坦率地说",
+    "week": 12
+  },
+  {
+    "id": 4432,
+    "term": "between you and me",
+    "meaning_cn": "私下说",
+    "week": 12
+  },
+  {
+    "id": 4433,
+    "term": "keep me posted",
+    "meaning_cn": "随时告知我",
+    "week": 12
+  },
+  {
+    "id": 4434,
+    "term": "I appreciate your patience",
+    "meaning_cn": "感谢您的耐心",
+    "week": 12
+  },
+  {
+    "id": 4435,
+    "term": "thank you for your time",
+    "meaning_cn": "感谢您抽出时间",
+    "week": 12
+  },
+  {
+    "id": 4436,
+    "term": "looking forward to our cooperation",
+    "meaning_cn": "期待合作",
+    "week": 12
+  },
+  {
+    "id": 4437,
+    "term": "please do not hesitate to contact me",
+    "meaning_cn": "请随时联系我",
+    "week": 12
+  },
+  {
+    "id": 4438,
+    "term": "pending",
+    "meaning_cn": "待定；未决",
+    "week": 12
+  },
+  {
+    "id": 4439,
+    "term": "forthcoming",
+    "meaning_cn": "即将到来的",
+    "week": 12
+  },
+  {
+    "id": 4440,
+    "term": "upcoming",
+    "meaning_cn": "即将举行的",
+    "week": 12
+  },
+  {
+    "id": 4441,
+    "term": "overarching",
+    "meaning_cn": "总体的；统领的",
+    "week": 12
+  },
+  {
+    "id": 4442,
+    "term": "streamline",
+    "meaning_cn": "精简优化",
+    "week": 12
+  },
+  {
+    "id": 4443,
+    "term": "prioritize",
+    "meaning_cn": "优先排序",
+    "week": 12
+  },
+  {
+    "id": 4444,
+    "term": "escalate an issue",
+    "meaning_cn": "上报问题",
+    "week": 12
+  },
+  {
+    "id": 4445,
+    "term": "mitigate",
+    "meaning_cn": "减轻；缓解",
+    "week": 12
+  },
+  {
+    "id": 4446,
+    "term": "facilitate",
+    "meaning_cn": "促成；协助",
+    "week": 12
+  },
+  {
+    "id": 4447,
+    "term": "liaise with",
+    "meaning_cn": "与…联络协调",
+    "week": 12
+  },
+  {
+    "id": 4448,
+    "term": "coordinate with",
+    "meaning_cn": "与…协调",
+    "week": 12
+  },
+  {
+    "id": 4449,
+    "term": "align with",
+    "meaning_cn": "与…对齐",
+    "week": 12
+  },
+  {
+    "id": 4450,
+    "term": "kick off",
+    "meaning_cn": "启动",
+    "week": 12
+  },
+  {
+    "id": 4451,
+    "term": "roll out",
+    "meaning_cn": "推出；铺开",
+    "week": 12
+  },
+  {
+    "id": 4452,
+    "term": "phase in",
+    "meaning_cn": "分阶段引入",
+    "week": 12
+  },
+  {
+    "id": 4453,
+    "term": "phase out",
+    "meaning_cn": "逐步淘汰",
+    "week": 12
+  },
+  {
+    "id": 4454,
+    "term": "handover",
+    "meaning_cn": "交接",
+    "week": 12
+  },
+  {
+    "id": 4455,
+    "term": "sign-off",
+    "meaning_cn": "签批确认",
+    "week": 12
+  },
+  {
+    "id": 4456,
+    "term": "green light",
+    "meaning_cn": "批准放行",
+    "week": 12
+  },
+  {
+    "id": 4457,
+    "term": "red flag",
+    "meaning_cn": "警示信号",
+    "week": 12
+  },
+  {
+    "id": 4458,
+    "term": "bottleneck",
+    "meaning_cn": "瓶颈",
+    "week": 12
+  },
+  {
+    "id": 4459,
+    "term": "workaround",
+    "meaning_cn": "变通办法",
+    "week": 12
+  },
+  {
+    "id": 4460,
+    "term": "KPI",
+    "meaning_cn": "关键绩效指标",
+    "week": 12
+  },
+  {
+    "id": 4461,
+    "term": "milestone review",
+    "meaning_cn": "里程碑评审",
+    "week": 12
+  },
+  {
+    "id": 4462,
+    "term": "status update",
+    "meaning_cn": "进度更新",
+    "week": 12
+  },
+  {
+    "id": 4463,
+    "term": "weekly report",
+    "meaning_cn": "周报",
+    "week": 12
+  },
+  {
+    "id": 4464,
+    "term": "monthly report",
+    "meaning_cn": "月报",
+    "week": 12
+  },
+  {
+    "id": 4465,
+    "term": "executive summary",
+    "meaning_cn": "执行摘要",
+    "week": 12
+  },
+  {
+    "id": 4466,
+    "term": "white paper",
+    "meaning_cn": "白皮书",
+    "week": 12
+  },
+  {
+    "id": 4467,
+    "term": "testimonial",
+    "meaning_cn": "客户评价",
+    "week": 12
+  },
+  {
+    "id": 4468,
+    "term": "stakeholder engagement",
+    "meaning_cn": "利益相关方沟通",
+    "week": 12
+  },
+  {
+    "id": 4469,
+    "term": "change management",
+    "meaning_cn": "变革管理",
+    "week": 12
+  },
+  {
+    "id": 4470,
+    "term": "continuous improvement",
+    "meaning_cn": "持续改进",
+    "week": 12
+  },
+  {
+    "id": 4471,
+    "term": "post-mortem",
+    "meaning_cn": "事后复盘",
+    "week": 12
+  },
+  {
+    "id": 4472,
+    "term": "root cause",
+    "meaning_cn": "根本原因",
+    "week": 12
+  },
+  {
+    "id": 4473,
+    "term": "customer satisfaction",
+    "meaning_cn": "客户满意度",
+    "week": 12
+  },
+  {
+    "id": 4474,
+    "term": "voice of customer",
+    "meaning_cn": "客户之声",
+    "week": 12
+  },
+  {
+    "id": 4475,
+    "term": "pain point analysis",
+    "meaning_cn": "痛点分析",
+    "week": 12
+  },
+  {
+    "id": 4476,
+    "term": "decision criteria",
+    "meaning_cn": "决策标准",
+    "week": 12
+  },
+  {
+    "id": 4477,
+    "term": "evaluation matrix",
+    "meaning_cn": "评估矩阵",
+    "week": 12
+  },
+  {
+    "id": 4478,
+    "term": "vendor selection",
+    "meaning_cn": "供应商选择",
+    "week": 12
+  },
+  {
+    "id": 4479,
+    "term": "award ceremony",
+    "meaning_cn": "颁奖仪式（也指授标场合口语）",
+    "week": 12
+  },
+  {
+    "id": 4480,
+    "term": "kickoff call",
+    "meaning_cn": "启动电话会",
+    "week": 12
+  },
+  {
+    "id": 4481,
+    "term": "debrief",
+    "meaning_cn": "复盘会",
+    "week": 12
+  },
+  {
+    "id": 4482,
+    "term": "one-pager",
+    "meaning_cn": "一页纸材料",
+    "week": 12
+  },
+  {
+    "id": 4483,
+    "term": "FAQ",
+    "meaning_cn": "常见问题",
+    "week": 12
+  },
+  {
+    "id": 4484,
+    "term": "talk track",
+    "meaning_cn": "话术脚本",
+    "week": 12
+  },
+  {
+    "id": 4485,
+    "term": "closing remarks",
+    "meaning_cn": "结束语",
+    "week": 12
+  },
+  {
+    "id": 4486,
+    "term": "opening remarks",
+    "meaning_cn": "开场白",
+    "week": 12
+  },
+  {
+    "id": 4487,
+    "term": "Q&A",
+    "meaning_cn": "问答环节",
+    "week": 12
+  },
+  {
+    "id": 4488,
+    "term": "follow-up email",
+    "meaning_cn": "跟进邮件",
+    "week": 12
+  },
+  {
+    "id": 4489,
+    "term": "meeting notes",
+    "meaning_cn": "会议笔记",
+    "week": 12
+  },
+  {
+    "id": 4490,
+    "term": "shared drive",
+    "meaning_cn": "共享网盘",
+    "week": 12
+  },
+  {
+    "id": 4491,
+    "term": "final draft",
+    "meaning_cn": "终稿",
+    "week": 12
+  },
+  {
+    "id": 4492,
+    "term": "working draft",
+    "meaning_cn": "工作稿",
+    "week": 12
+  },
+  {
+    "id": 4493,
+    "term": "for discussion only",
+    "meaning_cn": "仅供讨论",
+    "week": 12
+  },
+  {
+    "id": 4494,
+    "term": "for approval",
+    "meaning_cn": "呈请批准",
+    "week": 12
+  },
+  {
+    "id": 4495,
+    "term": "as agreed",
+    "meaning_cn": "如先前约定",
+    "week": 12
+  },
+  {
+    "id": 4496,
+    "term": "kindly advise",
+    "meaning_cn": "请告知",
+    "week": 12
+  },
+  {
+    "id": 4497,
+    "term": "much obliged",
+    "meaning_cn": "非常感谢",
+    "week": 12
+  },
+  {
+    "id": 4498,
+    "term": "with thanks",
+    "meaning_cn": "谨致谢意",
+    "week": 12
+  },
+  {
+    "id": 6547,
+    "term": "deep dive",
+    "meaning_cn": "深入分析；深度研讨",
+    "week": 3
+  },
+  {
+    "id": 6548,
+    "term": "hit the ground running",
+    "meaning_cn": "一上手就能高效开展工作",
+    "week": 12
+  },
+  {
+    "id": 6549,
+    "term": "buy-in",
+    "meaning_cn": "认同与支持",
+    "week": 3
+  },
+  {
+    "id": 6550,
+    "term": "deliverable",
+    "meaning_cn": "交付物",
+    "week": 3
+  },
+  {
+    "id": 6551,
+    "term": "wrap-up",
+    "meaning_cn": "收尾；总结",
+    "week": 3
+  },
+  {
+    "id": 6552,
+    "term": "offline discussion",
+    "meaning_cn": "会后线下讨论",
+    "week": 3
+  },
+  {
+    "id": 6553,
+    "term": "action owner",
+    "meaning_cn": "行动项负责人",
+    "week": 3
+  },
+  {
+    "id": 6554,
+    "term": "hard stop",
+    "meaning_cn": "硬性截止时间",
+    "week": 3
+  },
+  {
+    "id": 6555,
+    "term": "hard skills",
+    "meaning_cn": "硬技能",
+    "week": 12
+  },
+  {
+    "id": 6556,
+    "term": "cross-functional",
+    "meaning_cn": "跨职能的",
+    "week": 12
+  },
+  {
+    "id": 6557,
+    "term": "silo",
+    "meaning_cn": "信息孤岛；各自为政",
+    "week": 12
+  },
+  {
+    "id": 6558,
+    "term": "transparency",
+    "meaning_cn": "透明度",
+    "week": 12
+  },
+  {
+    "id": 6559,
+    "term": "for your perusal",
+    "meaning_cn": "供您查阅",
+    "week": 3
+  },
+  {
+    "id": 6560,
+    "term": "with immediate effect",
+    "meaning_cn": "立即生效",
+    "week": 9
+  },
+  {
+    "id": 6563,
+    "term": "go-ahead",
+    "meaning_cn": "批准；许可开工",
+    "week": 6
+  },
+  {
+    "id": 6564,
+    "term": "heads-up",
+    "meaning_cn": "提前提醒",
+    "week": 3
+  },
+  {
+    "id": 6565,
+    "term": "FYSA",
+    "meaning_cn": "供知晓（For Your Situational Awareness）",
+    "week": 12
+  },
+  {
+    "id": 6566,
+    "term": "TL;DR",
+    "meaning_cn": "太长不读；摘要",
+    "week": 12
+  },
+  {
+    "id": 6567,
+    "term": "OOO",
+    "meaning_cn": "外出（Out of Office）",
+    "week": 3
+  },
+  {
+    "id": 6589,
+    "term": "KPI dashboard",
+    "meaning_cn": "KPI 看板",
+    "week": 12
+  },
+  {
+    "id": 6590,
+    "term": "OKR",
+    "meaning_cn": "目标与关键结果",
+    "week": 12
+  },
+  {
+    "id": 6591,
+    "term": "north star metric",
+    "meaning_cn": "北极星指标",
+    "week": 12
+  },
+  {
+    "id": 6628,
+    "term": "storyline",
+    "meaning_cn": "叙事主线",
+    "week": 12
+  },
+  {
+    "id": 6629,
+    "term": "handout",
+    "meaning_cn": "讲义；分发材料",
+    "week": 12
+  },
+  {
+    "id": 6630,
+    "term": "visual aid",
+    "meaning_cn": "视觉辅助",
+    "week": 12
+  },
+  {
+    "id": 6631,
+    "term": "drill down",
+    "meaning_cn": "下钻分析",
+    "week": 12
+  },
+  {
+    "id": 6632,
+    "term": "high-level overview",
+    "meaning_cn": "高层概览",
+    "week": 12
+  },
+  {
+    "id": 6641,
+    "term": "career path",
+    "meaning_cn": "职业路径",
+    "week": 12
+  },
+  {
+    "id": 6642,
+    "term": "onboarding",
+    "meaning_cn": "入职融入",
+    "week": 12
+  },
+  {
+    "id": 6643,
+    "term": "offboarding",
+    "meaning_cn": "离职交接",
+    "week": 12
+  },
+  {
+    "id": 6644,
+    "term": "mentorship",
+    "meaning_cn": "辅导；导师制",
+    "week": 12
+  },
+  {
+    "id": 6645,
+    "term": "upskilling",
+    "meaning_cn": "技能提升",
+    "week": 12
+  },
+  {
+    "id": 6646,
+    "term": "reskilling",
+    "meaning_cn": "转岗再培训",
+    "week": 12
+  },
+  {
+    "id": 6647,
+    "term": "remote work",
+    "meaning_cn": "远程办公",
+    "week": 12
+  },
+  {
+    "id": 6648,
+    "term": "hybrid work",
+    "meaning_cn": "混合办公",
+    "week": 12
+  },
+  {
+    "id": 6649,
+    "term": "results-oriented",
+    "meaning_cn": "结果导向的",
+    "week": 12
+  },
+  {
+    "id": 6650,
+    "term": "client-facing",
+    "meaning_cn": "面向客户的",
+    "week": 12
+  },
+  {
+    "id": 6651,
+    "term": "standard operating procedure",
+    "meaning_cn": "标准作业程序",
+    "week": 12
+  }
+]

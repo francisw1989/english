@@ -4,26 +4,56 @@ const db = require('./db');
 
 function loadReadings() {
   const file = path.join(__dirname, '..', '..', 'data', 'readings.json');
-  return JSON.parse(fs.readFileSync(file, 'utf8'));
+  const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+  return raw.map((r, index) => {
+    const id = r.id || `week-${r.week}${r.kind && r.kind !== 'article' ? `-${r.kind}` : ''}`;
+    return {
+      ...r,
+      id,
+      kind: r.kind || 'article',
+      week: Number(r.week),
+      _order: index,
+    };
+  });
+}
+
+function getReadingById(id) {
+  const key = String(id);
+  const all = loadReadings();
+  const direct = all.find((r) => r.id === key);
+  if (direct) return direct;
+  // Legacy: /readings/7 → week-7 article
+  if (/^\d+$/.test(key)) {
+    return (
+      all.find((r) => r.week === Number(key) && r.kind === 'article') ||
+      all.find((r) => r.week === Number(key)) ||
+      null
+    );
+  }
+  return null;
 }
 
 function getReadingByWeek(week) {
-  return loadReadings().find((r) => Number(r.week) === Number(week)) || null;
+  return getReadingById(String(week));
 }
 
 function getReadingProgressMap(userId) {
   const rows = db
-    .prepare('SELECT week, read_at, memorized FROM user_reading_progress WHERE user_id = ?')
+    .prepare(
+      'SELECT reading_id, read_at, memorized FROM user_reading_progress_by_id WHERE user_id = ?'
+    )
     .all(userId);
-  return new Map(rows.map((r) => [r.week, r]));
+  return new Map(rows.map((r) => [r.reading_id, r]));
 }
 
 function listReadingsForUser(userId) {
   const progress = getReadingProgressMap(userId);
   return loadReadings().map((r) => {
-    const p = progress.get(r.week);
+    const p = progress.get(r.id);
     return {
+      id: r.id,
       week: r.week,
+      kind: r.kind,
       title: r.title,
       title_cn: r.title_cn,
       summary: r.summary,
@@ -35,35 +65,43 @@ function listReadingsForUser(userId) {
   });
 }
 
-function markReading(userId, week, { memorized = false } = {}) {
-  const reading = getReadingByWeek(week);
+function listReadingsForWeek(userId, week) {
+  return listReadingsForUser(userId).filter((r) => Number(r.week) === Number(week));
+}
+
+function markReading(userId, readingId, { memorized = false } = {}) {
+  const reading = getReadingById(readingId);
   if (!reading) return null;
   db.prepare(
     `
-    INSERT INTO user_reading_progress (user_id, week, read_at, memorized)
+    INSERT INTO user_reading_progress_by_id (user_id, reading_id, read_at, memorized)
     VALUES (?, ?, datetime('now'), ?)
-    ON CONFLICT(user_id, week) DO UPDATE SET
+    ON CONFLICT(user_id, reading_id) DO UPDATE SET
       read_at = excluded.read_at,
-      memorized = CASE WHEN excluded.memorized = 1 THEN 1 ELSE user_reading_progress.memorized END
+      memorized = CASE WHEN excluded.memorized = 1 THEN 1 ELSE user_reading_progress_by_id.memorized END
   `
-  ).run(userId, week, memorized ? 1 : 0);
+  ).run(userId, reading.id, memorized ? 1 : 0);
+  const row = db
+    .prepare(
+      'SELECT memorized, read_at FROM user_reading_progress_by_id WHERE user_id = ? AND reading_id = ?'
+    )
+    .get(userId, reading.id);
   return {
-    week: Number(week),
+    id: reading.id,
+    week: reading.week,
+    kind: reading.kind,
     read: true,
-    memorized: Boolean(
-      db
-        .prepare(
-          'SELECT memorized FROM user_reading_progress WHERE user_id = ? AND week = ?'
-        )
-        .get(userId, week).memorized
-    ),
+    memorized: Boolean(row.memorized),
+    read_at: row.read_at,
   };
 }
 
 module.exports = {
   loadReadings,
+  getReadingById,
   getReadingByWeek,
   listReadingsForUser,
+  listReadingsForWeek,
   markReading,
   getReadingProgressMap,
 };

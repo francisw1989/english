@@ -1,0 +1,84 @@
+{
+  "themeCode": "english_ii",
+  "title": "英语二 12 周计划",
+  "subtitle": "按题型主题分组词汇（阅读 / 完形 / 新题型 / 翻译 / 写作 / 复盘）；词量因主题而异，学新词跟当前周走。",
+  "targetWords": 2300,
+  "dailyNewDefault": 30,
+  "features": {
+    "readings": false
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "打底：高频核心词",
+      "focus": ["english_ii_core"],
+      "theme": "建立英语二基础词感，优先吃掉最高频词"
+    },
+    {
+      "week": 2,
+      "title": "阅读基础词（一）",
+      "focus": ["english_ii_core"],
+      "theme": "议论文常见话题词：社会、教育、科技"
+    },
+    {
+      "week": 3,
+      "title": "阅读基础词（二）",
+      "focus": ["english_ii_core"],
+      "theme": "经济、管理、职场与公共议题用词"
+    },
+    {
+      "week": 4,
+      "title": "阅读进阶：观点与论证",
+      "focus": ["english_ii_core"],
+      "theme": "表示因果、对比、举例、结论的衔接与论证词"
+    },
+    {
+      "week": 5,
+      "title": "完形填空词群",
+      "focus": ["english_ii_core"],
+      "theme": "固定搭配、近义辨析与篇章逻辑词"
+    },
+    {
+      "week": 6,
+      "title": "新题型与信息匹配",
+      "focus": ["english_ii_core"],
+      "theme": "小标题、信息匹配常见概括词与信号词"
+    },
+    {
+      "week": 7,
+      "title": "翻译常用词",
+      "focus": ["english_ii_core"],
+      "theme": "书面语、抽象名词与长难句关键动词"
+    },
+    {
+      "week": 8,
+      "title": "写作词块（一）",
+      "focus": ["english_ii_core"],
+      "theme": "图表描述、趋势变化与数据表达"
+    },
+    {
+      "week": 9,
+      "title": "写作词块（二）",
+      "focus": ["english_ii_core"],
+      "theme": "观点阐述、建议措施与结尾升华"
+    },
+    {
+      "week": 10,
+      "title": "真题复盘词（一）",
+      "focus": ["english_ii_core"],
+      "theme": "回看错题与阅读生词，补齐薄弱义项"
+    },
+    {
+      "week": 11,
+      "title": "真题复盘词（二）",
+      "focus": ["english_ii_core"],
+      "theme": "完形与翻译易错词集中巩固"
+    },
+    {
+      "week": 12,
+      "title": "冲刺：薄弱与易混",
+      "focus": ["english_ii_core"],
+      "theme": "近形近义、熟词僻义与考前速记清单"
+    }
+  ]
+}

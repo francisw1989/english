@@ -16,63 +16,63 @@
     },
     {
       "week": 3,
-      "title": "邮件与商务跟进",
+      "title": "邮件、会议与商务跟进",
       "focus": ["biz_comms", "biz_quote"],
-      "theme": "询盘回复、跟进话术、报价要素扩展"
+      "theme": "询盘回复、会议主持、邮件套语与跟进话术"
     },
     {
       "week": 4,
-      "title": "一次设备与参数",
+      "title": "一次设备与参数（对齐思源公开规格）",
       "focus": ["power_products", "power_basics"],
-      "theme": "GIS/断路器等产品与额定参数表达"
+      "theme": "GIS/HGIS/C-GIS、密封结构与额定耐受/开断参数表达"
     },
     {
       "week": 5,
-      "title": "需求挖掘与方案销售",
+      "title": "需求挖掘与方案销售（含 FACTS/储能）",
       "focus": ["biz_comms", "power_products"],
-      "theme": "痛点、卖点、方案对比与产品价值词"
+      "theme": "痛点卖点 + STATCOM/SVG/储能等思源方案词"
     },
     {
       "week": 6,
-      "title": "招投标与技术应答",
-      "focus": ["biz_quote", "power_project"],
-      "theme": "标书、技术规范、符合性与评标用语"
+      "title": "招投标与销售流程英语",
+      "focus": ["biz_quote", "power_project", "biz_comms"],
+      "theme": "标书合规 + B2B 销售漏斗/RFP/商机管理用语"
     },
     {
       "week": 7,
-      "title": "异议处理与谈判",
+      "title": "异议处理与商务谈判",
       "focus": ["biz_quote", "biz_comms"],
-      "theme": "价格、交期、质量异议与谈判让步"
+      "theme": "完整句级议价话术 + 客户谈判对话演练"
     },
     {
       "week": 8,
-      "title": "项目交付与售后",
-      "focus": ["power_project", "power_products"],
-      "theme": "FAT/SAT、安装调试、质保与备件"
+      "title": "项目交付、售后与二次监测",
+      "focus": ["power_project", "power_products", "power_basics"],
+      "theme": "FAT/SAT、安装调试 + 保护自动化/在线监测"
     },
     {
       "week": 9,
-      "title": "合同、付款与合规",
+      "title": "合同、付款与贸易金融",
       "focus": ["biz_quote", "power_project"],
-      "theme": "合同条款、支付工具、合规与风险词"
+      "theme": "信用证、保函、发票单据与合规风险词"
     },
     {
       "week": 10,
-      "title": "物流、清关与交付",
+      "title": "物流、清关与 Incoterms",
       "focus": ["biz_quote", "power_project"],
-      "theme": "包装发运、贸易术语、清关与到货"
+      "theme": "提单空运单、货代、港口与贸易术语"
     },
     {
       "week": 11,
-      "title": "面试与客户对话高频",
-      "focus": ["biz_comms", "power_basics", "power_products"],
-      "theme": "自我介绍、行业问答、产品介绍话术词"
+      "title": "面试与客户对话（思源产品线话术）",
+      "focus": ["biz_comms", "power_basics", "power_products", "power_project"],
+      "theme": "三分钟介绍 + 思源场景客户/面试对话"
     },
     {
       "week": 12,
-      "title": "冲刺复盘与进阶表达",
+      "title": "冲刺：演讲、汇报与职场表达",
       "focus": ["biz_comms", "biz_quote", "power_project"],
-      "theme": "高频巩固补充 + 进阶商务/项目表达"
+      "theme": "演示、复盘、KPI 与高频商务口语/邮件收尾"
     }
   ]
 }

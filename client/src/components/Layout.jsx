@@ -1,20 +1,26 @@
 import React, { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth';
+import { useTheme } from '../theme';
 
 const LINKS = [
   { to: '/', end: true, label: '今日' },
   { to: '/plan', label: '计划' },
   { to: '/learn', label: '学新词' },
   { to: '/review', label: '复习' },
+  { to: '/exam', label: '考试' },
   { to: '/packs', label: '词包' },
+  { to: '/words', label: '词库' },
+  { to: '/notebook', label: '生词本' },
 ];
 
 export default function Layout() {
   const { user, logout } = useAuth();
+  const { themes, activeTheme, switchTheme } = useTheme();
   const navigate = useNavigate();
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [switching, setSwitching] = useState(false);
 
   useEffect(() => {
     setMenuOpen(false);
@@ -26,13 +32,44 @@ export default function Layout() {
     navigate('/login');
   }
 
+  async function onThemeChange(e) {
+    const code = e.target.value;
+    if (!code || code === activeTheme?.code) return;
+    setSwitching(true);
+    try {
+      await switchTheme(code);
+      // Refresh current page data by remounting via soft navigation
+      navigate(location.pathname + location.search, { replace: true });
+      window.dispatchEvent(new Event('theme-changed'));
+    } catch (err) {
+      // eslint-disable-next-line no-alert
+      alert(err.message || '切换主题失败');
+    } finally {
+      setSwitching(false);
+    }
+  }
+
   return (
     <div className="app-shell">
       <header className={`topbar ${menuOpen ? 'menu-open' : ''}`}>
         <div className="brand">
-          <span className="brand-mark">VoltVocab</span>
-          <span className="brand-sub">海外电力销售词库</span>
+          <span className="brand-mark">自学英语</span>
         </div>
+
+        <label className="theme-switch desktop-only" title="切换学习主题">
+          <select
+            value={activeTheme?.code || ''}
+            onChange={onThemeChange}
+            disabled={switching || !themes.length}
+            aria-label="切换学习主题"
+          >
+            {themes.map((t) => (
+              <option key={t.code} value={t.code}>
+                {t.name}
+              </option>
+            ))}
+          </select>
+        </label>
 
         <button
           type="button"
@@ -45,6 +82,21 @@ export default function Layout() {
         </button>
 
         <nav className={`nav ${menuOpen ? 'open' : ''}`}>
+          <label className="theme-switch mobile-only">
+            <span className="theme-switch-label">学习主题</span>
+            <select
+              value={activeTheme?.code || ''}
+              onChange={onThemeChange}
+              disabled={switching || !themes.length}
+              aria-label="切换学习主题"
+            >
+              {themes.map((t) => (
+                <option key={t.code} value={t.code}>
+                  {t.name}
+                </option>
+              ))}
+            </select>
+          </label>
           {LINKS.map((link) => (
             <NavLink key={link.to} to={link.to} end={link.end}>
               {link.label}
@@ -70,7 +122,7 @@ export default function Layout() {
         </div>
       </header>
       <main className="main">
-        <Outlet />
+        <Outlet key={activeTheme?.code || 'theme'} />
       </main>
     </div>
   );

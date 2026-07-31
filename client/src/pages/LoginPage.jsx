@@ -29,10 +29,10 @@ export default function LoginPage() {
   return (
     <div className="auth-page">
       <div className="auth-panel">
-        <p className="eyebrow">Sieyuan Overseas Sales Prep</p>
-        <h1>VoltVocab</h1>
+        <p className="eyebrow">按主题自学 · 看背写练</p>
+        <h1>自学英语</h1>
         <p className="lede">
-          面向海外电力销售的商务与行业词库。用间隔重复稳住词量，冲刺岗位英语门槛。
+          海外电力销售、考研英语二等学习主题，按主题隔离背词；词库与生词本统一管理，间隔重复稳住词量。
         </p>
         <form onSubmit={handleSubmit} className="auth-form">
           <label>

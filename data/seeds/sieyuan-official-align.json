@@ -1,0 +1,972 @@
+[
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "HGIS",
+    "phonetic": "",
+    "meaning_cn": "混合气体绝缘开关设备（Hybrid GIS）",
+    "example_en": "Sieyuan supplies HGIS for projects that need a compact footprint with flexible outdoor arrangement.",
+    "example_cn": "思源为需要紧凑占地且户外布置灵活的项目提供 HGIS。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "C-GIS",
+    "phonetic": "",
+    "meaning_cn": "充气式气体绝缘开关柜（中压）",
+    "example_en": "C-GIS is widely used in medium-voltage distribution when space and environmental sealing matter.",
+    "example_cn": "当地盘与环境密封要求高时，中压配电广泛采用 C-GIS。",
+    "tags": ["sieyuan", "mv"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "Clean Air",
+    "phonetic": "",
+    "meaning_cn": "清洁空气（无 SF6 绝缘气体方案）",
+    "example_en": "Our Clean Air gas-insulated switchgear offers an SF6-free option for green substations.",
+    "example_cn": "我方 Clean Air 气体绝缘开关柜为绿色变电站提供无 SF6 方案。",
+    "tags": ["sieyuan", "env"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "three-phase enclosed",
+    "phonetic": "",
+    "meaning_cn": "三相共箱/三相封闭",
+    "example_en": "The ZF28A-145 GIS adopts a three-phase enclosed structure for flexible engineering arrangement.",
+    "example_cn": "ZF28A-145 GIS 采用三相共箱结构，便于灵活工程布置。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "three-phase common enclosure",
+    "phonetic": "",
+    "meaning_cn": "三相共箱外壳",
+    "example_en": "A three-phase common enclosure design reduces bay width and simplifies transport of the whole bay.",
+    "example_cn": "三相共箱设计可减小间隔宽度，并简化整间隔运输。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "single-phase enclosed",
+    "phonetic": "",
+    "meaning_cn": "单相封闭（分相）",
+    "example_en": "Some GIS designs use single-phase enclosed feeders combined with three-phase enclosed busbars.",
+    "example_cn": "部分 GIS 采用单相封闭出线与三相共箱母线组合。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "gas-tight enclosure",
+    "phonetic": "",
+    "meaning_cn": "气密外壳",
+    "example_en": "All live parts are housed in a pressure-resistant and gas-tight enclosure.",
+    "example_cn": "所有带电部分置于耐压且气密的外壳中。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "flanged joint",
+    "phonetic": "",
+    "meaning_cn": "法兰连接",
+    "example_en": "The GIS is assembled from standard modules through flanged joints for flexible layout.",
+    "example_cn": "GIS 通过法兰连接由标准模块组装，便于灵活布置。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "double-channel sealing",
+    "phonetic": "",
+    "meaning_cn": "双道密封",
+    "example_en": "Double-channel sealing helps keep the annual gas leakage rate below 0.1%.",
+    "example_cn": "双道密封有助于将年漏气率控制在 0.1% 以下。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "annual gas leakage rate",
+    "phonetic": "",
+    "meaning_cn": "年漏气率",
+    "example_en": "Please confirm that the annual gas leakage rate complies with IEC requirements.",
+    "example_cn": "请确认年漏气率符合 IEC 要求。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "gas leakage",
+    "phonetic": "",
+    "meaning_cn": "漏气",
+    "example_en": "Low gas leakage is a key reliability claim in our GIS technical brochure.",
+    "example_cn": "低漏气是我方 GIS 技术手册中的关键可靠性卖点。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "three-position disconnector",
+    "phonetic": "",
+    "meaning_cn": "三工位隔离开关",
+    "example_en": "The three-position disconnector integrates isolation and earthing functions in one device.",
+    "example_cn": "三工位隔离开关将隔离与接地功能集成在一台装置中。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "mechanical interlock",
+    "phonetic": "",
+    "meaning_cn": "机械联锁",
+    "example_en": "A mechanical interlock between isolation and earthing prevents dangerous misoperation.",
+    "example_cn": "隔离与接地之间的机械联锁可防止危险误操作。",
+    "tags": ["sieyuan", "safety"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "misoperation",
+    "phonetic": "",
+    "meaning_cn": "误操作",
+    "example_en": "Interlocks and clear operating procedures reduce the risk of misoperation on site.",
+    "example_cn": "联锁与清晰操作程序可降低现场误操作风险。",
+    "tags": ["sieyuan", "safety"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "spring operating mechanism",
+    "phonetic": "",
+    "meaning_cn": "弹簧操动机构",
+    "example_en": "The circuit breaker is equipped with a spring operating mechanism for reliable switching.",
+    "example_cn": "断路器配置弹簧操动机构，以保证可靠分合。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "horizontally arranged",
+    "phonetic": "",
+    "meaning_cn": "水平布置的",
+    "example_en": "A horizontally arranged circuit breaker is convenient for overhauling and emergency maintenance.",
+    "example_cn": "水平布置的断路器便于检修与应急维护。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "metal-enclosed switchgear",
+    "phonetic": "",
+    "meaning_cn": "金属封闭开关设备",
+    "example_en": "Medium-voltage metal-enclosed switchgear is standard in industrial distribution rooms.",
+    "example_cn": "中压金属封闭开关设备是工业配电室的标准配置。",
+    "tags": ["sieyuan", "mv"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "power-frequency withstand voltage",
+    "phonetic": "",
+    "meaning_cn": "工频耐受电压",
+    "example_en": "The datasheet lists the rated power-frequency withstand voltage for phase to ground and across the isolating distance.",
+    "example_cn": "数据表列出对地及断口间的额定工频耐受电压。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "across isolating distance",
+    "phonetic": "",
+    "meaning_cn": "断口间 / 隔离断口",
+    "example_en": "Lightning impulse withstand voltage across isolating distance is specified separately in the tender.",
+    "example_cn": "招标文件中单独规定了隔离断口的雷电冲击耐受电压。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "phase to phase",
+    "phonetic": "",
+    "meaning_cn": "相间",
+    "example_en": "Please check both phase-to-phase and phase-to-ground insulation levels.",
+    "example_cn": "请同时核对相间与相对地绝缘水平。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "phase to ground",
+    "phonetic": "",
+    "meaning_cn": "相对地",
+    "example_en": "Rated lightning impulse withstand voltage phase to ground is 650 kV for this GIS type.",
+    "example_cn": "该型 GIS 相对地额定雷电冲击耐受电压为 650 千伏。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "rated duration of short-circuit",
+    "phonetic": "",
+    "meaning_cn": "短路持续时间（额定）",
+    "example_en": "The rated duration of short-circuit is typically 3 s or 4 s depending on the utility specification.",
+    "example_cn": "根据电力公司规范，额定短路持续时间通常为 3 秒或 4 秒。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "rated short-circuit making current",
+    "phonetic": "",
+    "meaning_cn": "额定短路关合电流",
+    "example_en": "Confirm the rated short-circuit making current matches the system peak fault level.",
+    "example_cn": "请确认额定短路关合电流与系统峰值故障水平匹配。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "rated short-circuit breaking current",
+    "phonetic": "",
+    "meaning_cn": "额定短路开断电流",
+    "example_en": "Our ZF28 GIS can provide a rated short-circuit breaking current up to 63 kA.",
+    "example_cn": "我方 ZF28 GIS 可提供最高 63 千安的额定短路开断电流。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "whole bay",
+    "phonetic": "",
+    "meaning_cn": "整间隔",
+    "example_en": "Three-phase integrated transportation of the whole bay shortens on-site installation time.",
+    "example_cn": "整间隔三相整体运输可缩短现场安装时间。",
+    "tags": ["sieyuan", "project"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "outgoing line",
+    "phonetic": "",
+    "meaning_cn": "出线",
+    "example_en": "Busbars and outgoing lines are arranged on both sides of the circuit breaker for safer inspection.",
+    "example_cn": "母线与出线布置在断路器两侧，便于更安全巡视。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "routing inspection",
+    "phonetic": "",
+    "meaning_cn": "巡视；巡回检查",
+    "example_en": "Side maintenance accesses allow routing inspection without entering the bay.",
+    "example_cn": "侧面检修通道可在不进入间隔的情况下进行巡视。",
+    "tags": ["sieyuan", "ops"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "overhauling",
+    "phonetic": "",
+    "meaning_cn": "检修；大修",
+    "example_en": "Horizontal breaker arrangement reduces impact to the foundation and eases overhauling.",
+    "example_cn": "断路器水平布置可减轻对基础的冲击并便于检修。",
+    "tags": ["sieyuan", "ops"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "interchangeable modules",
+    "phonetic": "",
+    "meaning_cn": "可互换模块",
+    "example_en": "Standardized flanges make modules highly interchangeable for future bay extension.",
+    "example_cn": "标准化法兰使模块高度可互换，便于未来间隔扩建。",
+    "tags": ["sieyuan", "value"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "insulation margin",
+    "phonetic": "",
+    "meaning_cn": "绝缘裕度",
+    "example_en": "A larger insulation margin improves long-term reliability in harsh climates.",
+    "example_cn": "更大的绝缘裕度可提升严酷气候下的长期可靠性。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "weather resistance",
+    "phonetic": "",
+    "meaning_cn": "耐候性",
+    "example_en": "Strong weather resistance is required for outdoor GIS and switchyard equipment.",
+    "example_cn": "户外 GIS 与开关站设备需要强耐候性。",
+    "tags": ["sieyuan", "env"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "corrosion-resistant",
+    "phonetic": "",
+    "meaning_cn": "耐腐蚀的",
+    "example_en": "A corrosion-resistant enclosure is recommended for coastal substations.",
+    "example_cn": "滨海变电站建议采用耐腐蚀外壳。",
+    "tags": ["sieyuan", "env"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "STATCOM",
+    "phonetic": "",
+    "meaning_cn": "静止同步补偿器（静同步补偿装置）",
+    "example_en": "STATCOM provides dynamic reactive power compensation and helps stabilize system voltage.",
+    "example_cn": "STATCOM 提供动态无功补偿，并有助于稳定系统电压。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "SVG",
+    "phonetic": "",
+    "meaning_cn": "静止无功发生器（国内常称，对应 STATCOM）",
+    "example_en": "In China the same technology is often called SVG; internationally customers usually say STATCOM.",
+    "example_cn": "国内常称 SVG；国际客户通常说 STATCOM。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "FACTS",
+    "phonetic": "",
+    "meaning_cn": "柔性交流输电系统",
+    "example_en": "STATCOM is a key FACTS device for flexible AC transmission and grid support.",
+    "example_cn": "STATCOM 是柔性交流输电与电网支撑的关键 FACTS 装置。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "reactive power compensation",
+    "phonetic": "",
+    "meaning_cn": "无功补偿",
+    "example_en": "Utilities buy STATCOM mainly for fast reactive power compensation and voltage support.",
+    "example_cn": "电力公司采购 STATCOM 主要用于快速无功补偿与电压支撑。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "dynamic reactive power",
+    "phonetic": "",
+    "meaning_cn": "动态无功",
+    "example_en": "Dynamic reactive power response in milliseconds is a core selling point of modern STATCOM.",
+    "example_cn": "毫秒级动态无功响应是现代 STATCOM 的核心卖点。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "VSC",
+    "phonetic": "",
+    "meaning_cn": "电压源换流器（Voltage Sourced Converter）",
+    "example_en": "STATCOM equipment includes VSC valves, cooling, and a control and protection system.",
+    "example_cn": "STATCOM 设备包含电压源换流阀、冷却以及控制保护系统。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "AVC",
+    "phonetic": "",
+    "meaning_cn": "自动电压控制（Automatic Voltage Control）",
+    "example_en": "AVC can be integrated with the STATCOM monitoring platform based on project needs.",
+    "example_cn": "可根据工程需要将 AVC 与 STATCOM 监控平台集成。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "voltage flicker",
+    "phonetic": "",
+    "meaning_cn": "电压闪变",
+    "example_en": "STATCOM can suppress voltage flicker caused by industrial impulsive loads.",
+    "example_cn": "STATCOM 可抑制工业冲击负荷引起的电压闪变。",
+    "tags": ["sieyuan", "pq"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "oscillation suppression",
+    "phonetic": "",
+    "meaning_cn": "振荡抑制",
+    "example_en": "Wideband oscillation suppression is increasingly requested in renewable-rich grids.",
+    "example_cn": "高比例新能源电网越来越多要求宽频振荡抑制。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "fault ride-through",
+    "phonetic": "",
+    "meaning_cn": "故障穿越",
+    "example_en": "Customers often ask about LVRT and HVRT fault ride-through capability.",
+    "example_cn": "客户常询问低电压/高电压故障穿越能力。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "LVRT",
+    "phonetic": "",
+    "meaning_cn": "低电压穿越",
+    "example_en": "LVRT performance must meet the local grid code for renewable interconnection.",
+    "example_cn": "低电压穿越性能须满足当地新能源并网规程。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "HVRT",
+    "phonetic": "",
+    "meaning_cn": "高电压穿越",
+    "example_en": "Please include HVRT test evidence in the technical proposal package.",
+    "example_cn": "请在技术投标文件中纳入高电压穿越试验证明。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "energy storage",
+    "phonetic": "",
+    "meaning_cn": "储能",
+    "example_en": "Sieyuan also provides energy storage solutions alongside traditional T&D equipment.",
+    "example_cn": "思源在传统输配电设备之外也提供储能方案。",
+    "tags": ["sieyuan", "ess"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "BESS",
+    "phonetic": "",
+    "meaning_cn": "电池储能系统（Battery Energy Storage System）",
+    "example_en": "Utility-scale BESS projects often need tight coordination with STATCOM and protection.",
+    "example_cn": "电网级 BESS 项目常需与 STATCOM 及保护紧密配合。",
+    "tags": ["sieyuan", "ess"]
+  },
+  {
+    "week": 5,
+    "pack": "power_project",
+    "term": "full life cycle",
+    "phonetic": "",
+    "meaning_cn": "全生命周期",
+    "example_en": "We emphasize full life cycle management, reliable quality, and timely after-sales service.",
+    "example_cn": "我们强调全生命周期管理、可靠质量与及时售后。",
+    "tags": ["sieyuan", "value"]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "customized solutions",
+    "phonetic": "",
+    "meaning_cn": "定制化解决方案",
+    "example_en": "Sieyuan positions itself on customized solutions and professional engineering services.",
+    "example_cn": "思源以定制化解决方案与专业工程服务作为定位。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 5,
+    "pack": "biz_comms",
+    "term": "engineering services",
+    "phonetic": "",
+    "meaning_cn": "工程服务",
+    "example_en": "Beyond equipment supply, we can provide engineering services for substation packages.",
+    "example_cn": "除设备供货外，我们还可为变电站成套项目提供工程服务。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "dead tank circuit breaker",
+    "phonetic": "",
+    "meaning_cn": "罐式断路器（落地罐式）",
+    "example_en": "Dead tank circuit breakers are often showcased together with GIS in overseas exhibitions.",
+    "example_cn": "海外展会上罐式断路器常与 GIS 一同展示。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "instrument transformer",
+    "phonetic": "",
+    "meaning_cn": "互感器（仪表用）",
+    "example_en": "High-voltage instrument transformers are part of a complete substation primary package.",
+    "example_cn": "高压互感器是完整变电站一次成套的一部分。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "power capacitor",
+    "phonetic": "",
+    "meaning_cn": "电力电容器",
+    "example_en": "Integrated capacitor banks improve power factor at industrial and utility substations.",
+    "example_cn": "成套电容器组可改善工业与公用变电站的功率因数。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "neutral grounding",
+    "phonetic": "",
+    "meaning_cn": "中性点接地",
+    "example_en": "Neutral grounding devices protect transformers against overvoltage events.",
+    "example_cn": "中性点接地装置保护变压器免受过电压影响。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "substation automation",
+    "phonetic": "",
+    "meaning_cn": "变电站自动化",
+    "example_en": "Substation automation and primary switchgear are often tendered as related packages.",
+    "example_cn": "变电站自动化与一次开关设备常作为关联标段招标。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "control and protection system",
+    "phonetic": "",
+    "meaning_cn": "控制保护系统",
+    "example_en": "The STATCOM scope includes the control and protection system and optional dual redundancy.",
+    "example_cn": "STATCOM 范围包含控制保护系统及可选的双重化冗余。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "dual redundant",
+    "phonetic": "",
+    "meaning_cn": "双重化冗余的",
+    "example_en": "Critical stations may require a dual redundant control system for higher availability.",
+    "example_cn": "关键厂站可能要求双重化控制系统以提高可用性。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "protection panel",
+    "phonetic": "",
+    "meaning_cn": "保护屏/保护盘",
+    "example_en": "Interval protection panels can be supplied as an extensible configuration.",
+    "example_cn": "间隔保护屏可作为扩展配置供货。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "relay protection",
+    "phonetic": "",
+    "meaning_cn": "继电保护",
+    "example_en": "Relay protection equipment up to 330 kV is listed in Sieyuan's published product scope.",
+    "example_cn": "思源公开产品范围包含 330 千伏及以下继电保护设备。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "online monitoring",
+    "phonetic": "",
+    "meaning_cn": "在线监测",
+    "example_en": "Online monitoring of transformers, SF6, and partial discharge supports predictive maintenance.",
+    "example_cn": "变压器、SF6 与局部放电在线监测支撑预测性维护。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "partial discharge monitoring",
+    "phonetic": "",
+    "meaning_cn": "局部放电监测",
+    "example_en": "Partial discharge monitoring systems are offered for GIS and transformer assets.",
+    "example_cn": "可为 GIS 与变压器资产提供局部放电监测系统。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "SF6 monitoring",
+    "phonetic": "",
+    "meaning_cn": "SF6 监测",
+    "example_en": "SF6 monitoring helps detect abnormal leakage before a forced outage occurs.",
+    "example_cn": "SF6 监测有助于在强迫停运前发现异常泄漏。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "dissolved gas analysis",
+    "phonetic": "",
+    "meaning_cn": "油中溶解气体分析（DGA/色谱）",
+    "example_en": "Transformer oil dissolved gas analysis is a common online monitoring option.",
+    "example_cn": "变压器油中溶解气体分析是常见的在线监测选项。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "distribution automation",
+    "phonetic": "",
+    "meaning_cn": "配电自动化",
+    "example_en": "Distribution automation products such as FTU and DTU appear in Sieyuan's portfolio tags.",
+    "example_cn": "FTU、DTU 等配电自动化产品出现在思源产品组合标签中。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_products",
+    "term": "FTU",
+    "phonetic": "",
+    "meaning_cn": "馈线终端单元（Feeder Terminal Unit）",
+    "example_en": "An FTU collects feeder status and supports fault location on the distribution network.",
+    "example_cn": "FTU 采集馈线状态并支持配电网故障定位。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_products",
+    "term": "DTU",
+    "phonetic": "",
+    "meaning_cn": "配电站所终端（Distribution Terminal Unit）",
+    "example_en": "DTU is used for monitoring and control at distribution switching stations.",
+    "example_cn": "DTU 用于配电开关站的监控。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "secondary wiring",
+    "phonetic": "",
+    "meaning_cn": "二次接线",
+    "example_en": "Clarify secondary wiring interface responsibility between the GIS supplier and the automation vendor.",
+    "example_cn": "请澄清 GIS 供货方与自动化厂家之间的二次接线接口责任。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "AC/DC power supply",
+    "phonetic": "",
+    "meaning_cn": "交直流电源（站用）",
+    "example_en": "Integrated AC/DC power supply can be offered with control and protection panels.",
+    "example_cn": "控制保护屏可配套提供交直流电源。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_products",
+    "term": "cast resin dry type transformer",
+    "phonetic": "",
+    "meaning_cn": "浇注式干式变压器",
+    "example_en": "Cast resin dry type transformers are listed in Sieyuan's distribution product portfolio.",
+    "example_cn": "浇注式干式变压器列入思源配电产品组合。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 8,
+    "pack": "power_products",
+    "term": "water cooling system",
+    "phonetic": "",
+    "meaning_cn": "水冷系统",
+    "example_en": "Large STATCOM valves usually require a dedicated water cooling system.",
+    "example_cn": "大型 STATCOM 换流阀通常需要专用的水冷系统。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 11,
+    "pack": "power_products",
+    "term": "transmission and transformation",
+    "phonetic": "",
+    "meaning_cn": "输变电",
+    "example_en": "Sieyuan's portfolio covers transmission and transformation as well as distribution and utilization.",
+    "example_cn": "思源产品覆盖输变电以及配电用电领域。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "power_products",
+    "term": "distribution and utilization",
+    "phonetic": "",
+    "meaning_cn": "配电与用电",
+    "example_en": "For industrial customers we often start from distribution and utilization equipment needs.",
+    "example_cn": "对工业客户，我们常从配电与用电设备需求切入。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "product portfolio",
+    "phonetic": "",
+    "meaning_cn": "产品组合；产品线",
+    "example_en": "I can briefly walk you through our high-voltage switchgear product portfolio.",
+    "example_cn": "我可以简要介绍我们的高压开关设备产品组合。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "substation package",
+    "phonetic": "",
+    "meaning_cn": "变电站成套（方案/供货）",
+    "example_en": "We can quote a substation package including GIS, transformers, and automation interfaces.",
+    "example_cn": "我们可以报价包含 GIS、变压器与自动化接口的变电站成套方案。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "turnkey substation",
+    "phonetic": "",
+    "meaning_cn": "交钥匙变电站",
+    "example_en": "Some overseas EPCs prefer a turnkey substation scope with single-point responsibility.",
+    "example_cn": "部分海外 EPC 更倾向单一责任主体的交钥匙变电站范围。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "biz_quote",
+    "term": "technical brochure",
+    "phonetic": "",
+    "meaning_cn": "技术手册/产品彩页",
+    "example_en": "I will send the STATCOM technical brochure and a recent reference list today.",
+    "example_cn": "我今天会发送 STATCOM 技术手册与近期业绩清单。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "grid code",
+    "phonetic": "",
+    "meaning_cn": "电网规程/并网准则",
+    "example_en": "All offered ratings must comply with the employer's grid code and IEC standards.",
+    "example_cn": "所报额定值须符合业主电网规程与 IEC 标准。",
+    "tags": ["sieyuan", "tender"]
+  },
+  {
+    "week": 11,
+    "pack": "power_products",
+    "term": "high-voltage switchgear",
+    "phonetic": "",
+    "meaning_cn": "高压开关设备",
+    "example_en": "High-voltage switchgear is a core product family for overseas utility tenders.",
+    "example_cn": "高压开关设备是海外电力公司招标的核心产品族之一。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "power_products",
+    "term": "medium-voltage switchgear",
+    "phonetic": "",
+    "meaning_cn": "中压开关设备",
+    "example_en": "Medium-voltage switchgear and RMU are typical follow-on packages after HV GIS awards.",
+    "example_cn": "中压开关设备与环网柜是高压 GIS 中标后常见的后续标包。",
+    "tags": ["sieyuan", "interview"]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "reference list",
+    "phonetic": "",
+    "meaning_cn": "业绩清单",
+    "example_en": "Overseas customers usually ask for a country-wise GIS reference list.",
+    "example_cn": "海外客户通常会要按国家划分的 GIS 业绩清单。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "on-site installation",
+    "phonetic": "",
+    "meaning_cn": "现场安装",
+    "example_en": "Modular GIS delivery reduces risk during on-site installation and commissioning.",
+    "example_cn": "模块化 GIS 交货可降低现场安装与调试风险。",
+    "tags": ["sieyuan", "project"]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "power factor",
+    "phonetic": "",
+    "meaning_cn": "功率因数",
+    "example_en": "STATCOM and capacitor banks are both used to improve power factor, but with different dynamics.",
+    "example_cn": "STATCOM 与电容器组都用于改善功率因数，但动态特性不同。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 11,
+    "pack": "power_products",
+    "term": "hybrid gas insulated switchgear",
+    "phonetic": "",
+    "meaning_cn": "混合气体绝缘开关设备（HGIS 全称）",
+    "example_en": "Hybrid gas insulated switchgear is positioned between AIS and full GIS solutions.",
+    "example_cn": "混合气体绝缘开关设备定位在 AIS 与全 GIS 方案之间。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 11,
+    "pack": "power_basics",
+    "term": "flexible AC transmission",
+    "phonetic": "",
+    "meaning_cn": "柔性交流输电",
+    "example_en": "FACTS devices enable more flexible AC transmission under changing renewable output.",
+    "example_cn": "在新能源出力变化时，FACTS 装置使交流输电更灵活。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "value proposition",
+    "phonetic": "",
+    "meaning_cn": "价值主张",
+    "example_en": "Our value proposition for GIS is compact layout, low leakage, and proven overseas references.",
+    "example_cn": "我们对 GIS 的价值主张是紧凑布置、低漏气与经证实的海外业绩。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "pressure-resistant",
+    "phonetic": "",
+    "meaning_cn": "耐压的（外壳）",
+    "example_en": "Components are installed in pressure-resistant enclosures filled with insulating gas.",
+    "example_cn": "部件安装在充有绝缘气体的耐压外壳中。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "standardized dimensions",
+    "phonetic": "",
+    "meaning_cn": "标准化尺寸",
+    "example_en": "Connecting flanges of standardized dimensions support flexible configuration and expansion.",
+    "example_cn": "标准化尺寸的连接法兰支持灵活配置与扩建。",
+    "tags": ["sieyuan", "gis"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "rated frequency",
+    "phonetic": "",
+    "meaning_cn": "额定频率",
+    "example_en": "Confirm whether the rated frequency is 50 Hz or 60 Hz for the target market.",
+    "example_cn": "请确认目标市场额定频率是 50 赫兹还是 60 赫兹。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "monitoring platform",
+    "phonetic": "",
+    "meaning_cn": "监控平台",
+    "example_en": "A STATCOM monitoring platform can track impedance and power quality in real time.",
+    "example_cn": "STATCOM 监控平台可实时跟踪阻抗与电能质量。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_project",
+    "term": "predictive maintenance",
+    "phonetic": "",
+    "meaning_cn": "预测性维护",
+    "example_en": "Online monitoring data enables predictive maintenance instead of only time-based overhauls.",
+    "example_cn": "在线监测数据使预测性维护成为可能，而不仅依赖定期检修。",
+    "tags": ["sieyuan", "aftersales"]
+  },
+  {
+    "week": 5,
+    "pack": "power_basics",
+    "term": "system voltage",
+    "phonetic": "",
+    "meaning_cn": "系统电压",
+    "example_en": "STATCOM helps stabilize system voltage during rapid load or generation changes.",
+    "example_cn": "在负荷或发电快速变化时，STATCOM 有助于稳定系统电压。",
+    "tags": ["sieyuan", "facts"]
+  },
+  {
+    "week": 11,
+    "pack": "biz_comms",
+    "term": "overseas reference",
+    "phonetic": "",
+    "meaning_cn": "海外业绩/海外参考项目",
+    "example_en": "I can share overseas references for 145 kV and 252 kV GIS projects.",
+    "example_cn": "我可以分享 145 千伏与 252 千伏 GIS 的海外业绩。",
+    "tags": ["sieyuan", "sales"]
+  },
+  {
+    "week": 4,
+    "pack": "power_products",
+    "term": "SF6-free",
+    "phonetic": "",
+    "meaning_cn": "无 SF6 的",
+    "example_en": "More tenders now explicitly ask for SF6-free or Clean Air alternatives.",
+    "example_cn": "越来越多招标明确要求无 SF6 或 Clean Air 替代方案。",
+    "tags": ["sieyuan", "env"]
+  },
+  {
+    "week": 4,
+    "pack": "power_basics",
+    "term": "short-duration withstand voltage",
+    "phonetic": "",
+    "meaning_cn": "短时耐受电压",
+    "example_en": "Rated short-duration power-frequency withstand voltage is a mandatory line in GIS datasheets.",
+    "example_cn": "额定短时工频耐受电压是 GIS 数据表中的必填项。",
+    "tags": ["sieyuan", "param"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "busbar protection",
+    "phonetic": "",
+    "meaning_cn": "母线保护",
+    "example_en": "Busbar protection settings must match the GIS single-line diagram and CT ratios.",
+    "example_cn": "母线保护整定须与 GIS 单线图及 CT 变比一致。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 8,
+    "pack": "power_basics",
+    "term": "transformer protection",
+    "phonetic": "",
+    "meaning_cn": "变压器保护",
+    "example_en": "Transformer protection and bay control are typical secondary interfaces in a turnkey package.",
+    "example_cn": "变压器保护与间隔控制是交钥匙成套中的典型二次接口。",
+    "tags": ["sieyuan", "secondary"]
+  },
+  {
+    "week": 5,
+    "pack": "power_products",
+    "term": "dry type transformer",
+    "phonetic": "",
+    "meaning_cn": "干式变压器",
+    "example_en": "Dry type transformers are preferred indoors where oil-filled units face fire constraints.",
+    "example_cn": "在油浸式受消防限制的户内场景，更倾向干式变压器。",
+    "tags": ["sieyuan", "product"]
+  },
+  {
+    "week": 11,
+    "pack": "power_project",
+    "term": "equipment procurement",
+    "phonetic": "",
+    "meaning_cn": "设备采购",
+    "example_en": "EPC scope may cover engineering design, equipment procurement, installation, and commissioning.",
+    "example_cn": "EPC 范围可涵盖工程设计、设备采购、安装与调试。",
+    "tags": ["sieyuan", "project"]
+  }
+]

@@ -23,17 +23,51 @@ export default function PlanPage() {
   if (error) return <p className="error">{error}</p>;
   if (!data) return <p className="muted">加载学习计划…</p>;
 
+  if (data.supported === false) {
+    return (
+      <div className="page">
+        <header className="page-head">
+          <h1>学习计划</h1>
+          <p>
+            当前主题「{data.activeTheme?.name || '—'}」尚未配置计划。
+          </p>
+        </header>
+        <section className="progress-block">
+          <p className="muted">
+            {data.message ||
+              '请使用学新词、复习与考试。可在顶栏切换到已配置计划的主题。'}
+          </p>
+          <div className="actions" style={{ marginTop: 16 }}>
+            <Link className="btn primary" to="/learn">
+              去学新词
+            </Link>
+            <Link className="btn ghost" to="/exam">
+              去考试
+            </Link>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
+  const showReadings = Boolean(data.features?.readings);
   const overallPct = Math.min(
     100,
-    Math.round((data.totals.learned / Math.max(1, data.targetWords)) * 100)
+    Math.round(
+      (data.totals.learned / Math.max(1, data.targetWords || data.totals.catalogWords || 1)) *
+        100
+    )
   );
+  const stageCount = data.weeks?.length || 12;
 
   return (
     <div className="page">
       <header className="page-head">
-        <h1>12 周学习计划</h1>
+        <h1>{data.title || `${stageCount} 周学习计划`}</h1>
         <p>
-          每周背词 + 一篇短文融会贯通。学新词按周推进，周末用短文把词用起来。
+          {data.activeTheme?.name ? `当前主题：${data.activeTheme.name}。` : ''}
+          {data.subtitle ||
+            '按周推进背词；学新词跟当前周走，复习稳住已学内容。'}
         </p>
       </header>
 
@@ -55,12 +89,19 @@ export default function PlanPage() {
           <span className="stat-label">词库总量</span>
           <strong>{data.totals.catalogWords}</strong>
         </div>
-        <div>
-          <span className="stat-label">短文进度</span>
-          <strong>
-            {data.totals.readingsRead || 0} / {data.totals.readingsTotal || 12}
-          </strong>
-        </div>
+        {showReadings ? (
+          <div>
+            <span className="stat-label">阅读进度</span>
+            <strong>
+              {data.totals.readingsRead || 0} / {data.totals.readingsTotal || 0}
+            </strong>
+          </div>
+        ) : (
+          <div>
+            <span className="stat-label">阶段数</span>
+            <strong>{stageCount} 周</strong>
+          </div>
+        )}
       </section>
 
       <section className="progress-block">
@@ -77,9 +118,11 @@ export default function PlanPage() {
         <Link className="btn primary" to="/learn">
           继续学新词
         </Link>
-        <Link className="btn" to={`/reading/${data.currentWeek}`}>
-          本周短文
-        </Link>
+        {showReadings ? (
+          <Link className="btn" to={`/reading/week-${data.currentWeek}`}>
+            本周阅读
+          </Link>
+        ) : null}
         <Link className="btn ghost" to="/">
           返回今日
         </Link>
@@ -113,22 +156,43 @@ export default function PlanPage() {
               <span>掌握 {w.mastered}</span>
               <span>{w.percent}%</span>
             </div>
-            {w.reading ? (
-              <div className="week-reading">
-                <div>
-                  <strong>{w.reading.title_cn}</strong>
-                  <span className="muted"> · {w.reading.summary}</span>
-                </div>
-                <div className="week-reading-actions">
-                  <span className={`status-pill ${w.reading.memorized ? 'completed' : w.reading.read ? 'in_progress' : 'not_started'}`}>
-                    {w.reading.memorized ? '已记忆' : w.reading.read ? '已读' : '未读'}
-                  </span>
-                  <Link className="btn ghost" to={`/reading/${w.week}`}>
-                    阅读
-                  </Link>
-                </div>
-              </div>
-            ) : null}
+            {showReadings
+              ? (w.readings && w.readings.length
+                  ? w.readings
+                  : w.reading
+                    ? [w.reading]
+                    : []
+                ).map((r) => (
+                  <div key={r.id || r.title_cn} className="week-reading">
+                    <div>
+                      <span className="reading-kind-pill">
+                        {r.kind === 'dialogue' ? '对话' : '短文'}
+                      </span>
+                      <strong>{r.title_cn}</strong>
+                      <span className="muted"> · {r.summary}</span>
+                    </div>
+                    <div className="week-reading-actions">
+                      <span
+                        className={`status-pill ${
+                          r.memorized
+                            ? 'completed'
+                            : r.read
+                              ? 'in_progress'
+                              : 'not_started'
+                        }`}
+                      >
+                        {r.memorized ? '已记忆' : r.read ? '已读' : '未读'}
+                      </span>
+                      <Link
+                        className="btn ghost"
+                        to={`/reading/${r.id || `week-${w.week}`}`}
+                      >
+                        阅读
+                      </Link>
+                    </div>
+                  </div>
+                ))
+              : null}
           </article>
         ))}
       </div>

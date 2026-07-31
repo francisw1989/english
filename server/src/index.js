@@ -5,6 +5,7 @@ const express = require('express');
 const cors = require('cors');
 const authRoutes = require('./routes/auth');
 const studyRoutes = require('./routes/study');
+const examRoutes = require('./routes/exam');
 require('./db');
 
 const app = express();
@@ -18,6 +19,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.use('/api/auth', authRoutes);
+app.use('/api', examRoutes);
 app.use('/api', studyRoutes);
 
 app.use((err, _req, res, _next) => {
