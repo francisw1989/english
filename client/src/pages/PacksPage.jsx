@@ -18,7 +18,7 @@ export default function PacksPage() {
     <div className="page">
       <header className="page-head">
         <h1>词包进度</h1>
-        <p>
+        <p className="page-head-sub">
           当前学习主题下的词包。点击可进入统一词库查看该包单词；顶栏可切换主题。
         </p>
       </header>

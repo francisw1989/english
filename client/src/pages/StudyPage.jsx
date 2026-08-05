@@ -7,10 +7,32 @@ export default function StudyPage({ mode }) {
   const [card, setCard] = useState(null);
   const [done, setDone] = useState(false);
   const [reason, setReason] = useState('');
-  const [meta, setMeta] = useState('');
+  const [progress, setProgress] = useState({ a: 0, b: 0 });
+  const [stageWeek, setStageWeek] = useState(null);
+  const [stageTitle, setStageTitle] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [savingWord, setSavingWord] = useState(false);
+
+  function applyStageMeta(data, fallbackCard = null) {
+    if (mode === 'review') {
+      setProgress({
+        a: data.reviewedToday ?? 0,
+        b: data.dueCount ?? 0,
+      });
+    } else {
+      setProgress({
+        a: data.stageLearned ?? 0,
+        b: data.stageRemaining ?? 0,
+      });
+    }
+    const week = data.stageWeek ?? fallbackCard?.week;
+    const title = data.stageTitle || fallbackCard?.pack_name || '';
+    if (week) {
+      setStageWeek(week);
+      setStageTitle(title);
+    }
+  }
   /** Already-rated cards in this session (most recent at end). */
   const [past, setPast] = useState([]);
   /** Unrated cards parked when going back. */
@@ -22,11 +44,7 @@ export default function StudyPage({ mode }) {
     try {
       const path = mode === 'learn' ? '/learn/next' : '/review/next';
       const data = await api(path);
-      if (mode === 'review') {
-        setMeta(
-          `已复习 ${data.reviewedToday ?? 0}，待复习 ${data.dueCount ?? 0}`
-        );
-      }
+      applyStageMeta(data, data.card);
       if (data.done) {
         setDone(true);
         setReason(data.reason || '完成');
@@ -34,9 +52,6 @@ export default function StudyPage({ mode }) {
       } else {
         setDone(false);
         setCard(data.card);
-        if (mode === 'learn') {
-          setMeta(`今日剩余新词 ${data.remaining}`);
-        }
       }
     } catch (err) {
       setError(err.message);
@@ -80,11 +95,7 @@ export default function StudyPage({ mode }) {
       });
       const rated = card;
       setPast((prev) => [...prev, rated]);
-      if (mode === 'review') {
-        setMeta(
-          `已复习 ${data.reviewedToday ?? 0}，待复习 ${data.dueCount ?? 0}`
-        );
-      }
+      applyStageMeta(data, card);
 
       if (future.length) {
         const nextFuture = [...future];
@@ -135,15 +146,27 @@ export default function StudyPage({ mode }) {
   }
 
   return (
-    <div className="page">
+    <div className="page study-page">
       <header className="page-head">
-        <h1>{mode === 'learn' ? '学新词' : '复习'}</h1>
-        <p>
-          {mode === 'review'
-            ? meta || '已复习 0，待复习 0'
-            : meta
-              ? `${meta} · 例句用「看 / 背 / 写」练整句`
-              : '认词翻面评分；例句用「看 / 背 / 写」练整句'}
+        <h1>学习，{mode === 'learn' ? '学新词' : '复习'}</h1>
+        {stageWeek ? (
+          <p className="page-head-sub">
+            第 <span className="num-hl">{stageWeek}</span> 阶段
+            {stageTitle ? <> · {stageTitle}</> : null}
+          </p>
+        ) : null}
+        <p className="page-head-sub">
+          {mode === 'review' ? (
+            <>
+              已复习 <span className="num-hl">{progress.a}</span>，待复习{' '}
+              <span className="num-hl">{progress.b}</span>
+            </>
+          ) : (
+            <>
+              当前阶段已学 <span className="num-hl">{progress.a}</span>，剩余{' '}
+              <span className="num-hl">{progress.b}</span>
+            </>
+          )}
         </p>
       </header>
 
@@ -156,7 +179,7 @@ export default function StudyPage({ mode }) {
             {past.length ? (
               <button
                 type="button"
-                className="btn"
+                className="btn outline"
                 disabled={busy}
                 onClick={goPrev}
               >
@@ -164,14 +187,14 @@ export default function StudyPage({ mode }) {
               </button>
             ) : null}
             <Link className="btn primary" to="/">
-              返回今日
+              返回阶段
             </Link>
             {mode === 'learn' ? (
-              <Link className="btn" to="/review">
+              <Link className="btn outline" to="/review">
                 去复习
               </Link>
             ) : (
-              <Link className="btn" to="/learn">
+              <Link className="btn outline" to="/learn">
                 去学新词
               </Link>
             )}

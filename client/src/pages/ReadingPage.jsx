@@ -108,11 +108,11 @@ export default function ReadingPage() {
   return (
     <div className={`page reading-page ${isDialogue ? 'is-dialogue' : ''}`}>
       <header className="page-head">
-        <p className="eyebrow">
+        <h1>{data.title}</h1>
+        <p className="page-head-sub">
           第 {data.week} 阶段 · {KIND_LABEL[data.kind] || '阅读'}
         </p>
-        <h1>{data.title}</h1>
-        <p>
+        <p className="page-head-sub">
           {data.title_cn} · {data.summary}
         </p>
       </header>
@@ -153,7 +153,7 @@ export default function ReadingPage() {
           显示中文对照
         </label>
         <SpeakButton text={data.content_en} label="朗读全文" />
-        <Link className="speak-btn" to="/plan">
+        <Link className="btn outline" to="/plan">
           返回计划
         </Link>
       </div>
@@ -208,18 +208,18 @@ export default function ReadingPage() {
           </button>
           <button
             type="button"
-            className="btn"
+            className="btn outline"
             disabled={busy}
             onClick={() => complete(true)}
           >
             {data.memorized ? '已标记记忆' : '已记忆大意'}
           </button>
           {nextSibling ? (
-            <Link className="btn ghost" to={`/reading/${nextSibling.id}`}>
+            <Link className="btn outline" to={`/reading/${nextSibling.id}`}>
               同阶段另一篇
             </Link>
           ) : data.week < 12 ? (
-            <Link className="btn ghost" to={`/reading/week-${data.week + 1}`}>
+            <Link className="btn outline" to={`/reading/week-${data.week + 1}`}>
               下一阶段短文
             </Link>
           ) : null}

@@ -4,7 +4,7 @@ import { useAuth } from '../auth';
 import { useTheme } from '../theme';
 
 const LINKS = [
-  { to: '/', end: true, label: '今日' },
+  { to: '/', end: true, label: '阶段' },
   { to: '/plan', label: '计划' },
   { to: '/learn', label: '学新词' },
   { to: '/review', label: '复习' },

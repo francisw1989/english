@@ -250,7 +250,7 @@ export default function WordsPage() {
     <div className="page words-page">
       <header className="page-head">
         <h1>词库</h1>
-        <p>
+        <p className="page-head-sub">
           与生词本统一的词条总库。共 {total} 条
           {activeTheme?.name ? ` · 主题：${activeTheme.name}` : ''}
           。可搜索、手动添加或删除。
@@ -361,7 +361,7 @@ export default function WordsPage() {
           <div className="cta-row">
             <button
               type="button"
-              className="btn"
+              className="btn outline"
               disabled={autofilling || saving || !form.term.trim()}
               onClick={() => autofillFromNet({ force: true })}
             >
@@ -512,7 +512,7 @@ export default function WordsPage() {
                     </button>
                     <button
                       type="button"
-                      className="btn ghost"
+                      className="btn outline"
                       disabled={editSaving}
                       onClick={() => setEditingId(null)}
                     >
@@ -552,7 +552,7 @@ export default function WordsPage() {
         <div className="words-pager cta-row">
           <button
             type="button"
-            className="btn ghost"
+            className="btn outline"
             disabled={page <= 1 || loading}
             onClick={() => fetchWords({ pageNum: page - 1 })}
           >
@@ -563,7 +563,7 @@ export default function WordsPage() {
           </span>
           <button
             type="button"
-            className="btn ghost"
+            className="btn outline"
             disabled={page >= pages || loading}
             onClick={() => fetchWords({ pageNum: page + 1 })}
           >

@@ -82,7 +82,6 @@ export default function Flashcard({
   onPrev,
   canPrev,
 }) {
-  const [flipped, setFlipped] = useState(false);
   const [mode, setMode] = useState('look');
   const [reciteLevel, setReciteLevel] = useState(1);
   const [blankAnswers, setBlankAnswers] = useState({});
@@ -100,16 +99,17 @@ export default function Flashcard({
     phonetic: '',
   });
   const [editError, setEditError] = useState('');
+  const [showMeaning, setShowMeaning] = useState(false);
   const { showWord } = useWordTip();
 
   React.useEffect(() => {
-    setFlipped(false);
     setMode('look');
     setReciteLevel(1);
     setBlankAnswers({});
     setBlankStatuses({});
     setShowFullSentence(false);
     setShowExampleCn(false);
+    setShowMeaning(false);
     setDictationDraft('');
     setDictationResult(null);
     setShowAnswer(false);
@@ -210,7 +210,7 @@ export default function Flashcard({
       setReciteLevel(1);
       setShowExampleCn(false);
     } else if (next === 'write') {
-      setShowExampleCn(Boolean(card.example_cn));
+      setShowExampleCn(false);
       setDictationDraft('');
     } else {
       setShowExampleCn(false);
@@ -245,39 +245,44 @@ export default function Flashcard({
 
   return (
     <div className="card-wrap">
-      <div className="pack-tag">
-        第 {card.week || '-'} 阶段 · {card.pack_name}
-      </div>
-
-      <div
-        className={`flashcard ${flipped ? 'flipped' : ''} mode-${mode}`}
-        role="button"
-        tabIndex={0}
-        onClick={() => {
-          if (mode === 'write' || editing) return;
-          setFlipped((v) => !v);
-        }}
-        onKeyDown={(e) => {
-          if (mode === 'write' || editing) return;
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            setFlipped((v) => !v);
-          }
-        }}
-      >
-        <div className="term-row">
-          <h2
-            className={`term speakable-word ${card.term.length > 42 ? 'is-phrase' : ''}`}
-            title="右键查看释义并朗读"
-            onContextMenu={onTermContextMenu}
-          >
-            {card.term}
-          </h2>
+      <div className={`study-card flashcard mode-${mode}`}>
+        <div className="study-card-top">
+          <div className="study-card-heading">
+            <h2
+              className={`term speakable-word ${card.term.length > 42 ? 'is-phrase' : ''}`}
+              title="右键查看释义并朗读"
+              onContextMenu={onTermContextMenu}
+            >
+              {card.term}
+            </h2>
+            {!editing && card.meaning_cn ? (
+              <div className="study-card-sub">
+                {showMeaning ? (
+                  <span className="study-card-meaning-inline">{card.meaning_cn}</span>
+                ) : null}
+                <button
+                  type="button"
+                  className={`meaning-toggle ${showMeaning ? 'is-on' : ''}`}
+                  aria-label={showMeaning ? '隐藏释义' : '显示释义'}
+                  title={showMeaning ? '隐藏释义' : '显示释义'}
+                  onClick={(e) => {
+                    stop(e);
+                    setShowMeaning((v) => !v);
+                  }}
+                >
+                  <span className="meaning-toggle-icon" aria-hidden="true" />
+                </button>
+              </div>
+            ) : null}
+            {!editing && card.phonetic ? (
+              <p className="phonetic">{card.phonetic}</p>
+            ) : null}
+          </div>
           <div className="term-row-actions">
             {onPrev ? (
               <button
                 type="button"
-                className="speak-btn"
+                className="btn outline"
                 disabled={disabled || !canPrev || editing}
                 onClick={(e) => {
                   stop(e);
@@ -296,7 +301,7 @@ export default function Flashcard({
             {onSave && !editing ? (
               <button
                 type="button"
-                className="speak-btn"
+                className="btn outline"
                 disabled={disabled || saving}
                 onClick={startEdit}
               >
@@ -366,7 +371,7 @@ export default function Flashcard({
               </button>
               <button
                 type="button"
-                className="btn ghost"
+                className="btn outline"
                 disabled={saving}
                 onClick={cancelEdit}
               >
@@ -376,227 +381,226 @@ export default function Flashcard({
           </div>
         ) : (
           <>
-            {card.phonetic ? <p className="phonetic">{card.phonetic}</p> : null}
-
-            {flipped ? <p className="meaning">{card.meaning_cn}</p> : null}
-
-            <section
-              className="sentence-practice"
-              onClick={stop}
-              onKeyDown={(e) => e.stopPropagation()}
-            >
-          <div className="mode-switch" role="tablist" aria-label="例句练习方式">
-            {MODES.map((m) => (
-              <button
-                key={m.id}
-                type="button"
-                role="tab"
-                aria-selected={mode === m.id}
-                className={`mode-chip ${mode === m.id ? 'active' : ''}`}
-                onClick={(e) => {
-                  stop(e);
-                  switchMode(m.id);
-                }}
-                title={m.hint}
-              >
-                {m.label}
-              </button>
-            ))}
-          </div>
-
-          {mode === 'look' ? (
-            <SpeakableText
-              text={card.example_en}
-              className="example"
-              localHints={localHints}
-            />
-          ) : null}
-
-          {mode === 'recite' ? (
-            <>
-              <SpeakableText
-                text={card.example_en}
-                className="example is-reciting"
-                localHints={localHints}
-                hiddenIndexes={hiddenIndexes}
-                editableBlanks
-                blankValues={blankAnswers}
-                blankStatuses={blankStatuses}
-                onBlankChange={onBlankChange}
-              />
-              {showFullSentence ? (
-                <SpeakableText
-                  text={card.example_en}
-                  className="example recite-full-sentence"
-                  localHints={localHints}
-                />
-              ) : null}
-              <div className="practice-actions">
-                <button
-                  type="button"
-                  className="speak-btn"
-                  onClick={(e) => {
-                    stop(e);
-                    checkBlanks();
-                  }}
-                >
-                  检查填空
-                </button>
-                <button
-                  type="button"
-                  className="speak-btn"
-                  onClick={(e) => {
-                    stop(e);
-                    resetReciteBlanks();
-                    setShowFullSentence(false);
-                    setReciteLevel((lv) =>
-                      lv >= RECITE_LEVELS ? 1 : lv + 1
-                    );
-                  }}
-                >
-                  {reciteLevel >= RECITE_LEVELS ? '从头再背' : '再遮一点'}
-                </button>
-                <button
-                  type="button"
-                  className={`speak-btn ${showFullSentence ? 'active-soft' : ''}`}
-                  onClick={(e) => {
-                    stop(e);
-                    setShowFullSentence((v) => !v);
-                  }}
-                >
-                  {showFullSentence ? '收起全文' : '看全文'}
-                </button>
-              </div>
-              <p className="practice-meta">
-                遮挡 {reciteLevel}/{RECITE_LEVELS} · 双击看提示
-              </p>
-            </>
-          ) : null}
-
-          {mode === 'write' ? (
-            <p className="example dictation-placeholder">
-              英文已隐藏，请默写完整句子
-            </p>
-          ) : null}
-
-          <div className="practice-shared" aria-label="例句公共操作">
-            <SpeakButton
-              text={card.example_en}
-              label="听句子"
-              className="practice-shared-btn"
-              stopPropagation
-            />
-            {card.example_cn ? (
-              <button
-                type="button"
-                className={`speak-btn practice-shared-btn ${
-                  showExampleCn ? 'is-on' : ''
-                }`}
-                onClick={(e) => {
-                  stop(e);
-                  setShowExampleCn((v) => !v);
-                }}
-              >
-                {showExampleCn ? '收起中文' : '句子中文'}
-              </button>
-            ) : null}
-          </div>
-
-          {showExampleCn && card.example_cn ? (
-            <p className="example-cn">{card.example_cn}</p>
-          ) : null}
-
-          {mode === 'write' ? (
-            <div className="dictation-panel">
-              <textarea
-                className="dictation-input"
-                rows={3}
-                value={dictationDraft}
-                placeholder="在此默写英文整句…"
-                onChange={(e) => {
-                  setDictationDraft(e.target.value);
-                  setDictationResult(null);
-                }}
-                onClick={stop}
-              />
-              <div className="dictation-actions">
-                <button
-                  type="button"
-                  className="btn primary"
-                  disabled={!dictationDraft.trim()}
-                  onClick={(e) => {
-                    stop(e);
-                    setDictationResult(
-                      gradeDictation(dictationDraft, card.example_en)
-                    );
-                    setShowAnswer(false);
-                  }}
-                >
-                  检查
-                </button>
-                <button
-                  type="button"
-                  className="btn ghost"
-                  onClick={(e) => {
-                    stop(e);
-                    setDictationDraft('');
-                    setDictationResult(null);
-                    setShowAnswer(false);
-                  }}
-                >
-                  重写
-                </button>
-                <button
-                  type="button"
-                  className="btn ghost"
-                  onClick={(e) => {
-                    stop(e);
-                    setShowAnswer((v) => !v);
-                  }}
-                >
-                  {showAnswer ? '藏答案' : '看答案'}
-                </button>
-              </div>
-              {dictationResult ? (
-                <div
-                  className={`dictation-result ${
-                    dictationResult.exact ? 'ok' : 'partial'
-                  }`}
-                >
-                  <p className="dictation-score">
-                    {dictationResult.exact
-                      ? '完全正确'
-                      : `正确率 ${dictationResult.score}%（${dictationResult.correct}/${dictationResult.total}）`}
-                  </p>
-                  <div className="dictation-tokens">
-                    {dictationResult.tokens.map((t, i) => (
-                      <span
-                        key={`${i}-${t.expected}`}
-                        className={`dictation-token ${
-                          t.ok ? 'ok' : t.extra ? 'extra' : 'bad'
-                        }`}
-                        title={
-                          t.ok
-                            ? t.expected
-                            : `你写：${t.got} · 应为：${t.expected}`
-                        }
-                      >
-                        {t.ok ? t.expected : t.got}
-                      </span>
-                    ))}
-                  </div>
+            <section className="study-card-body sentence-practice">
+              <div className="practice-head">
+                <span className="practice-label">例句练习</span>
+                <div className="mode-switch" role="tablist" aria-label="例句练习方式">
+                  {MODES.map((m) => (
+                    <button
+                      key={m.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={mode === m.id}
+                      className={`mode-chip ${mode === m.id ? 'active' : ''}`}
+                      onClick={(e) => {
+                        stop(e);
+                        switchMode(m.id);
+                      }}
+                      title={m.hint}
+                    >
+                      {m.label}
+                    </button>
+                  ))}
                 </div>
-              ) : null}
-              {showAnswer ? (
-                <SpeakableText
-                  text={card.example_en}
-                  className="example dictation-answer"
-                  localHints={localHints}
-                />
-              ) : null}
-            </div>
-          ) : null}
-        </section>
+              </div>
+
+              <div className="practice-content">
+                {mode === 'look' ? (
+                  <SpeakableText
+                    text={card.example_en}
+                    className="example"
+                    localHints={localHints}
+                  />
+                ) : null}
+
+                {mode === 'recite' ? (
+                  <>
+                    <SpeakableText
+                      text={card.example_en}
+                      className="example is-reciting"
+                      localHints={localHints}
+                      hiddenIndexes={hiddenIndexes}
+                      editableBlanks
+                      blankValues={blankAnswers}
+                      blankStatuses={blankStatuses}
+                      onBlankChange={onBlankChange}
+                    />
+                    {showFullSentence ? (
+                      <SpeakableText
+                        text={card.example_en}
+                        className="example recite-full-sentence"
+                        localHints={localHints}
+                      />
+                    ) : null}
+                    <p className="practice-meta">
+                      遮挡 {reciteLevel}/{RECITE_LEVELS} · 双击空格可看提示
+                    </p>
+                  </>
+                ) : null}
+
+                {mode === 'write' ? (
+                  <div className="dictation-panel">
+                    <textarea
+                      className="dictation-input"
+                      rows={3}
+                      value={dictationDraft}
+                      placeholder="在此默写英文整句…"
+                      onChange={(e) => {
+                        setDictationDraft(e.target.value);
+                        setDictationResult(null);
+                      }}
+                      onClick={stop}
+                    />
+                    {dictationResult ? (
+                      <div
+                        className={`dictation-result ${
+                          dictationResult.exact ? 'ok' : 'partial'
+                        }`}
+                      >
+                        <p className="dictation-score">
+                          {dictationResult.exact
+                            ? '完全正确'
+                            : `正确率 ${dictationResult.score}%（${dictationResult.correct}/${dictationResult.total}）`}
+                        </p>
+                        <div className="dictation-tokens">
+                          {dictationResult.tokens.map((t, i) => (
+                            <span
+                              key={`${i}-${t.expected}`}
+                              className={`dictation-token ${
+                                t.ok ? 'ok' : t.extra ? 'extra' : 'bad'
+                              }`}
+                              title={
+                                t.ok
+                                  ? t.expected
+                                  : `你写：${t.got} · 应为：${t.expected}`
+                              }
+                            >
+                              {t.ok ? t.expected : t.got}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    ) : null}
+                    {showAnswer ? (
+                      <SpeakableText
+                        text={card.example_en}
+                        className="example dictation-answer"
+                        localHints={localHints}
+                      />
+                    ) : null}
+                  </div>
+                ) : null}
+
+                {showExampleCn && card.example_cn ? (
+                  <p className="example-cn">{card.example_cn}</p>
+                ) : null}
+              </div>
+
+              <div className="practice-toolbar" aria-label="练习操作">
+                <div className="practice-toolbar-main">
+                  {mode === 'recite' ? (
+                    <>
+                      <button
+                        type="button"
+                        className="btn outline"
+                        onClick={(e) => {
+                          stop(e);
+                          checkBlanks();
+                        }}
+                      >
+                        检查填空
+                      </button>
+                      <button
+                        type="button"
+                        className="btn outline"
+                        onClick={(e) => {
+                          stop(e);
+                          resetReciteBlanks();
+                          setShowFullSentence(false);
+                          setReciteLevel((lv) =>
+                            lv >= RECITE_LEVELS ? 1 : lv + 1
+                          );
+                        }}
+                      >
+                        {reciteLevel >= RECITE_LEVELS ? '从头再背' : '再遮一点'}
+                      </button>
+                      <button
+                        type="button"
+                        className={`btn outline ${showFullSentence ? 'active-soft' : ''}`}
+                        onClick={(e) => {
+                          stop(e);
+                          setShowFullSentence((v) => !v);
+                        }}
+                      >
+                        {showFullSentence ? '收起全文' : '看全文'}
+                      </button>
+                    </>
+                  ) : null}
+
+                  {mode === 'write' ? (
+                    <>
+                      <button
+                        type="button"
+                        className="btn primary"
+                        disabled={!dictationDraft.trim()}
+                        onClick={(e) => {
+                          stop(e);
+                          setDictationResult(
+                            gradeDictation(dictationDraft, card.example_en)
+                          );
+                          setShowAnswer(false);
+                        }}
+                      >
+                        检查
+                      </button>
+                      <button
+                        type="button"
+                        className="btn outline"
+                        onClick={(e) => {
+                          stop(e);
+                          setDictationDraft('');
+                          setDictationResult(null);
+                          setShowAnswer(false);
+                        }}
+                      >
+                        重写
+                      </button>
+                      <button
+                        type="button"
+                        className="btn outline"
+                        onClick={(e) => {
+                          stop(e);
+                          setShowAnswer((v) => !v);
+                        }}
+                      >
+                        {showAnswer ? '藏答案' : '看答案'}
+                      </button>
+                    </>
+                  ) : null}
+                </div>
+
+                <div className="practice-toolbar-side">
+                  <SpeakButton
+                    text={card.example_en}
+                    label="听句子"
+                    className="soft-mint"
+                    stopPropagation
+                  />
+                  {card.example_cn ? (
+                    <button
+                      type="button"
+                      className={`btn soft-peach ${showExampleCn ? 'is-on' : ''}`}
+                      onClick={(e) => {
+                        stop(e);
+                        setShowExampleCn((v) => !v);
+                      }}
+                    >
+                      {showExampleCn ? '收起中文' : '句子中文'}
+                    </button>
+                  ) : null}
+                </div>
+              </div>
+            </section>
           </>
         )}
       </div>

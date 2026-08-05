@@ -97,6 +97,25 @@ function dueCount(userId, themeId) {
     .get(userId, themeId).c;
 }
 
+function dueCountForWeek(userId, themeId, week) {
+  return db
+    .prepare(
+      `
+    SELECT COUNT(*) AS c
+    FROM user_word_state s
+    JOIN words w ON w.id = s.word_id
+    JOIN packs p ON p.id = w.pack_id
+    WHERE s.user_id = ?
+      AND w.week = ?
+      AND s.status IN ('learning', 'review')
+      AND s.due_at IS NOT NULL
+      AND s.due_at <= datetime('now')
+      AND ${themePackSql('p')}
+  `
+    )
+    .get(userId, week, themeId).c;
+}
+
 function localDateStr(d = new Date()) {
   const y = d.getFullYear();
   const m = String(d.getMonth() + 1).padStart(2, '0');
@@ -151,6 +170,24 @@ function themePayload(theme) {
   };
 }
 
+function stageProgressPayload(userId, theme) {
+  const plan = getPlanProgress(userId, theme);
+  if (!plan?.current) {
+    return {
+      stageLearned: 0,
+      stageRemaining: 0,
+      stageWeek: null,
+      stageTitle: '',
+    };
+  }
+  return {
+    stageLearned: plan.current.learned || 0,
+    stageRemaining: plan.current.remaining || 0,
+    stageWeek: plan.current.week,
+    stageTitle: plan.current.title || '',
+  };
+}
+
 router.get('/themes', (req, res) => {
   const themes = listThemes();
   const active = getActiveTheme(req.user.id);
@@ -174,10 +211,7 @@ router.get('/today', (req, res) => {
   const theme = getActiveTheme(userId);
   const themeId = theme.id;
 
-  const learnedToday = learnedTodayCount(userId, themeId);
-  const newRemaining = Math.max(0, settings.daily_new_limit - learnedToday);
   const due = dueCount(userId, themeId);
-  const reviewedToday = reviewedTodayCount(userId, themeId);
 
   const totals = db
     .prepare(
@@ -197,29 +231,32 @@ router.get('/today', (req, res) => {
     .get(themeId, userId, themeId, userId, themeId);
 
   const plan = getPlanProgress(userId, theme);
+  const current = plan?.current || null;
+  const stageDue = current
+    ? dueCountForWeek(userId, themeId, current.week)
+    : due;
 
   res.json({
     activeTheme: themePayload(theme),
-    dailyNewLimit: settings.daily_new_limit,
-    dailyReviewLimit: settings.daily_review_limit,
     targetWords: settings.target_words,
-    newRemaining,
-    learnedToday,
-    dueCount: due,
-    reviewedToday,
     streak: streakDays(userId),
     totalWords: totals.total_words,
     learned: totals.learned,
     mastered: totals.mastered,
+    dueCount: due,
     currentWeek: plan?.currentWeek || null,
-    weekProgress: plan?.current
+    weekProgress: current
       ? {
-          week: plan.current.week,
-          title: plan.current.title,
-          learned: plan.current.learned,
-          total: plan.current.total,
-          remaining: plan.current.remaining,
-          percent: plan.current.percent,
+          week: current.week,
+          title: current.title,
+          theme: current.theme || '',
+          learned: current.learned,
+          total: current.total,
+          remaining: current.remaining,
+          mastered: current.mastered,
+          percent: current.percent,
+          dueCount: stageDue,
+          status: current.status,
         }
       : null,
   });
@@ -282,9 +319,14 @@ router.get('/learn/next', (req, res) => {
   ensureStateRows(userId);
   const settings = getSettings(userId);
   const theme = getActiveTheme(userId);
+  const stage = stageProgressPayload(userId, theme);
   const learnedToday = learnedTodayCount(userId, theme.id);
   if (learnedToday >= settings.daily_new_limit) {
-    return res.json({ done: true, reason: '今日新词已学完' });
+    return res.json({
+      done: true,
+      reason: '今日新词已学完',
+      ...stage,
+    });
   }
 
   const word = db
@@ -302,12 +344,17 @@ router.get('/learn/next', (req, res) => {
     .get(userId, theme.id);
 
   if (!word) {
-    return res.json({ done: true, reason: '当前主题新词已全部学完' });
+    return res.json({
+      done: true,
+      reason: '当前主题新词已全部学完',
+      ...stage,
+    });
   }
 
   res.json({
     done: false,
     remaining: settings.daily_new_limit - learnedToday,
+    ...stage,
     activeTheme: themePayload(theme),
     card: {
       id: word.id,
@@ -372,7 +419,11 @@ router.post('/learn/:wordId/rate', (req, res) => {
     'INSERT INTO study_logs (user_id, word_id, mode, rating) VALUES (?, ?, ?, ?)'
   ).run(userId, wordId, 'learn', rating);
 
-  res.json({ ok: true, state: next });
+  res.json({
+    ok: true,
+    state: next,
+    ...stageProgressPayload(userId, theme),
+  });
 });
 
 router.get('/review/next', (req, res) => {
@@ -400,7 +451,7 @@ router.get('/review/next', (req, res) => {
     WHERE s.user_id = ?
       AND s.status IN ('learning', 'review')
       AND s.due_at IS NOT NULL
-      AND s.due_at <= datetime('now')
+
       AND ${themePackSql('p')}
     ORDER BY s.due_at ASC
     LIMIT 1

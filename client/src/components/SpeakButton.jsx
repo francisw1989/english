@@ -22,10 +22,10 @@ export default function SpeakButton({ text, label = '朗读', className = '', st
       aria-label={`朗读 ${text || ''}`}
       title="朗读"
     >
+      <span>{label}</span>
       <span className="speak-icon" aria-hidden="true">
         ♪
       </span>
-      <span>{label}</span>
     </button>
   );
 }

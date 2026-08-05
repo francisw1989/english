@@ -28,7 +28,7 @@ export default function PlanPage() {
       <div className="page">
         <header className="page-head">
           <h1>学习计划</h1>
-          <p>
+          <p className="page-head-sub">
             当前主题「{data.activeTheme?.name || '—'}」尚未配置计划。
           </p>
         </header>
@@ -41,7 +41,7 @@ export default function PlanPage() {
             <Link className="btn primary" to="/learn">
               去学新词
             </Link>
-            <Link className="btn ghost" to="/exam">
+            <Link className="btn outline" to="/exam">
               去考试
             </Link>
           </div>
@@ -64,7 +64,7 @@ export default function PlanPage() {
     <div className="page">
       <header className="page-head">
         <h1>{data.title || `${stageCount} 阶段学习计划`}</h1>
-        <p>
+        <p className="page-head-sub">
           {data.activeTheme?.name ? `当前主题：${data.activeTheme.name}。` : ''}
           {data.subtitle ||
             '按阶段推进背词；学新词跟当前阶段走，复习稳住已学内容。'}
@@ -119,12 +119,12 @@ export default function PlanPage() {
           继续学新词
         </Link>
         {showReadings ? (
-          <Link className="btn" to={`/reading/week-${data.currentWeek}`}>
+          <Link className="btn outline" to={`/reading/week-${data.currentWeek}`}>
             本阶段阅读
           </Link>
         ) : null}
-        <Link className="btn ghost" to="/">
-          返回今日
+        <Link className="btn outline" to="/">
+          返回阶段
         </Link>
       </div>
 
@@ -173,7 +173,7 @@ export default function PlanPage() {
                     </div>
                     <div className="week-reading-actions">
                       <span
-                        className={`btn ghost week-reading-btn is-status ${
+                        className={`btn outline week-reading-btn is-status ${
                           r.memorized
                             ? 'completed'
                             : r.read
@@ -184,7 +184,7 @@ export default function PlanPage() {
                         {r.memorized ? '已记忆' : r.read ? '已读' : '未读'}
                       </span>
                       <Link
-                        className="btn ghost week-reading-btn"
+                        className="btn outline week-reading-btn"
                         to={`/reading/${r.id || `week-${w.week}`}`}
                       >
                         阅读

@@ -21,103 +21,135 @@ export default function TodayPage() {
   }, []);
 
   if (error) return <p className="error">{error}</p>;
-  if (!data) return <p className="muted">加载今日进度…</p>;
+  if (!data) return <p className="muted">加载阶段进度…</p>;
 
+  const stage = data.weekProgress;
+  const stageProgress = stage
+    ? Math.min(100, Math.round((stage.learned / Math.max(1, stage.total)) * 100))
+    : 0;
   const targetProgress = Math.min(
     100,
     Math.round((data.learned / Math.max(1, data.targetWords)) * 100)
   );
-  const week = data.weekProgress;
-  const weekProgress = week
-    ? Math.min(100, Math.round((week.learned / Math.max(1, week.total)) * 100))
-    : 0;
+  const stageDue = stage?.dueCount ?? data.dueCount ?? 0;
+  const learned = stage ? stage.learned : data.learned;
+  const remaining = stage ? stage.remaining : 0;
+  const mastered = stage ? stage.mastered : data.mastered;
 
   return (
-    <div className="page">
-      <header className="page-head">
-        <h1>今日词量</h1>
-        <p>
-          {data.activeTheme?.name
-            ? `当前主题：${data.activeTheme.name}。`
-            : ''}
-          {week
-            ? `当前第 ${week.week} 阶段 · ${week.title}。先学新词扩量，再清复习稳住已学内容。`
-            : '先学新词扩量，再清复习稳住已学内容。'}
-        </p>
+    <div className="page stage-home">
+      <header className="stage-hero">
+        <div className="stage-hero-main">
+          <h1>{stage ? `第 ${stage.week} 阶段` : '当前阶段'}</h1>
+          {stage?.title ? (
+            <p className="page-head-sub">{stage.title}</p>
+          ) : null}
+          <p className="page-head-sub stage-hero-desc">
+            {data.activeTheme?.name
+              ? `当前主题：${data.activeTheme.name}`
+              : '先学新词扩量，再清复习稳住已学内容。'}
+          </p>
+        </div>
+        <div className="streak-badge" title="连续打卡">
+          <span className="streak-icon" aria-hidden="true" />
+          连续打卡 {data.streak} 天
+        </div>
       </header>
 
-      <section className="stat-grid">
+      <section className="stat-grid stage-stats">
         <article className="stat">
-          <span className="stat-label">今日新词剩余</span>
-          <strong>{data.newRemaining}</strong>
-          <span className="stat-hint">
-            额度 {data.dailyNewLimit}，已学 {data.learnedToday}
-          </span>
+          <span className="stat-icon icon-learn" aria-hidden="true" />
+          <span className="stat-label">已学单词</span>
+          <strong>
+            {learned} <span className="stat-unit">词</span>
+          </strong>
         </article>
         <article className="stat">
+          <span className="stat-icon icon-remain" aria-hidden="true" />
+          <span className="stat-label">剩余单词</span>
+          <strong>
+            {remaining} <span className="stat-unit">词</span>
+          </strong>
+        </article>
+        <article className="stat">
+          <span className="stat-icon icon-review" aria-hidden="true" />
           <span className="stat-label">待复习</span>
-          <strong>{data.dueCount}</strong>
-          <span className="stat-hint">今日已复习 {data.reviewedToday}</span>
+          <strong className="stat-accent">
+            {stageDue} <span className="stat-unit">待复习</span>
+          </strong>
         </article>
         <article className="stat">
-          <span className="stat-label">累计已学</span>
-          <strong>{data.learned}</strong>
-          <span className="stat-hint">词库共 {data.totalWords} 词</span>
-        </article>
-        <article className="stat">
+          <span className="stat-icon icon-master" aria-hidden="true" />
           <span className="stat-label">已掌握</span>
-          <strong>{data.mastered}</strong>
-          <span className="stat-hint">连续打卡 {data.streak} 天</span>
+          <strong>
+            {mastered} <span className="stat-unit">词</span>
+          </strong>
         </article>
       </section>
 
-      {week ? (
-        <section className="progress-block">
-          <div className="progress-meta">
+      <section className="progress-panel">
+        <h2>学习进度</h2>
+        {stage ? (
+          <div className="progress-row">
+            <div className="progress-row-top">
+              <span>当前阶段（第 {stage.week} 阶段）</span>
+              <strong>{stageProgress}%</strong>
+            </div>
+            <div className="progress-track thick">
+              <div
+                className="progress-fill accent"
+                style={{ width: `${stageProgress}%` }}
+              />
+            </div>
+            <div className="progress-row-bottom">
+              <span />
+              <span>
+                {stage.learned} / {stage.total} 词
+              </span>
+            </div>
+          </div>
+        ) : null}
+        <div className="progress-row">
+          <div className="progress-row-top">
+            <span>课程总进度</span>
+            <strong>{targetProgress}%</strong>
+          </div>
+          <div className="progress-track thick">
+            <div
+              className="progress-fill ink"
+              style={{ width: `${targetProgress}%` }}
+            />
+          </div>
+          <div className="progress-row-bottom">
+            <span />
             <span>
-              第 {week.week} 阶段进度（剩余 {week.remaining}）
-            </span>
-            <span>
-              {week.learned} / {week.total}
+              {data.learned} / {data.targetWords} 词
             </span>
           </div>
-          <div className="progress-track">
-            <div className="progress-fill" style={{ width: `${weekProgress}%` }} />
-          </div>
-        </section>
-      ) : null}
-
-      <section className="progress-block">
-        <div className="progress-meta">
-          <span>总目标词量进度</span>
-          <span>
-            {data.learned} / {data.targetWords}
-          </span>
-        </div>
-        <div className="progress-track">
-          <div className="progress-fill" style={{ width: `${targetProgress}%` }} />
         </div>
       </section>
 
-      <section className="cta-row">
+      <section className="cta-row stage-cta">
         <Link className="btn primary" to="/learn">
-          学新词
+          <span className="btn-ico play" aria-hidden="true" />
+          继续学习
         </Link>
-        <Link className="btn" to="/review">
-          开始复习{data.dueCount > 0 ? `（${data.dueCount}）` : ''}
+        <Link className="btn outline" to="/review">
+          <span className="btn-ico refresh" aria-hidden="true" />
+          开始复习{stageDue > 0 ? `（${stageDue}）` : ''}
         </Link>
-        <Link className="btn" to="/exam">
+        <Link className="btn outline" to="/exam">
           考试检测
         </Link>
-        {week ? (
-          <Link className="btn" to={`/reading/week-${week.week}`}>
+        {stage ? (
+          <Link className="btn outline" to={`/reading/week-${stage.week}`}>
             本阶段阅读
           </Link>
         ) : null}
-        <Link className="btn ghost" to="/plan">
+        <Link className="btn outline" to="/plan">
           查看计划
         </Link>
-        <Link className="btn ghost" to="/packs">
+        <Link className="btn outline" to="/packs">
           词包
         </Link>
       </section>

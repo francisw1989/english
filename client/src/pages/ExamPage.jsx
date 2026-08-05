@@ -145,7 +145,7 @@ export default function ExamPage() {
       <div className="page exam-page">
         <header className="page-head">
           <h1>考试检测</h1>
-          <p>
+          <p className="page-head-sub">
             用选择题检验学习成果。建议先学再考；默认从「已学词汇」抽题。
             {meta ? ` 已学 ${meta.learned} / 词库 ${meta.total}` : ''}
           </p>
@@ -235,7 +235,7 @@ export default function ExamPage() {
             >
               {busy ? '出题中…' : '开始考试'}
             </button>
-            <Link className="btn ghost" to="/learn">
+            <Link className="btn outline" to="/learn">
               先去学新词
             </Link>
           </div>
@@ -267,7 +267,7 @@ export default function ExamPage() {
       <div className="page exam-page">
         <header className="page-head">
           <h1>答题中</h1>
-          <p>
+          <p className="page-head-sub">
             第 {index + 1} / {questions.length} 题 · 已答 {answeredCount} 题
           </p>
         </header>
@@ -275,13 +275,13 @@ export default function ExamPage() {
         <div className="cta-row exam-top-actions">
           <button
             type="button"
-            className="btn ghost"
+            className="btn outline"
             onClick={submitExam}
             disabled={busy}
           >
             {busy ? '交卷中…' : '提前交卷'}
           </button>
-          <button type="button" className="btn ghost" onClick={restart}>
+          <button type="button" className="btn outline" onClick={restart}>
             放弃重开
           </button>
         </div>
@@ -367,7 +367,7 @@ export default function ExamPage() {
         <div className="cta-row exam-nav-row">
           <button
             type="button"
-            className="btn ghost"
+            className="btn outline"
             disabled={index === 0}
             onClick={() => setIndex((i) => Math.max(0, i - 1))}
           >
@@ -405,7 +405,7 @@ export default function ExamPage() {
       <div className="page exam-page">
         <header className="page-head">
           <h1>考试结果</h1>
-          <p>对照错题巩固，再回到学习队列继续刷。</p>
+          <p className="page-head-sub">对照错题巩固，再回到学习队列继续刷。</p>
         </header>
 
         <section className="exam-score-panel">
@@ -428,15 +428,15 @@ export default function ExamPage() {
           <button type="button" className="btn primary" onClick={restart}>
             再考一次
           </button>
-          <Link className="btn" to="/review">
+          <Link className="btn outline" to="/review">
             去复习
           </Link>
-          <Link className="btn ghost" to="/learn">
+          <Link className="btn outline" to="/learn">
             学新词
           </Link>
           <button
             type="button"
-            className={`btn ghost ${showWrongOnly ? 'active-soft' : ''}`}
+            className={`btn outline ${showWrongOnly ? 'active-soft' : ''}`}
             onClick={() => setShowWrongOnly((v) => !v)}
           >
             {showWrongOnly ? '看全部题' : '只看错题'}

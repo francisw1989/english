@@ -49,7 +49,7 @@ export default function NotebookPage() {
     <div className="page">
       <header className="page-head">
         <h1>生词本</h1>
-        <p>
+        <p className="page-head-sub">
           与词库统一的个人收藏。右键单词气泡可加入；切换学习主题不影响收藏列表。
         </p>
       </header>
@@ -66,7 +66,7 @@ export default function NotebookPage() {
         {q ? (
           <button
             type="button"
-            className="btn ghost"
+            className="btn outline"
             onClick={() => {
               setQ('');
               load('');
