@@ -601,6 +601,38 @@ a {
   align-items: center;
 }
 
+.week-reading-actions .week-reading-btn {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  border-radius: 10px;
+  line-height: 1.2;
+  min-height: 32px;
+  box-sizing: border-box;
+}
+
+.week-reading-actions .week-reading-btn.is-status {
+  pointer-events: none;
+  cursor: default;
+}
+
+.week-reading-actions .week-reading-btn.is-status.not_started {
+  background: rgba(42, 111, 158, 0.08);
+  border-color: rgba(42, 111, 158, 0.28);
+  color: var(--easy);
+}
+
+.week-reading-actions .week-reading-btn.is-status.in_progress {
+  background: rgba(196, 92, 38, 0.1);
+  border-color: rgba(196, 92, 38, 0.3);
+  color: var(--accent);
+}
+
+.week-reading-actions .week-reading-btn.is-status.completed {
+  background: rgba(31, 111, 91, 0.1);
+  border-color: rgba(31, 111, 91, 0.3);
+  color: var(--accent-2);
+}
+
 .reading-kind-pill {
   display: inline-block;
   margin-right: 8px;
@@ -661,6 +693,10 @@ a {
   flex-wrap: wrap;
   align-items: center;
   margin-bottom: 18px;
+}
+
+.reading-toolbar .speak-btn {
+  text-decoration: none;
 }
 
 .reading-toolbar label {
@@ -776,8 +812,47 @@ a {
   margin-bottom: 8px;
 }
 
-.term-row .term {
-  margin: 0;
+.term-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.card-edit-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+  text-align: left;
+}
+
+.card-edit-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.card-edit-form input,
+.card-edit-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  resize: vertical;
+}
+
+.card-edit-form .cta-row {
+  margin-top: 4px;
+}
+
+.words-inline-edit {
+  margin: 10px 0 4px;
 }
 
 .speak-btn {
@@ -797,6 +872,12 @@ a {
 .speak-btn:hover {
   border-color: rgba(31, 111, 91, 0.35);
   background: rgba(31, 111, 91, 0.08);
+}
+
+.speak-btn.is-on {
+  background: rgba(31, 111, 91, 0.14);
+  border-color: rgba(31, 111, 91, 0.45);
+  color: var(--accent-2);
 }
 
 .speak-icon {
@@ -1437,8 +1518,7 @@ a {
 }
 
 .word-add-grid input,
-.word-add-grid select,
-.words-filters select {
+.word-add-grid select {
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 10px 12px;
@@ -1447,8 +1527,12 @@ a {
   font: inherit;
 }
 
-.words-filters select {
-  min-width: 120px;
+.words-search {
+  margin-bottom: 16px;
+}
+
+.words-search input {
+  width: 100%;
 }
 
 .words-list {
@@ -1474,7 +1558,8 @@ a {
   flex-shrink: 0;
 }
 
-.words-item-actions .speak-btn.danger-text:hover {
+.words-item-actions .speak-btn.danger-text:hover,
+.notebook-item-actions .speak-btn.danger-text:hover {
   border-color: rgba(176, 60, 60, 0.35);
   background: rgba(176, 60, 60, 0.08);
 }

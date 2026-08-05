@@ -312,7 +312,7 @@ function WordTipBubble({ tip, setTip, onClose }) {
                 </select>
               </label>
               <label>
-                周次
+                阶段
                 <select
                   value={tip.draftWeek || 1}
                   onChange={(e) =>
@@ -325,7 +325,7 @@ function WordTipBubble({ tip, setTip, onClose }) {
                 >
                   {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
                     <option key={w} value={w}>
-                      第 {w} 周
+                      第 {w} 阶段
                     </option>
                   ))}
                 </select>

@@ -4,7 +4,7 @@ import { api } from '../api';
 
 const SCOPES = [
   { id: 'learned', label: '已学词汇', desc: '检测真正学过的词' },
-  { id: 'week', label: '指定周次', desc: '按计划周抽题' },
+  { id: 'week', label: '指定阶段', desc: '按计划阶段抽题' },
   { id: 'pack', label: '指定词包', desc: '按商务/电力场景' },
   { id: 'all', label: '全词库', desc: '难度最高，含未学词' },
 ];
@@ -171,11 +171,11 @@ export default function ExamPage() {
 
           {scope === 'week' ? (
             <label className="exam-field">
-              周次
+              阶段
               <select value={week} onChange={(e) => setWeek(Number(e.target.value))}>
                 {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
                   <option key={w} value={w}>
-                    第 {w} 周
+                    第 {w} 阶段
                   </option>
                 ))}
               </select>
@@ -462,7 +462,7 @@ export default function ExamPage() {
                   {TYPE_LABEL[item.type] || item.type}
                 </span>
                 <span className="muted">
-                  第 {item.week} 周 · {item.pack_name}
+                  第 {item.week} 阶段 · {item.pack_name}
                 </span>
               </div>
               <p>

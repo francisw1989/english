@@ -73,7 +73,15 @@ function stop(e) {
   e.stopPropagation();
 }
 
-export default function Flashcard({ card, onRate, disabled }) {
+export default function Flashcard({
+  card,
+  onRate,
+  disabled,
+  onSave,
+  saving,
+  onPrev,
+  canPrev,
+}) {
   const [flipped, setFlipped] = useState(false);
   const [mode, setMode] = useState('look');
   const [reciteLevel, setReciteLevel] = useState(1);
@@ -84,6 +92,14 @@ export default function Flashcard({ card, onRate, disabled }) {
   const [dictationDraft, setDictationDraft] = useState('');
   const [dictationResult, setDictationResult] = useState(null);
   const [showAnswer, setShowAnswer] = useState(false);
+  const [editing, setEditing] = useState(false);
+  const [editForm, setEditForm] = useState({
+    meaning_cn: '',
+    example_en: '',
+    example_cn: '',
+    phonetic: '',
+  });
+  const [editError, setEditError] = useState('');
   const { showWord } = useWordTip();
 
   React.useEffect(() => {
@@ -97,7 +113,59 @@ export default function Flashcard({ card, onRate, disabled }) {
     setDictationDraft('');
     setDictationResult(null);
     setShowAnswer(false);
-  }, [card.id, card.example_en]);
+    setEditing(false);
+    setEditError('');
+    setEditForm({
+      meaning_cn: card.meaning_cn || '',
+      example_en: card.example_en || '',
+      example_cn: card.example_cn || '',
+      phonetic: card.phonetic || '',
+    });
+  }, [card.id, card.example_en, card.meaning_cn, card.example_cn, card.phonetic]);
+
+  function startEdit(e) {
+    stop(e);
+    setEditForm({
+      meaning_cn: card.meaning_cn || '',
+      example_en: card.example_en || '',
+      example_cn: card.example_cn || '',
+      phonetic: card.phonetic || '',
+    });
+    setEditError('');
+    setEditing(true);
+  }
+
+  function cancelEdit(e) {
+    stop(e);
+    setEditing(false);
+    setEditError('');
+  }
+
+  async function saveEdit(e) {
+    stop(e);
+    if (!onSave || saving) return;
+    const payload = {
+      meaning_cn: editForm.meaning_cn.trim(),
+      example_en: editForm.example_en.trim(),
+      example_cn: editForm.example_cn.trim(),
+      phonetic: editForm.phonetic.trim(),
+    };
+    if (!payload.meaning_cn) {
+      setEditError('请填写中文释义');
+      return;
+    }
+    if (!payload.example_en) {
+      setEditError('请填写英文例句');
+      return;
+    }
+    setEditError('');
+    try {
+      await onSave(payload);
+      setEditing(false);
+    } catch (err) {
+      setEditError(err.message || '保存失败');
+    }
+  }
 
   const localHints = useMemo(() => {
     const hint = {
@@ -175,18 +243,10 @@ export default function Flashcard({ card, onRate, disabled }) {
     setBlankStatuses({});
   }
 
-  const tipText = flipped
-    ? '确认释义后评分；例句可用下方「看 / 背 / 写」练习'
-    : mode === 'recite'
-      ? '在空格里填入遮住的词；双击空格看气泡提示'
-      : mode === 'write'
-        ? '对照中文默写整句，写完点检查'
-        : '先想词义，再点卡片翻面；右键单词可查释义';
-
   return (
     <div className="card-wrap">
       <div className="pack-tag">
-        第 {card.week || '-'} 周 · {card.pack_name}
+        第 {card.week || '-'} 阶段 · {card.pack_name}
       </div>
 
       <div
@@ -194,11 +254,11 @@ export default function Flashcard({ card, onRate, disabled }) {
         role="button"
         tabIndex={0}
         onClick={() => {
-          if (mode === 'write') return;
+          if (mode === 'write' || editing) return;
           setFlipped((v) => !v);
         }}
         onKeyDown={(e) => {
-          if (mode === 'write') return;
+          if (mode === 'write' || editing) return;
           if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
             setFlipped((v) => !v);
@@ -213,22 +273,118 @@ export default function Flashcard({ card, onRate, disabled }) {
           >
             {card.term}
           </h2>
-          <SpeakButton
-            text={card.term}
-            label={card.term.length > 42 ? '朗读' : '读词'}
-            stopPropagation
-          />
+          <div className="term-row-actions">
+            {onPrev ? (
+              <button
+                type="button"
+                className="speak-btn"
+                disabled={disabled || !canPrev || editing}
+                onClick={(e) => {
+                  stop(e);
+                  onPrev();
+                }}
+                title="查看上一个背过的词"
+              >
+                上一个
+              </button>
+            ) : null}
+            <SpeakButton
+              text={card.term}
+              label={card.term.length > 42 ? '朗读' : '读词'}
+              stopPropagation
+            />
+            {onSave && !editing ? (
+              <button
+                type="button"
+                className="speak-btn"
+                disabled={disabled || saving}
+                onClick={startEdit}
+              >
+                编辑
+              </button>
+            ) : null}
+          </div>
         </div>
 
-        {card.phonetic ? <p className="phonetic">{card.phonetic}</p> : null}
+        {editing ? (
+          <div
+            className="card-edit-form"
+            onClick={stop}
+            onKeyDown={(e) => e.stopPropagation()}
+          >
+            <label>
+              音标
+              <input
+                value={editForm.phonetic}
+                onChange={(e) =>
+                  setEditForm((f) => ({ ...f, phonetic: e.target.value }))
+                }
+                placeholder="可选"
+              />
+            </label>
+            <label>
+              中文释义 *
+              <input
+                value={editForm.meaning_cn}
+                onChange={(e) =>
+                  setEditForm((f) => ({ ...f, meaning_cn: e.target.value }))
+                }
+                placeholder="中文释义"
+              />
+            </label>
+            <label>
+              英文例句 *
+              <textarea
+                rows={3}
+                value={editForm.example_en}
+                onChange={(e) =>
+                  setEditForm((f) => ({ ...f, example_en: e.target.value }))
+                }
+                placeholder="英文例句"
+              />
+            </label>
+            <label>
+              中文例句
+              <textarea
+                rows={2}
+                value={editForm.example_cn}
+                onChange={(e) =>
+                  setEditForm((f) => ({ ...f, example_cn: e.target.value }))
+                }
+                placeholder="中文翻译"
+              />
+            </label>
+            {editError ? <p className="error">{editError}</p> : null}
+            <div className="cta-row">
+              <button
+                type="button"
+                className="btn primary"
+                disabled={saving}
+                onClick={saveEdit}
+              >
+                {saving ? '保存中…' : '保存'}
+              </button>
+              <button
+                type="button"
+                className="btn ghost"
+                disabled={saving}
+                onClick={cancelEdit}
+              >
+                取消
+              </button>
+            </div>
+          </div>
+        ) : (
+          <>
+            {card.phonetic ? <p className="phonetic">{card.phonetic}</p> : null}
 
-        {flipped ? <p className="meaning">{card.meaning_cn}</p> : null}
+            {flipped ? <p className="meaning">{card.meaning_cn}</p> : null}
 
-        <section
-          className="sentence-practice"
-          onClick={stop}
-          onKeyDown={(e) => e.stopPropagation()}
-        >
+            <section
+              className="sentence-practice"
+              onClick={stop}
+              onKeyDown={(e) => e.stopPropagation()}
+            >
           <div className="mode-switch" role="tablist" aria-label="例句练习方式">
             {MODES.map((m) => (
               <button
@@ -432,16 +588,20 @@ export default function Flashcard({ card, onRate, disabled }) {
                 </div>
               ) : null}
               {showAnswer ? (
-                <p className="dictation-answer">{card.example_en}</p>
+                <SpeakableText
+                  text={card.example_en}
+                  className="example dictation-answer"
+                  localHints={localHints}
+                />
               ) : null}
             </div>
           ) : null}
         </section>
-
-        <p className="tap-hint">{tipText}</p>
+          </>
+        )}
       </div>
 
-      {flipped ? (
+      {editing ? null : (
         <div className="rating-row">
           {RATINGS.map((r) => (
             <button
@@ -456,12 +616,6 @@ export default function Flashcard({ card, onRate, disabled }) {
             </button>
           ))}
         </div>
-      ) : (
-        <p className="muted center">
-          {mode === 'write'
-            ? '默写模式中卡片不翻面，写完可切回「看」再评分'
-            : '先回忆词义，再点卡片翻面评分'}
-        </p>
       )}
     </div>
   );

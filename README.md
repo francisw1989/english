@@ -21,7 +21,7 @@ nvm use   # 或 nvm use 20
 npm install
 npm run install:all
 
-# 导入词库（第 1 周种子词）
+# 导入词库（第 1 阶段种子词）
 npm run seed
 
 # 同时启动 API(3001) 与前端(5173)
@@ -57,9 +57,9 @@ npm run seed
 
 **词库**与**生词本**仍是统一入口；词库可用「全部主题」查看跨主题词条。
 
-## 追加后续周词表 / 重建词库
+## 追加后续阶段词表 / 重建词库
 
-词库已覆盖 **12 周约 1950 词**。若改了 `scripts/vocab-banks.js`：
+词库已覆盖 **12 阶段约 1950 词**。若改了 `scripts/vocab-banks.js`：
 
 ```bash
 npm run build:vocab   # 重新生成 data/seeds/*.json
@@ -95,7 +95,7 @@ npm run seed          # 写入 SQLite
 
 整体计划按主题配置在 `data/plans/{themeCode}.json`（如 `power_sales.json`、`english_ii.json`），前端「计划」页展示当前主题进度。新主题只要补一份 JSON 即可启用计划。
 
-每周短文在 `data/readings.json`（英中对照 + 关键词高亮），计划页/今日页可进入「本周短文」，支持标记已读与已记忆。
+各阶段短文在 `data/readings.json`（英中对照 + 关键词高亮），计划页/今日页可进入「本阶段短文」，支持标记已读与已记忆。
 
 ## 单独启动
 

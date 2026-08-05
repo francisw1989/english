@@ -122,7 +122,7 @@ export default function NotebookPage() {
               </button>
               <button
                 type="button"
-                className="btn ghost danger-text"
+                className="speak-btn danger-text"
                 onClick={() => removeItem(item.id)}
               >
                 移除

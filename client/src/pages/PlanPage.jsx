@@ -63,19 +63,19 @@ export default function PlanPage() {
   return (
     <div className="page">
       <header className="page-head">
-        <h1>{data.title || `${stageCount} 周学习计划`}</h1>
+        <h1>{data.title || `${stageCount} 阶段学习计划`}</h1>
         <p>
           {data.activeTheme?.name ? `当前主题：${data.activeTheme.name}。` : ''}
           {data.subtitle ||
-            '按周推进背词；学新词跟当前周走，复习稳住已学内容。'}
+            '按阶段推进背词；学新词跟当前阶段走，复习稳住已学内容。'}
         </p>
       </header>
 
       <section className="plan-summary">
         <div>
-          <span className="stat-label">当前周</span>
+          <span className="stat-label">当前阶段</span>
           <strong>
-            第 {data.currentWeek} 周
+            第 {data.currentWeek} 阶段
             {data.current ? ` · ${data.current.title}` : ''}
           </strong>
         </div>
@@ -99,7 +99,7 @@ export default function PlanPage() {
         ) : (
           <div>
             <span className="stat-label">阶段数</span>
-            <strong>{stageCount} 周</strong>
+            <strong>{stageCount}</strong>
           </div>
         )}
       </section>
@@ -120,7 +120,7 @@ export default function PlanPage() {
         </Link>
         {showReadings ? (
           <Link className="btn" to={`/reading/week-${data.currentWeek}`}>
-            本周阅读
+            本阶段阅读
           </Link>
         ) : null}
         <Link className="btn ghost" to="/">
@@ -137,7 +137,7 @@ export default function PlanPage() {
             <div className="week-top">
               <div>
                 <h2>
-                  第 {w.week} 周 · {w.title}
+                  第 {w.week} 阶段 · {w.title}
                 </h2>
                 <p>{w.theme}</p>
               </div>
@@ -173,7 +173,7 @@ export default function PlanPage() {
                     </div>
                     <div className="week-reading-actions">
                       <span
-                        className={`status-pill ${
+                        className={`btn ghost week-reading-btn is-status ${
                           r.memorized
                             ? 'completed'
                             : r.read
@@ -184,7 +184,7 @@ export default function PlanPage() {
                         {r.memorized ? '已记忆' : r.read ? '已读' : '未读'}
                       </span>
                       <Link
-                        className="btn ghost"
+                        className="btn ghost week-reading-btn"
                         to={`/reading/${r.id || `week-${w.week}`}`}
                       >
                         阅读

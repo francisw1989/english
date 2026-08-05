@@ -34,19 +34,13 @@ export default function WordsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const packFromUrl = searchParams.get('pack') || '';
   const qFromUrl = searchParams.get('q') || '';
-  const themeFromUrl = searchParams.get('theme') || 'active';
   const [items, setItems] = useState([]);
   const [packs, setPacks] = useState([]);
-  const [themes, setThemes] = useState([]);
   const [activeTheme, setActiveThemeState] = useState(null);
   const [total, setTotal] = useState(0);
   const [pages, setPages] = useState(1);
   const [page, setPage] = useState(1);
   const [q, setQ] = useState(qFromUrl);
-  const [pack, setPack] = useState(packFromUrl);
-  const [themeFilter, setThemeFilter] = useState(themeFromUrl);
-  const [week, setWeek] = useState('');
-  const [status, setStatus] = useState('');
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [showForm, setShowForm] = useState(false);
@@ -58,16 +52,17 @@ export default function WordsPage() {
   const [formMsg, setFormMsg] = useState('');
   const [deletingId, setDeletingId] = useState(null);
   const [autofilling, setAutofilling] = useState(false);
+  const [editingId, setEditingId] = useState(null);
+  const [editDraft, setEditDraft] = useState({
+    meaning_cn: '',
+    example_en: '',
+    example_cn: '',
+    phonetic: '',
+  });
+  const [editSaving, setEditSaving] = useState(false);
   const { showWord } = useWordTip();
 
-  async function fetchWords({
-    pageNum = 1,
-    qVal = q,
-    packVal = pack,
-    weekVal = week,
-    statusVal = status,
-    themeVal = themeFilter,
-  } = {}) {
+  async function fetchWords({ pageNum = 1, qVal = q } = {}) {
     setLoading(true);
     setError('');
     try {
@@ -75,17 +70,12 @@ export default function WordsPage() {
       params.set('page', String(pageNum));
       params.set('limit', '50');
       if (qVal.trim()) params.set('q', qVal.trim());
-      if (packVal) params.set('pack', packVal);
-      if (weekVal) params.set('week', weekVal);
-      if (statusVal) params.set('status', statusVal);
-      params.set('theme', themeVal || 'active');
       const data = await api(`/words?${params.toString()}`);
       setItems(data.items || []);
       setTotal(data.total || 0);
       setPages(data.pages || 1);
       setPage(data.page || pageNum);
       if (data.packs?.length) setPacks(data.packs);
-      if (data.themes?.length) setThemes(data.themes);
       if (data.activeTheme) setActiveThemeState(data.activeTheme);
     } catch (err) {
       setError(err.message || '加载失败');
@@ -94,31 +84,24 @@ export default function WordsPage() {
     }
   }
 
-  function syncFiltersToUrl({ nextPack = pack, nextTheme = themeFilter } = {}) {
-    const next = new URLSearchParams(searchParams);
-    if (nextPack) next.set('pack', nextPack);
-    else next.delete('pack');
-    if (nextTheme && nextTheme !== 'active') next.set('theme', nextTheme);
-    else next.delete('theme');
+  function syncSearchToUrl(nextQ = q) {
+    const next = new URLSearchParams();
+    if (nextQ.trim()) next.set('q', nextQ.trim());
     setSearchParams(next, { replace: true });
   }
 
   useEffect(() => {
-    setPack(packFromUrl);
     setQ(qFromUrl);
-    setThemeFilter(themeFromUrl || 'active');
     setForm((prev) => ({
       ...prev,
       pack: packFromUrl || prev.pack || EMPTY_FORM.pack,
     }));
     fetchWords({
       pageNum: 1,
-      packVal: packFromUrl,
       qVal: qFromUrl,
-      themeVal: themeFromUrl || 'active',
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [packFromUrl, qFromUrl, themeFromUrl]);
+  }, [qFromUrl, packFromUrl]);
 
   async function onAdd(e) {
     e.preventDefault();
@@ -203,6 +186,7 @@ export default function WordsPage() {
       const nextItems = items.filter((x) => x.id !== item.id);
       setItems(nextItems);
       setTotal((t) => Math.max(0, t - 1));
+      if (editingId === item.id) setEditingId(null);
       if (nextItems.length === 0 && page > 1) {
         await fetchWords({ pageNum: page - 1 });
       } else if (nextItems.length === 0) {
@@ -215,6 +199,51 @@ export default function WordsPage() {
     }
   }
 
+  function startEdit(item) {
+    setEditingId(item.id);
+    setEditDraft({
+      meaning_cn: item.meaning_cn || '',
+      example_en: item.example_en || '',
+      example_cn: item.example_cn || '',
+      phonetic: item.phonetic || '',
+    });
+    setError('');
+  }
+
+  async function saveEdit(item) {
+    setEditSaving(true);
+    setError('');
+    try {
+      const data = await api(`/words/${item.id}`, {
+        method: 'PATCH',
+        body: JSON.stringify({
+          meaning_cn: editDraft.meaning_cn.trim(),
+          example_en: editDraft.example_en.trim(),
+          example_cn: editDraft.example_cn.trim(),
+          phonetic: editDraft.phonetic.trim(),
+        }),
+      });
+      setItems((prev) =>
+        prev.map((x) =>
+          x.id === item.id
+            ? {
+                ...x,
+                meaning_cn: data.word.meaning_cn,
+                example_en: data.word.example_en,
+                example_cn: data.word.example_cn,
+                phonetic: data.word.phonetic,
+              }
+            : x
+        )
+      );
+      setEditingId(null);
+    } catch (err) {
+      setError(err.message || '保存失败');
+    } finally {
+      setEditSaving(false);
+    }
+  }
+
   const packOptions = packs.length ? packs : FALLBACK_PACKS;
 
   return (
@@ -223,17 +252,8 @@ export default function WordsPage() {
         <h1>词库</h1>
         <p>
           与生词本统一的词条总库。共 {total} 条
-          {activeTheme?.name && themeFilter !== 'all'
-            ? ` · 主题：${activeTheme.name}`
-            : themeFilter === 'all'
-              ? ' · 全部主题'
-              : ''}
-          {pack
-            ? ` · 词包：${
-                packOptions.find((p) => p.code === pack)?.name || pack
-              }`
-            : ''}
-          。可按主题筛选，也可手动添加或删除。
+          {activeTheme?.name ? ` · 主题：${activeTheme.name}` : ''}
+          。可搜索、手动添加或删除。
         </p>
       </header>
 
@@ -295,7 +315,7 @@ export default function WordsPage() {
               </select>
             </label>
             <label>
-              周次
+              阶段
               <select
                 value={form.week}
                 onChange={(e) =>
@@ -304,7 +324,7 @@ export default function WordsPage() {
               >
                 {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
                   <option key={w} value={w}>
-                    第 {w} 周
+                    第 {w} 阶段
                   </option>
                 ))}
               </select>
@@ -360,93 +380,18 @@ export default function WordsPage() {
       ) : null}
 
       <form
-        className="notebook-search words-filters"
+        className="notebook-search words-search"
         onSubmit={(e) => {
           e.preventDefault();
-          syncFiltersToUrl({ nextPack: pack, nextTheme: themeFilter });
+          syncSearchToUrl(q);
           fetchWords({ pageNum: 1 });
         }}
       >
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="搜索英文 / 中文 / 例句"
+          placeholder="搜索英文 / 中文 / 例句，回车搜索"
         />
-        <select
-          value={themeFilter}
-          onChange={(e) => {
-            const next = e.target.value;
-            setThemeFilter(next);
-            setPack('');
-            syncFiltersToUrl({ nextPack: '', nextTheme: next });
-            fetchWords({ pageNum: 1, packVal: '', themeVal: next });
-          }}
-        >
-          <option value="active">
-            当前主题{activeTheme?.name ? `（${activeTheme.name}）` : ''}
-          </option>
-          <option value="all">全部主题</option>
-          {themes.map((t) => (
-            <option key={t.code} value={t.code}>
-              {t.name}
-            </option>
-          ))}
-        </select>
-        <select
-          value={pack}
-          onChange={(e) => {
-            const next = e.target.value;
-            setPack(next);
-            syncFiltersToUrl({ nextPack: next, nextTheme: themeFilter });
-          }}
-        >
-          <option value="">全部词包</option>
-          {packOptions.map((p) => (
-            <option key={p.code} value={p.code}>
-              {p.name}
-            </option>
-          ))}
-        </select>
-        <select value={week} onChange={(e) => setWeek(e.target.value)}>
-          <option value="">全部周次</option>
-          {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
-            <option key={w} value={w}>
-              第 {w} 周
-            </option>
-          ))}
-        </select>
-        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-          <option value="">全部状态</option>
-          <option value="new">未学</option>
-          <option value="learning">学习中</option>
-          <option value="review">复习中</option>
-          <option value="learned">已学过</option>
-        </select>
-        <button type="submit" className="btn primary">
-          筛选
-        </button>
-        <button
-          type="button"
-          className="btn ghost"
-          onClick={() => {
-            setQ('');
-            setPack('');
-            setWeek('');
-            setStatus('');
-            setThemeFilter('active');
-            syncFiltersToUrl({ nextPack: '', nextTheme: 'active' });
-            fetchWords({
-              pageNum: 1,
-              qVal: '',
-              packVal: '',
-              weekVal: '',
-              statusVal: '',
-              themeVal: 'active',
-            });
-          }}
-        >
-          重置
-        </button>
       </form>
 
       {error ? <p className="error">{error}</p> : null}
@@ -455,7 +400,7 @@ export default function WordsPage() {
       {!loading && items.length === 0 ? (
         <div className="done-panel">
           <h2>没有匹配的词条</h2>
-          <p className="muted">试试清空筛选，或手动添加生词。</p>
+          <p className="muted">试试换个关键词，或手动添加生词。</p>
         </div>
       ) : null}
 
@@ -484,20 +429,107 @@ export default function WordsPage() {
                   <SpeakButton text={item.term} label="朗读" />
                   <button
                     type="button"
+                    className="speak-btn"
+                    disabled={editSaving || deletingId === item.id}
+                    onClick={() =>
+                      editingId === item.id
+                        ? setEditingId(null)
+                        : startEdit(item)
+                    }
+                  >
+                    {editingId === item.id ? '收起' : '编辑'}
+                  </button>
+                  <button
+                    type="button"
                     className="speak-btn danger-text"
-                    disabled={deletingId === item.id}
+                    disabled={deletingId === item.id || editSaving}
                     onClick={() => onDelete(item)}
                   >
                     {deletingId === item.id ? '删除中…' : '删除'}
                   </button>
                 </div>
               </div>
-              <p className="notebook-meaning">{item.meaning_cn}</p>
-              {item.example_en ? (
-                <p className="words-example">{item.example_en}</p>
-              ) : null}
+              {editingId === item.id ? (
+                <div className="card-edit-form words-inline-edit">
+                  <label>
+                    音标
+                    <input
+                      value={editDraft.phonetic}
+                      onChange={(e) =>
+                        setEditDraft((d) => ({
+                          ...d,
+                          phonetic: e.target.value,
+                        }))
+                      }
+                    />
+                  </label>
+                  <label>
+                    中文释义 *
+                    <input
+                      value={editDraft.meaning_cn}
+                      onChange={(e) =>
+                        setEditDraft((d) => ({
+                          ...d,
+                          meaning_cn: e.target.value,
+                        }))
+                      }
+                    />
+                  </label>
+                  <label>
+                    英文例句 *
+                    <textarea
+                      rows={3}
+                      value={editDraft.example_en}
+                      onChange={(e) =>
+                        setEditDraft((d) => ({
+                          ...d,
+                          example_en: e.target.value,
+                        }))
+                      }
+                    />
+                  </label>
+                  <label>
+                    中文例句
+                    <textarea
+                      rows={2}
+                      value={editDraft.example_cn}
+                      onChange={(e) =>
+                        setEditDraft((d) => ({
+                          ...d,
+                          example_cn: e.target.value,
+                        }))
+                      }
+                    />
+                  </label>
+                  <div className="cta-row">
+                    <button
+                      type="button"
+                      className="btn primary"
+                      disabled={editSaving}
+                      onClick={() => saveEdit(item)}
+                    >
+                      {editSaving ? '保存中…' : '保存'}
+                    </button>
+                    <button
+                      type="button"
+                      className="btn ghost"
+                      disabled={editSaving}
+                      onClick={() => setEditingId(null)}
+                    >
+                      取消
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                <>
+                  <p className="notebook-meaning">{item.meaning_cn}</p>
+                  {item.example_en ? (
+                    <p className="words-example">{item.example_en}</p>
+                  ) : null}
+                </>
+              )}
               <div className="notebook-meta">
-                <span>第 {item.week} 周</span>
+                <span>第 {item.week} 阶段</span>
                 <span>{item.pack_name}</span>
                 <span
                   className={`status-pill ${

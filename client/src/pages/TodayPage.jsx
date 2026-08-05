@@ -41,7 +41,7 @@ export default function TodayPage() {
             ? `当前主题：${data.activeTheme.name}。`
             : ''}
           {week
-            ? `当前第 ${week.week} 周 · ${week.title}。先学新词扩量，再清复习稳住已学内容。`
+            ? `当前第 ${week.week} 阶段 · ${week.title}。先学新词扩量，再清复习稳住已学内容。`
             : '先学新词扩量，再清复习稳住已学内容。'}
         </p>
       </header>
@@ -75,7 +75,7 @@ export default function TodayPage() {
         <section className="progress-block">
           <div className="progress-meta">
             <span>
-              第 {week.week} 周进度（剩余 {week.remaining}）
+              第 {week.week} 阶段进度（剩余 {week.remaining}）
             </span>
             <span>
               {week.learned} / {week.total}
@@ -111,7 +111,7 @@ export default function TodayPage() {
         </Link>
         {week ? (
           <Link className="btn" to={`/reading/week-${week.week}`}>
-            本周阅读
+            本阶段阅读
           </Link>
         ) : null}
         <Link className="btn ghost" to="/plan">

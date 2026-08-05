@@ -27,10 +27,10 @@ function loadPlanMeta(themeCode = 'power_sales') {
     return {
       ...legacy,
       themeCode: 'power_sales',
-      title: legacy.title || '12 周学习计划',
+      title: legacy.title || '12 阶段学习计划',
       subtitle:
         legacy.subtitle ||
-        '每周背词 + 短文/客户对话融会贯通。学新词按周推进，用完整句子与场景对话练开口。',
+        '分阶段背词 + 短文/客户对话融会贯通。学新词按阶段推进（不必一周内学完），用完整句子与场景对话练开口。',
       features: { readings: true },
     };
   }

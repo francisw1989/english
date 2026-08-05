@@ -109,7 +109,7 @@ export default function ReadingPage() {
     <div className={`page reading-page ${isDialogue ? 'is-dialogue' : ''}`}>
       <header className="page-head">
         <p className="eyebrow">
-          Week {data.week} · {KIND_LABEL[data.kind] || '阅读'}
+          第 {data.week} 阶段 · {KIND_LABEL[data.kind] || '阅读'}
         </p>
         <h1>{data.title}</h1>
         <p>
@@ -118,7 +118,7 @@ export default function ReadingPage() {
       </header>
 
       {siblings.length > 1 ? (
-        <nav className="reading-siblings" aria-label="本周阅读">
+        <nav className="reading-siblings" aria-label="本阶段阅读">
           {siblings.map((s) => (
             <Link
               key={s.id}
@@ -153,13 +153,13 @@ export default function ReadingPage() {
           显示中文对照
         </label>
         <SpeakButton text={data.content_en} label="朗读全文" />
-        <Link className="btn ghost" to="/plan">
+        <Link className="speak-btn" to="/plan">
           返回计划
         </Link>
       </div>
 
       <section className="focus-terms">
-        <h2>{isDialogue ? '对话关键词（点击可朗读）' : '本周融会关键词（点击可朗读）'}</h2>
+        <h2>{isDialogue ? '对话关键词（点击可朗读）' : '本阶段融会关键词（点击可朗读）'}</h2>
         <div className="term-chips">
           {(data.focus_terms || []).map((t) => (
             <button
@@ -216,11 +216,11 @@ export default function ReadingPage() {
           </button>
           {nextSibling ? (
             <Link className="btn ghost" to={`/reading/${nextSibling.id}`}>
-              同周另一篇
+              同阶段另一篇
             </Link>
           ) : data.week < 12 ? (
             <Link className="btn ghost" to={`/reading/week-${data.week + 1}`}>
-              下一周短文
+              下一阶段短文
             </Link>
           ) : null}
         </div>

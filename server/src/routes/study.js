@@ -97,6 +97,13 @@ function dueCount(userId, themeId) {
     .get(userId, themeId).c;
 }
 
+function localDateStr(d = new Date()) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
 function streakDays(userId) {
   const rows = db
     .prepare(
@@ -110,15 +117,25 @@ function streakDays(userId) {
     .all(userId);
 
   if (!rows.length) return 0;
-  let streak = 0;
+
   const today = new Date();
   today.setHours(0, 0, 0, 0);
+  const todayStr = localDateStr(today);
+  const yesterday = new Date(today);
+  yesterday.setDate(today.getDate() - 1);
+  const yesterdayStr = localDateStr(yesterday);
 
+  // Streak stays alive if last activity was today or yesterday
+  let startOffset = 0;
+  if (rows[0].d === todayStr) startOffset = 0;
+  else if (rows[0].d === yesterdayStr) startOffset = 1;
+  else return 0;
+
+  let streak = 0;
   for (let i = 0; i < rows.length; i++) {
     const expected = new Date(today);
-    expected.setDate(today.getDate() - i);
-    const expectedStr = expected.toISOString().slice(0, 10);
-    if (rows[i].d === expectedStr) streak += 1;
+    expected.setDate(today.getDate() - (startOffset + i));
+    if (rows[i].d === localDateStr(expected)) streak += 1;
     else break;
   }
   return streak;
@@ -363,8 +380,14 @@ router.get('/review/next', (req, res) => {
   ensureStateRows(userId);
   const settings = getSettings(userId);
   const theme = getActiveTheme(userId);
-  if (reviewedTodayCount(userId, theme.id) >= settings.daily_review_limit) {
-    return res.json({ done: true, reason: '今日复习上限已达' });
+  const reviewedToday = reviewedTodayCount(userId, theme.id);
+  if (reviewedToday >= settings.daily_review_limit) {
+    return res.json({
+      done: true,
+      reason: '今日复习上限已达',
+      reviewedToday,
+      dueCount: dueCount(userId, theme.id),
+    });
   }
 
   const word = db
@@ -385,13 +408,21 @@ router.get('/review/next', (req, res) => {
     )
     .get(userId, theme.id);
 
+  const due = dueCount(userId, theme.id);
+
   if (!word) {
-    return res.json({ done: true, reason: '暂无到期复习' });
+    return res.json({
+      done: true,
+      reason: '暂无到期复习',
+      reviewedToday,
+      dueCount: due,
+    });
   }
 
   res.json({
     done: false,
-    dueCount: dueCount(userId, theme.id),
+    dueCount: due,
+    reviewedToday,
     activeTheme: themePayload(theme),
     card: {
       id: word.id,
@@ -446,7 +477,13 @@ router.post('/review/:wordId/rate', (req, res) => {
     'INSERT INTO study_logs (user_id, word_id, mode, rating) VALUES (?, ?, ?, ?)'
   ).run(userId, wordId, 'review', rating);
 
-  res.json({ ok: true, state: next });
+  const theme = getActiveTheme(userId);
+  res.json({
+    ok: true,
+    state: next,
+    reviewedToday: reviewedTodayCount(userId, theme.id),
+    dueCount: dueCount(userId, theme.id),
+  });
 });
 
 router.get('/packs', (req, res) => {
@@ -876,6 +913,93 @@ router.post('/words/:id/refresh-example', async (req, res) => {
       error: err.message || '联网获取例句失败',
     });
   }
+});
+
+router.patch('/words/:id', (req, res) => {
+  const wordId = Number(req.params.id);
+  if (!Number.isFinite(wordId) || wordId <= 0) {
+    return res.status(400).json({ error: '无效词条 ID' });
+  }
+
+  const existing = db
+    .prepare(
+      `
+    SELECT
+      w.id, w.term, w.phonetic, w.meaning_cn, w.example_en, w.example_cn,
+      w.tags, w.week, p.code AS pack_code, p.name AS pack_name
+    FROM words w
+    JOIN packs p ON p.id = w.pack_id
+    WHERE w.id = ?
+  `
+    )
+    .get(wordId);
+  if (!existing) return res.status(404).json({ error: '词条不存在' });
+
+  const body = req.body || {};
+  const meaning_cn =
+    body.meaning_cn !== undefined
+      ? String(body.meaning_cn || '').trim()
+      : existing.meaning_cn;
+  const example_en =
+    body.example_en !== undefined
+      ? String(body.example_en || '').trim()
+      : existing.example_en;
+  const example_cn =
+    body.example_cn !== undefined
+      ? String(body.example_cn || '').trim()
+      : existing.example_cn;
+  const phonetic =
+    body.phonetic !== undefined
+      ? String(body.phonetic || '').trim()
+      : existing.phonetic;
+
+  if (!meaning_cn || meaning_cn.length > 500) {
+    return res.status(400).json({ error: '请填写有效中文释义（1–500 字）' });
+  }
+  if (!example_en || example_en.length > 800) {
+    return res.status(400).json({ error: '请填写有效英文例句' });
+  }
+  if (example_cn.length > 800) {
+    return res.status(400).json({ error: '中文例句过长' });
+  }
+  if (phonetic.length > 80) {
+    return res.status(400).json({ error: '音标过长' });
+  }
+
+  const tx = db.transaction(() => {
+    db.prepare(
+      `
+      UPDATE words
+      SET meaning_cn = ?, example_en = ?, example_cn = ?, phonetic = ?
+      WHERE id = ?
+    `
+    ).run(meaning_cn, example_en, example_cn, phonetic, wordId);
+
+    // Keep notebook gloss in sync for the same term
+    db.prepare(
+      `
+      UPDATE user_notebook
+      SET meaning_cn = ?
+      WHERE lower(term) = lower(?)
+    `
+    ).run(meaning_cn, existing.term);
+  });
+  tx();
+
+  const word = db
+    .prepare(
+      `
+    SELECT
+      w.id, w.term, w.phonetic, w.meaning_cn, w.example_en, w.example_cn,
+      w.tags, w.week, p.code AS pack_code, p.name AS pack_name
+    FROM words w
+    JOIN packs p ON p.id = w.pack_id
+    WHERE w.id = ?
+  `
+    )
+    .get(wordId);
+
+  res.json({ ok: true, word });
 });
 
 router.delete('/words/:id', (req, res) => {
