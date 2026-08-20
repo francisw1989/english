@@ -14,13 +14,13 @@ const PORT = process.env.PORT || 3002;
 app.use(cors());
 app.use(express.json());
 
-app.get('/api/health', (_req, res) => {
+app.get('/enapi/health', (_req, res) => {
   res.json({ ok: true });
 });
 
-app.use('/api/auth', authRoutes);
-app.use('/api', examRoutes);
-app.use('/api', studyRoutes);
+app.use('/enapi/auth', authRoutes);
+app.use('/enapi', examRoutes);
+app.use('/enapi', studyRoutes);
 
 app.use((err, _req, res, _next) => {
   console.error(err);
