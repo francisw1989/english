@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/enapi/:path*",
+      "destination": "https://www.wangsanshui.com/enapi/:path*"
+    },
+    {
+      "source": "/((?!enapi/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

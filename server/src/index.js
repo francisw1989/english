@@ -6,7 +6,7 @@ const cors = require('cors');
 const authRoutes = require('./routes/auth');
 const studyRoutes = require('./routes/study');
 const examRoutes = require('./routes/exam');
-require('./db');
+const db = require('./db');
 
 const app = express();
 const PORT = process.env.PORT || 3002;
@@ -15,7 +15,12 @@ app.use(cors());
 app.use(express.json());
 
 app.get('/enapi/health', (_req, res) => {
-  res.json({ ok: true });
+  const words = db.prepare('SELECT COUNT(*) AS c FROM words').get().c;
+  res.json({
+    ok: true,
+    words,
+    dbPath: db.dbPath,
+  });
 });
 
 app.use('/enapi/auth', authRoutes);

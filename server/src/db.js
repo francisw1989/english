@@ -3,17 +3,18 @@ const fs = require('fs');
 const Database = require('better-sqlite3');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
-const dbPath = path.resolve(
-  __dirname,
-  '..',
-  process.env.DATABASE_PATH || './data/vocab.db'
-);
+const rawDbPath = process.env.DATABASE_PATH || './data/vocab.db';
+const dbPath = path.isAbsolute(rawDbPath)
+  ? rawDbPath
+  : path.resolve(__dirname, '..', rawDbPath);
 
 fs.mkdirSync(path.dirname(dbPath), { recursive: true });
 
 const db = new Database(dbPath);
 db.pragma('journal_mode = WAL');
 db.pragma('foreign_keys = ON');
+
+console.log(`[db] using ${dbPath}`);
 
 function migrate() {
   db.exec(`
@@ -234,3 +235,4 @@ function migrate() {
 migrate();
 
 module.exports = db;
+module.exports.dbPath = dbPath;

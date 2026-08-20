@@ -6,8 +6,8 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      // 本地 /enapi/* → https://www.wangsanshui.com/enapi/*
       '/enapi': 'https://www.wangsanshui.com',
+      // '/enapi': 'http://localhost:3002',
     },
   },
 });
