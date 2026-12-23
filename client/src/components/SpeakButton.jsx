@@ -1,12 +1,19 @@
 import React from 'react';
 import { speak } from '../speak';
 
-export default function SpeakButton({ text, label = '朗读', className = '', stopPropagation = false }) {
+export default function SpeakButton({
+  text,
+  label = '朗读',
+  className = '',
+  stopPropagation = false,
+  onSpeak = null,
+}) {
   function handleClick(e) {
     if (stopPropagation) {
       e.preventDefault();
       e.stopPropagation();
     }
+    onSpeak?.();
     const ok = speak(text);
     if (!ok) {
       // eslint-disable-next-line no-alert

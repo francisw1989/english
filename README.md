@@ -97,6 +97,29 @@ npm run seed          # 写入 SQLite
 
 各阶段短文在 `data/readings.json`（英中对照 + 关键词高亮），计划页/今日页可进入「本阶段短文」，支持标记已读与已记忆。
 
+## AI 词译（智能体）
+
+页面右下角悬浮入口，点开小弹框输入英文单词，返回：
+
+- 音标与常用中文含义（按常用度排序，含词性和英文释义）
+- 2–3 个包含该词的短句及中文翻译（点击句子可朗读）
+
+实现位置：
+
+- 后端：`server/src/agents/`（`index.js` 智能体注册表 + 内存缓存、`wordTranslate.js` 词译智能体、`llm.js` OpenAI 兼容 `chat/completions` 客户端）；路由 `POST /enapi/agents/run`，请求体 `{ "agent": "word_translate", "input": { "word": "modular" } }`
+- 前端：`client/src/components/AgentWidget.jsx`，挂在 `Layout` 全局右下角
+
+新增智能体：在 `server/src/agents/` 新建模块导出 `{ id, name, description, run(input, ctx) }`，并在 `agents/index.js` 注册即可。
+
+接口配置在 `server/.env`（参考 `server/.env.example`）：
+
+| 变量 | 说明 |
+| --- | --- |
+| `LLM_API_KEY` | AI 接口 Key（未配置时回退在线词典） |
+| `LLM_BASE_URL` | OpenAI 兼容端点，如 `https://ai-hub.digiwincloud.com.cn/v1` |
+| `LLM_MODEL` | 模型名称，如 `ep-deepseek-v4-flash-0731` |
+| `LLM_TIMEOUT_MS` | 超时毫秒，默认 60000 |
+
 ## 单独启动
 
 ```bash

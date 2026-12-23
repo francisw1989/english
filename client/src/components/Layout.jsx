@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth';
 import { useTheme } from '../theme';
+import AgentWidget from './AgentWidget';
 
 const LINKS = [
   { to: '/', end: true, label: '阶段' },
@@ -124,6 +125,7 @@ export default function Layout() {
       <main className="main">
         <Outlet key={activeTheme?.code || 'theme'} />
       </main>
+      <AgentWidget />
     </div>
   );
 }

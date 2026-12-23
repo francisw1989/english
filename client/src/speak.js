@@ -35,7 +35,10 @@ if (typeof window !== 'undefined' && window.speechSynthesis) {
   };
 }
 
-export function speak(text, { lang = 'en-US', rate = 0.92 } = {}) {
+export function speak(
+  text,
+  { lang = 'en-US', rate = 0.92, onEnd, onError } = {}
+) {
   if (!text || typeof window === 'undefined' || !window.speechSynthesis) {
     return false;
   }
@@ -43,6 +46,8 @@ export function speak(text, { lang = 'en-US', rate = 0.92 } = {}) {
   const utter = new SpeechSynthesisUtterance(String(text));
   utter.lang = lang;
   utter.rate = rate;
+  if (onEnd) utter.onend = onEnd;
+  if (onError) utter.onerror = onError;
   const voice = preferredVoice || pickEnglishVoice();
   console.log('voice', voice);
   if (voice) utter.voice = voice;

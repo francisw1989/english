@@ -6,6 +6,7 @@ const cors = require('cors');
 const authRoutes = require('./routes/auth');
 const studyRoutes = require('./routes/study');
 const examRoutes = require('./routes/exam');
+const agentRoutes = require('./routes/agents');
 const db = require('./db');
 
 const app = express();
@@ -24,6 +25,7 @@ app.get('/enapi/health', (_req, res) => {
 });
 
 app.use('/enapi/auth', authRoutes);
+app.use('/enapi/agents', agentRoutes);
 app.use('/enapi', examRoutes);
 app.use('/enapi', studyRoutes);
 

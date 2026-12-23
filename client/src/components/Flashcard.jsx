@@ -1,5 +1,6 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import SpeakButton from './SpeakButton';
+import { speak, stopSpeaking } from '../speak';
 import SpeakableText, {
   pickHiddenIndexes,
   RECITE_LEVELS,
@@ -20,6 +21,8 @@ const MODES = [
   { id: 'recite', label: '背', hint: '遮词背句' },
   { id: 'write', label: '写', hint: '默写整句' },
 ];
+
+const LOOP_GAP_MS = 900;
 
 function normalizeSentence(text) {
   return String(text || '')
@@ -100,9 +103,111 @@ export default function Flashcard({
   });
   const [editError, setEditError] = useState('');
   const [showMeaning, setShowMeaning] = useState(false);
+  const [looping, setLooping] = useState(false);
+  const loopRef = useRef({ active: false, gen: 0, timer: null, watchdog: null });
   const { showWord } = useWordTip();
 
+  function clearLoopTimers() {
+    const st = loopRef.current;
+    st.active = false;
+    st.gen += 1;
+    if (st.timer) {
+      clearTimeout(st.timer);
+      st.timer = null;
+    }
+    if (st.watchdog) {
+      clearTimeout(st.watchdog);
+      st.watchdog = null;
+    }
+  }
+
+  function stopLoop() {
+    if (!loopRef.current.active) return;
+    clearLoopTimers();
+    setLooping(false);
+    stopSpeaking();
+  }
+
+  function startLoop() {
+    const st = loopRef.current;
+    if (st.active) return;
+    st.active = true;
+    st.gen += 1;
+    const gen = st.gen;
+    setLooping(true);
+
+    const scheduleNext = () => {
+      if (!st.active || gen !== st.gen) return;
+      if (st.timer) clearTimeout(st.timer);
+      st.timer = setTimeout(run, LOOP_GAP_MS);
+    };
+
+    const run = () => {
+      if (!st.active || gen !== st.gen) return;
+      let advanced = false;
+      const advance = () => {
+        if (advanced) return;
+        advanced = true;
+        if (st.watchdog) {
+          clearTimeout(st.watchdog);
+          st.watchdog = null;
+        }
+        scheduleNext();
+      };
+      const ok = speak(card.example_en, {
+        rate: 0.92,
+        onEnd: advance,
+        onError: advance,
+      });
+      if (!ok) {
+        // eslint-disable-next-line no-alert
+        alert('当前浏览器不支持语音朗读，请换 Chrome / Edge / Safari 再试。');
+        stopLoop();
+        return;
+      }
+      // 兜底：部分浏览器不触发 onend，按句长估算后继续下一轮
+      const est = Math.max(2500, String(card.example_en || '').length * 110 + 2500);
+      st.watchdog = setTimeout(advance, est);
+    };
+
+    run();
+  }
+
+  React.useEffect(
+    () => () => {
+      clearLoopTimers();
+      stopSpeaking();
+    },
+    []
+  );
+
+  // 空格键切换循环播放（输入框聚焦、编辑状态时不触发）
   React.useEffect(() => {
+    function onKeyDown(e) {
+      if (e.key !== ' ' && e.code !== 'Space') return;
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (editing || disabled) return;
+      const t = e.target;
+      const tag = t && t.tagName;
+      if (
+        tag === 'INPUT' ||
+        tag === 'TEXTAREA' ||
+        tag === 'SELECT' ||
+        (t && t.isContentEditable)
+      ) {
+        return;
+      }
+      e.preventDefault();
+      if (looping) stopLoop();
+      else startLoop();
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [editing, disabled, looping, card.id, card.example_en]);
+
+  React.useEffect(() => {
+    clearLoopTimers();
+    setLooping(false);
     setMode('look');
     setReciteLevel(1);
     setBlankAnswers({});
@@ -297,6 +402,7 @@ export default function Flashcard({
               text={card.term}
               label={card.term.length > 42 ? '朗读' : '读词'}
               stopPropagation
+              onSpeak={stopLoop}
             />
             {onSave && !editing ? (
               <button
@@ -580,11 +686,33 @@ export default function Flashcard({
                 </div>
 
                 <div className="practice-toolbar-side">
+                  <button
+                    type="button"
+                    className={`btn soft-loop ${looping ? 'is-on' : ''}`}
+                    aria-pressed={looping}
+                    title={
+                      looping
+                        ? '停止循环播放（空格键）'
+                        : '循环播放例句（空格键）'
+                    }
+                    onClick={(e) => {
+                      stop(e);
+                      if (looping) stopLoop();
+                      else startLoop();
+                    }}
+                  >
+                    <span className="loop-icon" aria-hidden="true">
+                      ↻
+                    </span>
+                    <span>{looping ? '停止循环' : '循环播放'}</span>
+                    <kbd className="loop-kbd">空格</kbd>
+                  </button>
                   <SpeakButton
                     text={card.example_en}
                     label="听句子"
                     className="soft-mint"
                     stopPropagation
+                    onSpeak={stopLoop}
                   />
                   {card.example_cn ? (
                     <button
